@@ -1,0 +1,1715 @@
+[
+  {
+    "id": "hepatic-embolization",
+    "title": "肝肿瘤供血与动脉栓塞",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "识别供血关系",
+        "visual_action": "半透明肝脏内保留病灶，突出与病灶相连的动脉分支。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察导管与分支",
+        "visual_action": "导管轮廓沿简化的动脉走向出现，尖端与目标分支的关系更清楚。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察栓塞物分布",
+        "visual_action": "目标分支附近出现放大的颗粒符号，用于表达栓塞物的局部输送。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "对照病灶与颗粒",
+        "visual_action": "放大的颗粒标记与病灶同时保留。图中未计算血流，也没有预测栓塞效果。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [
+      "hepatic-msk",
+      "hepatic-tace",
+      "hepatic-cruk"
+    ],
+    "limits": "这是通用解剖示意。颗粒、颜色和流动均被放大或简化，未模拟药物、血流动力学或疗效。TAE 与 TACE 不等同。",
+    "access_status": "可播放",
+    "model": "proc:hepatic"
+  },
+  {
+    "id": "hepatic-tace-communication",
+    "title": "肝肿瘤介入沟通",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示病灶位置",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示导管方向",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "突出局部区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "加入限制说明标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "hepatic-tace"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "hepatic-angiography",
+    "title": "肝血管造影概念",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示血管树",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "叠加造影层",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "高亮目标分支",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "清除造影层",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-angiocath"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "renal-embolization",
+    "title": "肾脏分支与局部动脉栓塞",
+    "scene": "renal",
+    "stages": [
+      {
+        "t": 0,
+        "title": "识别肾脏与目标",
+        "visual_action": "半透明肾脏显示局部目标和相邻的动脉分支。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察导管位置",
+        "visual_action": "导管与肾动脉走向共同显示，突出尖端和目标分支的空间关系。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "突出局部分支",
+        "visual_action": "栓塞标记集中显示在目标分支，主干与其他分支保持可辨。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "对照局部与主干",
+        "visual_action": "目标分支附近保留颗粒标记，可对照主干与其他分支。图中未测量肾功能。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [
+      "renal-leeds",
+      "renal-cruk"
+    ],
+    "limits": "模型没有患者特异性血管变异，也未量化灌注和肾功能。仅示意局部分支，不能推断实际栓塞范围。",
+    "access_status": "可播放",
+    "model": "proc:renal"
+  },
+  {
+    "id": "renal-segmental",
+    "title": "肾脏分支对照教学",
+    "scene": "renal",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "辨认主干",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示前后分支",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "局部目标高亮",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "保留其他分支",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "renal-leeds"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "renal-biopsy",
+    "title": "肾脏影像引导活检",
+    "scene": "renal",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示肾脏和目标",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示针路",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "针尖定位",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "保留取样标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-kidney-biopsy"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "iliac-balloon",
+    "title": "髂动脉球囊成形",
+    "scene": "iliac",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示髂动脉分叉",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "标记狭窄段",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "球囊跨越标记",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "球囊径向展开",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "angioplasty-rsna"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "iliac-stent",
+    "title": "髂动脉狭窄、球囊与支架",
+    "scene": "iliac",
+    "stages": [
+      {
+        "t": 0,
+        "title": "辨认狭窄标记",
+        "visual_action": "橙色结构标出局部狭窄位置。血管壁和真实残余管腔没有按比例重建。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "辨认导管轨迹",
+        "visual_action": "对照导管的推进方向、血管分叉和标记出的狭窄段。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察球囊展开",
+        "visual_action": "半透明球囊在狭窄标记处展开。下一阶段可对照支架轮廓。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "区分留置与撤出",
+        "visual_action": "球囊轮廓缩小或消失，网状支架保留在血管内，显示支撑管腔的概念。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [
+      "iliac-plymouth",
+      "angioplasty-rsna"
+    ],
+    "limits": "形变经过简化，未计算血管壁力学、斑块性质或真实血流。球囊与支架并非每例同时使用，场景不提供器械选择建议。",
+    "access_status": "可播放",
+    "model": "proc:iliac"
+  },
+  {
+    "id": "iliac-comparison",
+    "title": "球囊与支架对照",
+    "scene": "iliac",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "单独显示球囊",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "单独显示支架",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "叠加两种器械",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示最终层级",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "angioplasty-rsna"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "cerebral-coil",
+    "title": "脑动脉瘤与瘤内弹簧圈",
+    "scene": "cerebral",
+    "stages": [
+      {
+        "t": 0,
+        "title": "辨认瘤腔与动脉",
+        "visual_action": "局部囊状膨出连接载瘤动脉，连接处作为瘤颈显示。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察微导管关系",
+        "visual_action": "微导管轮廓接近瘤腔，载瘤动脉与瘤内空间仍分别可见。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察瘤内圈体",
+        "visual_action": "卷曲线条逐渐聚集在瘤腔内，用于表达弹簧圈填塞的空间概念。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "区分瘤腔与载瘤动脉",
+        "visual_action": "弹簧圈位于示意瘤腔内，载瘤动脉保留可见。图中不显示实际闭塞程度。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [
+      "cerebral-rsna",
+      "cerebral-aans"
+    ],
+    "limits": "弹簧圈几何和数量经过简化，未模拟血栓、壁应力或复发风险。动画不证明完全闭塞，也不表示具体器械适用性。",
+    "access_status": "可播放",
+    "model": "proc:cerebral"
+  },
+  {
+    "id": "cerebral-neck",
+    "title": "瘤颈与载瘤动脉教学",
+    "scene": "cerebral",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "突出瘤颈",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "保持载瘤动脉",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "显示圈体边界",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "加入不确定性标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "cerebral-aans"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "cerebral-views",
+    "title": "脑动脉瘤投影视图",
+    "scene": "cerebral",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "自由视角",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "正面视角",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "侧向视角",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "剖切视图",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "cerebral-rsna"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "lung-ablation",
+    "title": "肺结节与热消融范围",
+    "scene": "lung",
+    "stages": [
+      {
+        "t": 0,
+        "title": "辨认肺内目标",
+        "visual_action": "半透明肺组织内显示结节轮廓，保留周边结构作为定位参照。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察探针与目标",
+        "visual_action": "针状探针与结节共同显示，突出探针端部和病灶之间的关系。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "显示概念性作用区域",
+        "visual_action": "探针端部周围出现半透明区域，仅用于表示局部热作用范围。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "比较覆盖关系",
+        "visual_action": "结节轮廓与周围半透明区域同时保留，便于观察覆盖关系，不表示病灶即时消失。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [
+      "lung-rsna",
+      "lung-cruk",
+      "lung-msk"
+    ],
+    "limits": "结节并非都适合消融。彩色区域没有温度、时间或组织学真值，不能据此判断消融完整性或制定穿刺路径。",
+    "access_status": "可播放",
+    "model": "proc:lung"
+  },
+  {
+    "id": "lung-coverage",
+    "title": "结节与热区对照",
+    "scene": "lung",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "保留结节轮廓",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示小范围热区",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "热区逐渐扩大",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "加入完整性限制标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "lung-rsna"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "lung-biopsy",
+    "title": "肺结节针刺活检",
+    "scene": "lung",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示肺叶与结节",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示针路",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "针尖靠近结节",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示取样区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-nlungbiop"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "image-guided-puncture",
+    "title": "通用影像引导穿刺",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示目标与参照",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示入路线",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "针尖接近目标",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "输出教学截图",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-nlungbiop"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "liver-biopsy",
+    "title": "肝脏影像引导活检",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示肝脏和目标",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示针路",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "针尖接近目标",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "保留取样标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-biopsy"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "collection-drainage",
+    "title": "液体集合引流",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示集合区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示穿刺针",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "显示导管置入",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示引流方向",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-percabscessdrn"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "biliary-drainage",
+    "title": "经皮胆道引流沟通",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示肝脏与胆道区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示穿刺方向",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "导管到达目标",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "保留导管标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-biliary"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "nephrostomy",
+    "title": "肾造瘘路径教学",
+    "scene": "renal",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示肾脏目标腔",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示针路",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "导管到达集合系统",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示末端标签",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-ureteralnephro"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "tips-overview",
+    "title": "TIPS 空间关系示意",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示肝静脉和门静脉区",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示穿刺路径",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "显示通道位置",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示支架概念形态",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-tips"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "portal-intervention",
+    "title": "门静脉与分流通道沟通",
+    "scene": "hepatic",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示门静脉分支",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示目标分支",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "显示器械位置",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "比较前后视角",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-tips"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "venous-stent",
+    "title": "静脉支架空间示意",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示静脉主干",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "标记狭窄区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "支架跨越区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示网孔展开",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "angioplasty-rsna"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "ivc-filter",
+    "title": "下腔静脉滤器示意",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示下腔静脉",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "滤器收拢态",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "滤器定位",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "保留滤器结构",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-venacavafilter"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "venography",
+    "title": "静脉造影概念",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示静脉网络",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "叠加造影层",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "突出目标段",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "清除造影层",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-venography"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "bleeding-embolization",
+    "title": "出血点栓塞概念",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示出血点",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示供血分支",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "导管接近目标",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示颗粒符号",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-cathembol"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "malformation-sclerotherapy",
+    "title": "血管畸形空间示意",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示异常血管团",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示路径",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "显示目标团块",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "加入风险说明",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-vascular-malformations"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "thoracic-drainage",
+    "title": "胸腔集合引流",
+    "scene": "lung",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示胸部参照",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示集合区域",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "显示针路",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示导管位置",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-thoracostomy"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "arterial-access",
+    "title": "动脉穿刺与导丝",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示血管与皮肤参照",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示穿刺针",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "导丝进入管腔",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示鞘管位置",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-angiocath"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "venous-access",
+    "title": "静脉通路与导管",
+    "scene": "general",
+    "stages": [
+      {
+        "t": 0,
+        "title": "结构识别",
+        "visual_action": "显示静脉参照",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "路径与器械",
+        "visual_action": "显示穿刺点",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "目标关系",
+        "visual_action": "导丝和导管入路",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "结果对照",
+        "visual_action": "显示导管尖端",
+        "tool_refs": [
+          "lookup_sources"
+        ]
+      }
+    ],
+    "sources": [
+      "ref-vasc-access"
+    ],
+    "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
+    "access_status": "仅分镜",
+    "model": null
+  },
+  {
+    "id": "detail-dev-balloon",
+    "title": "球囊导管近景",
+    "scene": "device",
+    "model": "device:dev-balloon",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察收拢外形",
+        "visual_action": "球囊膜贴近导管轴，两个显影标记保留可见。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "膜体逐渐展开",
+        "visual_action": "半透明膜体开始径向展开，内轴与褶线同时显示。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "比较肩部过渡",
+        "visual_action": "球囊主体变得饱满，注意两端肩部与细导管轴的连接。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "球囊完整近景",
+        "visual_action": "展示展开形态、标记和内轴，动画未模拟压力或血管反应。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://www.radiologyinfo.org/en/info/angioplasty",
+    "limits": "外形、褶线和标记颜色均为归一化示意，不对应真实压力、顺应性、尺寸或某款器械。"
+  },
+  {
+    "id": "detail-dev-stent",
+    "title": "编织网状支架",
+    "scene": "device",
+    "model": "device:dev-stent",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "收拢网架",
+        "visual_action": "网架径向收拢，沿轴向仍可辨认两组交叉丝线。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "径向展开",
+        "visual_action": "支架外径逐渐增大，菱形网孔随示意形变而打开。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察交叉与端部",
+        "visual_action": "交叉丝线、回弯端部和标记在近景中同时可见。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "开放网孔近景",
+        "visual_action": "完整展示管状编织结构，不据此推断支撑力或实际血管尺寸。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11505524/",
+    "limits": "丝数、网孔、径向展开与长度变化均为原创示意，不代表真实支架力学或产品释放曲线。"
+  },
+  {
+    "id": "detail-dev-coil",
+    "title": "栓塞弹簧圈绕丝",
+    "scene": "device",
+    "model": "device:dev-coil",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "输送端近景",
+        "visual_action": "先显示短导管段和连接点，便于辨认圈体起点。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "绕丝逐段显现",
+        "visual_action": "金属绕丝沿空间曲线逐渐显现，局部可见细密螺旋。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察回环结构",
+        "visual_action": "更多圈体回环出现，细绕丝与较大回环保持可区分。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "完整圈体形态",
+        "visual_action": "展示完整绕丝与连接区，连接点变化仅是视觉示意。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8856776/",
+    "limits": "绕丝与圈体均被放大，逐段显现用于看清结构，未模拟血栓形成、填塞或实际解脱机制。"
+  },
+  {
+    "id": "detail-dev-microcatheter",
+    "title": "弯头微导管剖示",
+    "scene": "device",
+    "model": "device:dev-microcatheter",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察连续管体",
+        "visual_action": "管体外层较清晰，末端弯曲与显影标记突出显示。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "外层逐渐透明",
+        "visual_action": "外层透明度变化，内部增强编织开始更容易辨认。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "比较管壁层次",
+        "visual_action": "内腔轮廓、增强层和外层同时出现，保持连续弯曲关系。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "弯头与层次近景",
+        "visual_action": "完整显示弯头、标记和结构层次，颜色不代表真实材料组成。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679593/",
+    "limits": "透明度用于展示内部层次，编织方式与标记数量不是通用器械标准，形态不对应真实规格。"
+  },
+  {
+    "id": "detail-dev-guidewire",
+    "title": "柔软 J 形导丝",
+    "scene": "device",
+    "model": "device:dev-guidewire",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察轴与末段",
+        "visual_action": "先显示较直的比较形态，末段弹簧结构仍可辨认。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "弧形逐渐显现",
+        "visual_action": "末段出现弧形，近段涂层与金属芯保持连续。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "辨认 J 形轮廓",
+        "visual_action": "圆钝末端与 J 形回弯更清楚，细弹簧沿弧形排列。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "柔软末段近景",
+        "visual_action": "完整展示 J 形与弹簧结构，动画没有计算接触力或通过性。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://www.cardiovascular.abbott/content/cv/cardiovascular/us/en/hcp/products/peripheral-intervention/guide-wires/workhorse/guideright-guidewire.html",
+    "limits": "弧形变化是形态演示，不代表导丝可主动弯曲或实际受力，所有厚度均被放大。"
+  },
+  {
+    "id": "detail-dev-microspheres",
+    "title": "栓塞微球放大示意",
+    "scene": "device",
+    "model": "device:dev-microspheres",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察管腔与颗粒",
+        "visual_action": "短透明管腔内出现放大的球形颗粒，尺寸不按真实比例。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "颗粒逐渐分散",
+        "visual_action": "更多微球显现并在画面中分开，便于观察球形表面。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "比较单颗形态",
+        "visual_action": "微球分布更清楚，较大的示意球用于强调表面与反光。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "微球完整近景",
+        "visual_action": "展示球形颗粒群和管腔出口，不据此推断粒径或栓塞位置。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://www.merit.com/product/embosphere-microspheres/",
+    "limits": "颗粒尺寸、颜色、数量和相对位置均为放大示意，未模拟真实输注、颗粒分布或血管闭塞。"
+  },
+  {
+    "id": "detail-dev-ablation",
+    "title": "射频消融电极近景",
+    "scene": "device",
+    "model": "device:dev-ablation",
+    "access_status": "可播放",
+    "stages": [
+      {
+        "t": 0,
+        "title": "识别绝缘与暴露段",
+        "visual_action": "电极轴、绝缘过渡和尖端同时可见，先辨认结构差异。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "作用区域逐渐显示",
+        "visual_action": "暴露段周围出现半透明彩色区域，仅表示局部作用概念。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "比较端部与区域",
+        "visual_action": "彩色轮廓扩大，便于观察它与暴露电极端部的相对位置。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "电极完整近景",
+        "visual_action": "完整展示结构与概念区域，不把彩色边界视为真实组织结果。",
+        "tool_refs": [
+          "edit_scene",
+          "inspect_model"
+        ]
+      }
+    ],
+    "sources": [],
+    "source_url": "https://www.nice.org.uk/guidance/htg244/chapter/2-Information-about-the-procedure",
+    "limits": "彩色区域只是概念表达，没有温度、功率、时长或组织坏死真值，不代表实际消融边界。"
+  }
+]

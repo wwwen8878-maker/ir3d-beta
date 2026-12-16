@@ -1,0 +1,1444 @@
+[
+  {
+    "id": "tool-slicer",
+    "name": "3D Slicer",
+    "category": "影像处理",
+    "url": "https://github.com/Slicer/Slicer",
+    "publisher": "Slicer",
+    "description": "交互分割、切片联动和分割表面导出；此处为源码入口。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "slicer",
+      "3D Slicer"
+    ]
+  },
+  {
+    "id": "tool-itk",
+    "name": "ITK",
+    "category": "影像处理",
+    "url": "https://itk.org/",
+    "publisher": "ITK",
+    "description": "三维图像滤波、配准与分割的 C++ 库。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "itk",
+      "ITK"
+    ]
+  },
+  {
+    "id": "tool-vtk",
+    "name": "VTK",
+    "category": "网格与渲染",
+    "url": "https://vtk.org/",
+    "publisher": "VTK",
+    "description": "等值面重建、网格裁剪、连通性分析及可视化。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "vtk",
+      "VTK"
+    ]
+  },
+  {
+    "id": "tool-simpleitk",
+    "name": "SimpleITK",
+    "category": "影像处理",
+    "url": "https://simpleitk.org/",
+    "publisher": "SimpleITK",
+    "description": "读取医学体积，核对方向、间距和图像变换。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "simpleitk",
+      "SimpleITK"
+    ]
+  },
+  {
+    "id": "tool-vmtk",
+    "name": "VMTK",
+    "category": "介入与血管建模",
+    "url": "https://github.com/vmtk/vmtk",
+    "publisher": "vmtk",
+    "description": "提取血管中心线并分析管状表面；需先检查血管拓扑。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "vmtk",
+      "VMTK"
+    ]
+  },
+  {
+    "id": "tool-monai",
+    "name": "MONAI",
+    "category": "智能分割",
+    "url": "https://github.com/Project-MONAI/MONAI",
+    "publisher": "Project-MONAI",
+    "description": "组织医学影像变换、分割训练和推理的 Python 框架。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "monai",
+      "MONAI"
+    ]
+  },
+  {
+    "id": "tool-monai-label",
+    "name": "MONAI Label",
+    "category": "智能分割",
+    "url": "https://github.com/Project-MONAI/MONAILabel",
+    "publisher": "Project-MONAI",
+    "description": "将交互标注客户端与模型服务连接，适合构建标注工作流。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "monai-label",
+      "MONAI Label"
+    ]
+  },
+  {
+    "id": "tool-total-segmentator",
+    "name": "TotalSegmentator",
+    "category": "智能分割",
+    "url": "https://github.com/wasserth/TotalSegmentator",
+    "publisher": "wasserth",
+    "description": "多器官自动分割，模型任务与权重的许可需分别核查。",
+    "rights": "代码与模型任务分别授权，部分任务需要独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "total-segmentator",
+      "TotalSegmentator"
+    ]
+  },
+  {
+    "id": "tool-nnunet",
+    "name": "nnU-Net",
+    "category": "智能分割",
+    "url": "https://github.com/MIC-DKFZ/nnUNet",
+    "publisher": "MIC-DKFZ",
+    "description": "根据数据集配置分割训练与推理，需自行提供匹配的权重。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "nnunet",
+      "nnU-Net"
+    ]
+  },
+  {
+    "id": "tool-torchio",
+    "name": "TorchIO",
+    "category": "智能分割",
+    "url": "https://github.com/TorchIO-project/torchio",
+    "publisher": "TorchIO-project",
+    "description": "体数据重采样、增强、分块及标签同步处理。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "torchio",
+      "TorchIO"
+    ]
+  },
+  {
+    "id": "tool-nibabel",
+    "name": "NiBabel",
+    "category": "影像处理",
+    "url": "https://nipy.org/nibabel/",
+    "publisher": "NiBabel",
+    "description": "读取 NIfTI 数据和体素到世界空间的仿射矩阵。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "nibabel",
+      "NiBabel"
+    ]
+  },
+  {
+    "id": "tool-pydicom",
+    "name": "pydicom",
+    "category": "影像浏览与归档",
+    "url": "https://pydicom.github.io/pydicom/stable/",
+    "publisher": "pydicom",
+    "description": "访问 DICOM 数据元素、序列及影像元数据。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "pydicom",
+      "pydicom"
+    ]
+  },
+  {
+    "id": "tool-gdcm",
+    "name": "GDCM",
+    "category": "影像浏览与归档",
+    "url": "https://sourceforge.net/projects/gdcm/",
+    "publisher": "GDCM",
+    "description": "DICOM 格式与像素编码转换库。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "gdcm",
+      "GDCM"
+    ]
+  },
+  {
+    "id": "tool-plastimatch",
+    "name": "Plastimatch",
+    "category": "影像处理",
+    "url": "https://plastimatch.org/",
+    "publisher": "Plastimatch",
+    "description": "影像配准、重采样和放疗轮廓格式转换。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "plastimatch",
+      "Plastimatch"
+    ]
+  },
+  {
+    "id": "tool-skimage",
+    "name": "scikit-image",
+    "category": "影像处理",
+    "url": "https://scikit-image.org/",
+    "publisher": "scikit-image",
+    "description": "从二值标签提取等值面，并进行区域形态分析。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "skimage",
+      "scikit-image"
+    ]
+  },
+  {
+    "id": "tool-pytorch",
+    "name": "PyTorch",
+    "category": "智能分割",
+    "url": "https://pytorch.org/",
+    "publisher": "PyTorch",
+    "description": "深度学习模型的张量计算与推理环境。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "pytorch",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": "tool-ohif",
+    "name": "OHIF Viewer",
+    "category": "影像浏览与归档",
+    "url": "https://github.com/OHIF/Viewers",
+    "publisher": "OHIF",
+    "description": "基于浏览器的 DICOM 序列阅览器，可连接影像服务。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "ohif",
+      "OHIF Viewer"
+    ]
+  },
+  {
+    "id": "tool-cornerstone3d",
+    "name": "Cornerstone3D",
+    "category": "影像浏览与归档",
+    "url": "https://www.cornerstonejs.org/",
+    "publisher": "Cornerstone3D",
+    "description": "网页端体绘制、分割覆盖与交互标注组件。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "cornerstone3d",
+      "Cornerstone3D"
+    ]
+  },
+  {
+    "id": "tool-orthanc",
+    "name": "Orthanc",
+    "category": "影像浏览与归档",
+    "url": "https://www.orthanc-server.com/",
+    "publisher": "Orthanc",
+    "description": "轻量 DICOM 存档与 REST 服务，可接入 DICOMweb 插件。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "orthanc",
+      "Orthanc"
+    ]
+  },
+  {
+    "id": "tool-dcm4chee",
+    "name": "dcm4chee",
+    "category": "影像浏览与归档",
+    "url": "https://www.dcm4che.org/",
+    "publisher": "dcm4chee",
+    "description": "影像归档与 DICOM 服务集成，适合评估 PACS 工作流。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "dcm4chee",
+      "dcm4chee"
+    ]
+  },
+  {
+    "id": "tool-dicomweb",
+    "name": "DICOMweb",
+    "category": "影像浏览与归档",
+    "url": "https://www.dicomstandard.org/using/dicomweb",
+    "publisher": "DICOMweb",
+    "description": "影像检索、存取和传输的 Web 服务规范。",
+    "rights": "标准文档，按 DICOM 官方发布条款使用。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "dicomweb",
+      "DICOMweb"
+    ]
+  },
+  {
+    "id": "tool-dcmtk",
+    "name": "DCMTK",
+    "category": "影像浏览与归档",
+    "url": "https://github.com/DCMTK/dcmtk",
+    "publisher": "DCMTK",
+    "description": "DICOM 标签查看、文件读写与传输工具集。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "dcmtk",
+      "DCMTK"
+    ]
+  },
+  {
+    "id": "tool-weasis",
+    "name": "Weasis",
+    "category": "影像浏览与归档",
+    "url": "https://weasis.org/en/",
+    "publisher": "Weasis",
+    "description": "桌面影像浏览与多序列查看，用于模型对照。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "weasis",
+      "Weasis"
+    ]
+  },
+  {
+    "id": "tool-volview",
+    "name": "VolView",
+    "category": "影像浏览与归档",
+    "url": "https://volview.kitware.com/",
+    "publisher": "VolView",
+    "description": "浏览器中的医学体积查看、切片与三维渲染。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "volview",
+      "VolView"
+    ]
+  },
+  {
+    "id": "tool-mitk",
+    "name": "MITK",
+    "category": "影像处理",
+    "url": "https://www.mitk.org/",
+    "publisher": "MITK",
+    "description": "医学影像交互分割与三维可视化工作台。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "mitk",
+      "MITK"
+    ]
+  },
+  {
+    "id": "tool-highdicom",
+    "name": "highdicom",
+    "category": "影像浏览与归档",
+    "url": "https://highdicom.readthedocs.io/",
+    "publisher": "highdicom",
+    "description": "在 pydicom 之上组织 DICOM SEG 和结构化报告。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "highdicom",
+      "highdicom"
+    ]
+  },
+  {
+    "id": "tool-simvascular",
+    "name": "SimVascular",
+    "category": "介入与血管建模",
+    "url": "https://simvascular.ucsd.edu/",
+    "publisher": "SimVascular",
+    "description": "从血管几何、网格到血流数值模拟的研究工作流。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "simvascular",
+      "SimVascular"
+    ]
+  },
+  {
+    "id": "tool-slicerheart",
+    "name": "SlicerHeart",
+    "category": "介入与血管建模",
+    "url": "https://slicerheart.github.io/",
+    "publisher": "SlicerHeart",
+    "description": "心血管体数据、瓣膜和器械几何的 Slicer 扩展。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "iliac",
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "slicerheart",
+      "SlicerHeart"
+    ]
+  },
+  {
+    "id": "tool-slicerigt",
+    "name": "SlicerIGT",
+    "category": "介入与血管建模",
+    "url": "https://github.com/SlicerIGT/SlicerIGT",
+    "publisher": "SlicerIGT",
+    "description": "显示与记录空间变换、跟踪工具和导航场景。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "slicerigt",
+      "SlicerIGT"
+    ]
+  },
+  {
+    "id": "tool-openigtlink",
+    "name": "OpenIGTLink",
+    "category": "介入与血管建模",
+    "url": "https://www.openigtlink.org/",
+    "publisher": "OpenIGTLink",
+    "description": "连接影像与定位设备的软件通信协议。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "openigtlink",
+      "OpenIGTLink"
+    ]
+  },
+  {
+    "id": "tool-plus",
+    "name": "PLUS Toolkit",
+    "category": "介入与血管建模",
+    "url": "https://plustoolkit.github.io/",
+    "publisher": "PLUS Toolkit",
+    "description": "超声、跟踪数据采集与空间校准的研究工具。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "plus",
+      "PLUS Toolkit"
+    ]
+  },
+  {
+    "id": "tool-sofa",
+    "name": "SOFA",
+    "category": "介入与血管建模",
+    "url": "https://www.sofa-framework.org/",
+    "publisher": "SOFA",
+    "description": "可变形材料和接触仿真的研究框架。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "sofa",
+      "SOFA"
+    ]
+  },
+  {
+    "id": "tool-openfoam",
+    "name": "OpenFOAM",
+    "category": "介入与血管建模",
+    "url": "https://www.openfoam.com/",
+    "publisher": "OpenFOAM",
+    "description": "流体数值计算与边界条件试验，需独立验证求解假设。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "openfoam",
+      "OpenFOAM"
+    ]
+  },
+  {
+    "id": "tool-blender",
+    "name": "Blender",
+    "category": "网格与渲染",
+    "url": "https://github.com/blender/blender",
+    "publisher": "blender",
+    "description": "Blender bpy 5.3.1 在 Colab CPU 生成两个原创示意对象，导出 GLB 并保存 .blend。工作台不常驻 Blender。",
+    "rights": "Blender 程序采用 GPL，素材和扩展按其自身授权。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "blender",
+      "Blender"
+    ]
+  },
+  {
+    "id": "tool-paraview",
+    "name": "ParaView",
+    "category": "网格与渲染",
+    "url": "https://www.paraview.org/",
+    "publisher": "ParaView",
+    "description": "浏览模拟网格、流线和随时间变化的计算结果。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "paraview",
+      "ParaView"
+    ]
+  },
+  {
+    "id": "tool-pyvista",
+    "name": "PyVista",
+    "category": "网格与渲染",
+    "url": "https://pyvista.org/",
+    "publisher": "PyVista",
+    "description": "Python 中调用 VTK，检查三角面、边界与表面简化。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "pyvista",
+      "PyVista"
+    ]
+  },
+  {
+    "id": "tool-vtkjs",
+    "name": "vtk.js",
+    "category": "网格与渲染",
+    "url": "https://kitware.github.io/vtk-js/",
+    "publisher": "vtk.js",
+    "description": "将 VTK 可视化管线部署到 WebGL 画布。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "vtkjs",
+      "vtk.js"
+    ]
+  },
+  {
+    "id": "tool-open3d",
+    "name": "Open3D",
+    "category": "网格与渲染",
+    "url": "https://www.open3d.org/",
+    "publisher": "Open3D",
+    "description": "处理点云、配准、多边形网格和表面法线。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "open3d",
+      "Open3D"
+    ]
+  },
+  {
+    "id": "tool-meshlab",
+    "name": "MeshLab",
+    "category": "网格与渲染",
+    "url": "https://www.meshlab.net/",
+    "publisher": "MeshLab",
+    "description": "检查网格缺陷、重算法线与简化密集表面。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "meshlab",
+      "MeshLab"
+    ]
+  },
+  {
+    "id": "tool-freecad",
+    "name": "FreeCAD",
+    "category": "网格与渲染",
+    "url": "https://www.freecad.org/",
+    "publisher": "FreeCAD",
+    "description": "参数化实体建模和 CAD 零件装配。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "freecad",
+      "FreeCAD"
+    ]
+  },
+  {
+    "id": "tool-cadquery",
+    "name": "CadQuery",
+    "category": "网格与渲染",
+    "url": "https://cadquery.readthedocs.io/",
+    "publisher": "CadQuery",
+    "description": "用 Python 脚本定义可重复的参数化器械外形。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "cadquery",
+      "CadQuery"
+    ]
+  },
+  {
+    "id": "tool-trimesh",
+    "name": "Trimesh",
+    "category": "网格与渲染",
+    "url": "https://trimsh.org/",
+    "publisher": "Trimesh",
+    "description": "读取 STL，统计闭合性、面数与欧拉特征数。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "Colab 已实测",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "trimesh",
+      "Trimesh"
+    ]
+  },
+  {
+    "id": "tool-vedo",
+    "name": "vedo",
+    "category": "网格与渲染",
+    "url": "https://vedo.embl.es/",
+    "publisher": "vedo",
+    "description": "基于 VTK 的网格、点云和体数据交互展示。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "vedo",
+      "vedo"
+    ]
+  },
+  {
+    "id": "tool-napari",
+    "name": "napari",
+    "category": "影像处理",
+    "url": "https://napari.org/",
+    "publisher": "napari",
+    "description": "按图层检查多维体数据与标签重叠。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "napari",
+      "napari"
+    ]
+  },
+  {
+    "id": "tool-nndetection",
+    "name": "nnDetection",
+    "category": "智能分割",
+    "url": "https://github.com/MIC-DKFZ/nnDetection",
+    "publisher": "MIC-DKFZ",
+    "description": "医学体数据目标检测框架，结果需要独立评估。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "nndetection",
+      "nnDetection"
+    ]
+  },
+  {
+    "id": "tool-medsam",
+    "name": "MedSAM",
+    "category": "智能分割",
+    "url": "https://github.com/bowang-lab/MedSAM",
+    "publisher": "bowang-lab",
+    "description": "研究提示驱动的医学分割，模型许可需独立核实。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "medsam",
+      "MedSAM"
+    ]
+  },
+  {
+    "id": "tool-three",
+    "name": "Three.js",
+    "category": "网格与渲染",
+    "url": "https://threejs.org/",
+    "publisher": "Three.js",
+    "description": "当前工作台的交互画布、材质、相机和图层渲染。",
+    "rights": "Three.js r160，MIT，已随工作台附带许可证。",
+    "access_status": "工作台内置",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "three",
+      "Three.js"
+    ]
+  },
+  {
+    "id": "tool-muxer",
+    "name": "mp4-muxer",
+    "category": "网格与渲染",
+    "url": "https://github.com/Vanilagy/mp4-muxer",
+    "publisher": "Vanilagy",
+    "description": "将浏览器编码的视频帧封装为 MP4；项目已停止维护，当前锁定版本。",
+    "rights": "5.2.2，MIT，保留原始许可声明。",
+    "access_status": "工作台内置",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "muxer",
+      "mp4-muxer"
+    ]
+  },
+  {
+    "id": "tool-nifti",
+    "name": "NIfTI",
+    "category": "影像浏览与归档",
+    "url": "https://nifti.nimh.nih.gov/",
+    "publisher": "NIfTI",
+    "description": "查阅医学体数据的文件头、坐标变换和空间单位定义。",
+    "rights": "格式规范；实现代码及测试数据单独核对。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "nifti",
+      "NIfTI"
+    ]
+  },
+  {
+    "id": "tool-khronos",
+    "name": "glTF Validator",
+    "category": "网格与渲染",
+    "url": "https://github.com/KhronosGroup/glTF-Validator",
+    "publisher": "KhronosGroup",
+    "description": "检查 GLB 的结构、属性与 glTF 规范一致性。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "khronos",
+      "glTF Validator"
+    ]
+  },
+  {
+    "id": "tool-3dslicer-liver",
+    "name": "Slicer-Liver",
+    "category": "介入与血管建模",
+    "url": "https://github.com/ALive-research/Slicer-Liver",
+    "publisher": "ALive-research",
+    "description": "肝脏影像、血管及分段研究的 Slicer 扩展。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "3dslicer-liver",
+      "Slicer-Liver"
+    ]
+  },
+  {
+    "id": "tool-slicervmtk",
+    "name": "SlicerVMTK",
+    "category": "介入与血管建模",
+    "url": "https://github.com/vmtk/SlicerExtension-VMTK",
+    "publisher": "vmtk",
+    "description": "在 Slicer 中完成血管分割、中心线和分支分析。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "介入与血管建模",
+      "slicervmtk",
+      "SlicerVMTK"
+    ]
+  },
+  {
+    "id": "tool-dcmqi",
+    "name": "dcmqi",
+    "category": "影像浏览与归档",
+    "url": "https://github.com/QIICR/dcmqi",
+    "publisher": "QIICR",
+    "description": "在研究标签图和 DICOM 定量对象之间转换。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "dcmqi",
+      "dcmqi"
+    ]
+  },
+  {
+    "id": "tool-elastix",
+    "name": "elastix",
+    "category": "影像处理",
+    "url": "https://elastix.dev/",
+    "publisher": "elastix",
+    "description": "配置刚性、仿射与形变配准参数并执行变换。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "elastix",
+      "elastix"
+    ]
+  },
+  {
+    "id": "tool-ants",
+    "name": "ANTs",
+    "category": "影像处理",
+    "url": "https://github.com/ANTsX/ANTs",
+    "publisher": "ANTsX",
+    "description": "多模态配准、偏场校正和图谱映射研究。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "ants",
+      "ANTs"
+    ]
+  },
+  {
+    "id": "tool-itksnap",
+    "name": "ITK-SNAP",
+    "category": "影像处理",
+    "url": "https://github.com/pyushkevich/itksnap",
+    "publisher": "pyushkevich",
+    "description": "手工和半自动器官轮廓标注与切片检查。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像处理",
+      "itksnap",
+      "ITK-SNAP"
+    ]
+  },
+  {
+    "id": "tool-dcm2niix",
+    "name": "dcm2niix",
+    "category": "影像浏览与归档",
+    "url": "https://github.com/rordenlab/dcm2niix",
+    "publisher": "rordenlab",
+    "description": "影像格式转换至 NIfTI，转换并不保证完成脱敏。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "dcm2niix",
+      "dcm2niix"
+    ]
+  },
+  {
+    "id": "tool-dicom3tools",
+    "name": "dicom3tools",
+    "category": "影像浏览与归档",
+    "url": "https://www.dclunie.com/dicom3tools.html",
+    "publisher": "dicom3tools",
+    "description": "检查 DICOM 信息对象和编码一致性。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "影像浏览与归档",
+      "dicom3tools",
+      "dicom3tools"
+    ]
+  },
+  {
+    "id": "tool-openvdb",
+    "name": "OpenVDB",
+    "category": "网格与渲染",
+    "url": "https://www.openvdb.org/",
+    "publisher": "OpenVDB",
+    "description": "用稀疏体表示组织体积与距离场，支持三维特效制作。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "openvdb",
+      "OpenVDB"
+    ]
+  },
+  {
+    "id": "tool-mitsuba",
+    "name": "Mitsuba 3",
+    "category": "网格与渲染",
+    "url": "https://www.mitsuba-renderer.org/",
+    "publisher": "Mitsuba 3",
+    "description": "离线物理渲染、材质与光照研究。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "mitsuba",
+      "Mitsuba 3"
+    ]
+  },
+  {
+    "id": "tool-draco",
+    "name": "Draco",
+    "category": "网格与渲染",
+    "url": "https://github.com/google/draco",
+    "publisher": "google",
+    "description": "压缩网格和点云以减少网络传输量。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "网格与渲染",
+      "draco",
+      "Draco"
+    ]
+  },
+  {
+    "id": "tool-totalseg-slicer",
+    "name": "SlicerTotalSegmentator",
+    "category": "智能分割",
+    "url": "https://github.com/lassoan/SlicerTotalSegmentator",
+    "publisher": "lassoan",
+    "description": "为 Slicer 接入 TotalSegmentator 的扩展入口。",
+    "rights": "只登记项目入口。安装或再分发前检查代码、插件和模型权重的独立许可。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "totalseg-slicer",
+      "SlicerTotalSegmentator"
+    ]
+  },
+  {
+    "id": "tool-monai-zoo",
+    "name": "MONAI Model Zoo",
+    "category": "智能分割",
+    "url": "https://github.com/Project-MONAI/model-zoo",
+    "publisher": "Project-MONAI",
+    "description": "查找预训练医学模型及模型卡，按具体模型核对许可。",
+    "rights": "逐个检查模型卡的许可证、训练来源与支持的输入。",
+    "access_status": "外部工具",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "智能分割",
+      "monai-zoo",
+      "MONAI Model Zoo"
+    ]
+  }
+]

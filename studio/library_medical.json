@@ -1,0 +1,264 @@
+[
+  {
+    "id": "ref-vascular-malformations",
+    "name": "血管畸形",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/vascular-malformations",
+    "description": "比较血管异常的类型和示意范围。",
+    "scenes": [
+      "iliac",
+      "cerebral"
+    ],
+    "tags": [
+      "vascular-malformations",
+      "血管畸形"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-venacavafilter",
+    "name": "下腔静脉滤器",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/venacavafilter",
+    "description": "滤器形态、下腔静脉及置入与回收概念。",
+    "scenes": [
+      "iliac"
+    ],
+    "tags": [
+      "venacavafilter",
+      "下腔静脉滤器"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-kidney-biopsy",
+    "name": "肾活检",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/kidney-biopsy",
+    "description": "肾脏及取样组织的空间关系。",
+    "scenes": [
+      "renal"
+    ],
+    "tags": [
+      "kidney-biopsy",
+      "肾活检"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-vasc-access",
+    "name": "血管通路",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/vasc_access",
+    "description": "血管通路、导管类型和用途说明。",
+    "scenes": [
+      "iliac"
+    ],
+    "tags": [
+      "vasc_access",
+      "血管通路"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-biopsy",
+    "name": "肝脏活检",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/biopsy",
+    "description": "肝组织与影像引导取样的关系。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "biopsy",
+      "肝脏活检"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-biliary",
+    "name": "胆道介入",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/biliary",
+    "description": "胆管、引流与支架的基础概念。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "biliary",
+      "胆道介入"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-nlungbiop",
+    "name": "肺结节活检",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/nlungbiop",
+    "description": "肺部取样与胸膜位置关系。",
+    "scenes": [
+      "lung"
+    ],
+    "tags": [
+      "nlungbiop",
+      "肺结节活检"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-percabscessdrn",
+    "name": "经皮脓肿引流",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/PercAbscessDrn",
+    "description": "积液腔与引流导管的示意关系。",
+    "scenes": [
+      "hepatic",
+      "renal"
+    ],
+    "tags": [
+      "percabscessdrn",
+      "经皮脓肿引流"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-ureteralnephro",
+    "name": "肾造瘘与输尿管支架",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/ureteralnephro",
+    "description": "肾集合系统与引流路径的对照。",
+    "scenes": [
+      "renal"
+    ],
+    "tags": [
+      "ureteralnephro",
+      "肾造瘘与输尿管支架"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-tips",
+    "name": "经颈静脉肝内门体分流术 TIPS",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/tips",
+    "description": "门静脉与肝静脉之间分流通道的空间概念。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "tips",
+      "经颈静脉肝内门体分流术 TIPS"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-cathembol",
+    "name": "导管栓塞",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/cathembol",
+    "description": "区分血管、栓塞材料和示意目标。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "cathembol",
+      "导管栓塞"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-angiocath",
+    "name": "导管血管造影",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/angiocath",
+    "description": "影像、血管投影与导管的关系。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "angiocath",
+      "导管血管造影"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-thoracostomy",
+    "name": "胸腔引流",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/thoracostomy",
+    "description": "胸膜腔与引流管相对位置。",
+    "scenes": [
+      "lung"
+    ],
+    "tags": [
+      "thoracostomy",
+      "胸腔引流"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  },
+  {
+    "id": "ref-venography",
+    "name": "静脉造影",
+    "category": "术式知识",
+    "publisher": "ACR / RSNA · RadiologyInfo",
+    "url": "https://www.radiologyinfo.org/en/info/venography",
+    "description": "静脉显影与回流方向的基础概念。",
+    "scenes": [
+      "iliac"
+    ],
+    "tags": [
+      "venography",
+      "静脉造影"
+    ],
+    "checked": "2026-12-15",
+    "access_status": "专业参考",
+    "rights": "仅提供原始患者教育页面链接及原创摘要，不复制原图或视频。"
+  }
+]

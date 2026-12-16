@@ -1,0 +1,4259 @@
+{
+ "checked": "2026-12-15",
+ "queries": {
+  "education-physical": {
+   "topic": "education",
+   "query": "SRC:MED AND (TITLE_ABS:(\"interventional radiology\" OR endovascular) AND TITLE_ABS:(\"3D printing\" OR \"three-dimensional printing\" OR \"physical model\" OR phantom) AND TITLE_ABS:(education OR training OR simulation)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 140,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "education-reconstruction": {
+   "topic": "education",
+   "query": "SRC:MED AND (TITLE_ABS:(\"interventional radiology\" OR endovascular) AND TITLE_ABS:(\"3D reconstruction\" OR \"three-dimensional reconstruction\" OR \"augmented reality\" OR \"virtual reality\") AND TITLE_ABS:(navigation OR training OR visualization)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 158,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "devices-training": {
+   "topic": "devices",
+   "query": "SRC:MED AND (TITLE_ABS:(catheter OR guidewire OR stent) AND TITLE_ABS:(endovascular OR \"interventional radiology\") AND TITLE_ABS:(simulation OR simulator OR \"3D printed\" OR phantom)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 539,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "devices-phantoms": {
+   "topic": "devices",
+   "query": "SRC:MED AND (TITLE_ABS:(vascular OR endovascular OR angiography) AND TITLE_ABS:(\"patient-specific phantom\" OR \"vascular phantom\" OR \"3D printed model\")) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 236,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "hepatic-embolization": {
+   "topic": "hepatic",
+   "query": "SRC:MED AND (TITLE_ABS:(\"liver tumor\" OR \"hepatic artery\" OR chemoembolization OR radioembolization) AND TITLE_ABS:(embolization OR chemoembolization OR radioembolization) AND TITLE_ABS:(\"cone-beam\" OR \"3D\" OR segmentation OR reconstruction)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 635,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "hepatic-biopsy": {
+   "topic": "hepatic",
+   "query": "SRC:MED AND (TITLE_ABS:(\"liver biopsy\" OR \"biliary drainage\" OR \"biliary intervention\") AND TITLE_ABS:(\"image-guided\" OR \"CT-guided\" OR ultrasound OR navigation OR \"3D\")) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 2967,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "renal-intervention": {
+   "topic": "renal",
+   "query": "SRC:MED AND (TITLE_ABS:(\"renal biopsy\" OR \"renal embolization\" OR nephrostomy) AND TITLE_ABS:(\"image-guided\" OR \"CT-guided\" OR ultrasound OR navigation OR \"3D\")) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 1126,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "renal-reconstruction": {
+   "topic": "renal",
+   "query": "SRC:MED AND (TITLE_ABS:(\"renal artery\" OR \"renal angiomyolipoma\") AND TITLE_ABS:(embolization OR navigation) AND TITLE_ABS:(reconstruction OR \"three-dimensional\" OR \"cone-beam\" OR imaging)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 265,
+   "fetched": 12,
+   "selected": 10,
+   "pages": 2,
+   "selectedBeforeTitleScreen": 0
+  },
+  "iliac-vascular": {
+   "topic": "iliac",
+   "query": "SRC:MED AND (TITLE_ABS:(\"iliac artery\" OR \"iliac vein\") AND TITLE_ABS:(stent OR angioplasty) AND TITLE_ABS:(imaging OR reconstruction OR \"3D\" OR segmentation)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 526,
+   "fetched": 12,
+   "selected": 8,
+   "pages": 2,
+   "selectedBeforeTitleScreen": 0
+  },
+  "cerebral-models": {
+   "topic": "cerebral",
+   "query": "SRC:MED AND (TITLE_ABS:(\"intracranial aneurysm\" OR \"cerebral aneurysm\") AND TITLE_ABS:(coiling OR embolization OR endovascular) AND TITLE_ABS:(\"3D printing\" OR \"three-dimensional printing\" OR simulation OR phantom)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 78,
+   "fetched": 12,
+   "selected": 11,
+   "pages": 2,
+   "selectedBeforeTitleScreen": 0
+  },
+  "cerebral-imaging": {
+   "topic": "cerebral",
+   "query": "SRC:MED AND (TITLE_ABS:(neurointervention OR \"intracranial aneurysm\") AND TITLE_ABS:(navigation OR \"augmented reality\" OR \"cone-beam\" OR \"3D reconstruction\")) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 74,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "lung-ablation": {
+   "topic": "lung",
+   "query": "SRC:MED AND (TITLE_ABS:(\"lung ablation\" OR \"lung tumor\" OR \"pulmonary nodule\") AND TITLE_ABS:(ablation OR biopsy) AND TITLE_ABS:(navigation OR \"3D\" OR \"cone-beam\" OR \"image-guided\" OR reconstruction)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 128,
+   "fetched": 12,
+   "selected": 11,
+   "pages": 2,
+   "selectedBeforeTitleScreen": 0
+  },
+  "venous-tips": {
+   "topic": "venous",
+   "query": "SRC:MED AND (TITLE_ABS:(\"transjugular intrahepatic portosystemic shunt\" OR \"portal vein embolization\") AND TITLE_ABS:(\"three-dimensional\" OR \"3D\" OR \"cone-beam\" OR navigation OR reconstruction OR fusion)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 168,
+   "fetched": 7,
+   "selected": 7,
+   "pages": 3,
+   "selectedBeforeTitleScreen": 0
+  },
+  "venous-access": {
+   "topic": "venous",
+   "query": "SRC:MED AND (TITLE_ABS:(\"vascular access\" OR \"central venous catheter\") AND TITLE_ABS:(\"ultrasound-guided\" OR \"image-guided\") AND TITLE_ABS:(simulation OR phantom OR training OR visualization)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 264,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  },
+  "drainage-guidance": {
+   "topic": "education",
+   "query": "SRC:MED AND (TITLE_ABS:(\"percutaneous drainage\" OR \"abscess drainage\" OR thoracostomy) AND TITLE_ABS:(\"image-guided\" OR \"CT-guided\" OR \"ultrasound-guided\") AND TITLE_ABS:(technique OR imaging OR navigation OR training)) AND FIRST_PDATE:[2000-01-01 TO 2026-12-15] NOT PUB_TYPE:\"retracted publication\" NOT PUB_TYPE:\"retraction of publication\"",
+   "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "hitCount": 309,
+   "fetched": 36,
+   "selected": 22,
+   "pages": 1,
+   "selectedBeforeTitleScreen": 22
+  }
+ },
+ "provenance": {
+  "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "sourceFilter": "MED",
+  "checked": "2026-12-15",
+  "resultType": "core",
+  "articleContentStored": false,
+  "existingFile": "app/studio/literature.json",
+  "existingSha256": "cda3fd1e3c6b741174de920a7770a6b6e303ac295e09853658a4e08046d6f3cd",
+  "existingRecords": 189,
+  "newRecords": 242,
+  "openFullTextLinks": 130,
+  "queries": 15,
+  "unavailableQueries": 0,
+  "selectedBeforeTitleScreen": 267,
+  "exclusions": {
+   "invalid_or_retracted": 4,
+   "off_scope_previously_selected": 25,
+   "off_scope_title": 7
+  },
+  "topics": {
+   "education": 53,
+   "cerebral": 30,
+   "devices": 45,
+   "lung": 11,
+   "venous": 29,
+   "hepatic": 44,
+   "renal": 28,
+   "iliac": 8
+  }
+ },
+ "records": [
+  {
+   "pmid": "33881672",
+   "title": "Systematic review of three-dimensional printing for simulation training of interventional radiology trainees.",
+   "journal": "3D printing in medicine",
+   "date": "2021-04-21",
+   "doi": "10.1186/s41205-021-00102-y",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33881672/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC8059217",
+   "fullTextUrl": "https://europepmc.org/articles/PMC8059217",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC8059217"
+   }
+  },
+  {
+   "pmid": "34993691",
+   "title": "Three-dimensional printing-assisted precision microcatheter shaping in intracranial aneurysm coiling.",
+   "journal": "Neurosurgical review",
+   "date": "2022-01-06",
+   "doi": "10.1007/s10143-021-01703-1",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34993691/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "36808089",
+   "title": "Letter to the Editor. The need for further research on difficult ICA navigation in transradial neurointervention.",
+   "journal": "Journal of neurosurgery",
+   "date": "2023-02-17",
+   "doi": "10.3171/2023.1.jns239",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36808089/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "36900036",
+   "title": "Artificial Intelligence, Augmented Reality, and Virtual Reality Advances and Applications in Interventional Radiology.",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "date": "2023-02-27",
+   "doi": "10.3390/diagnostics13050892",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36900036/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC10000832",
+   "fullTextUrl": "https://europepmc.org/articles/PMC10000832",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC10000832"
+   }
+  },
+  {
+   "pmid": "37137320",
+   "title": "Importance and potential of simulation training in interventional radiology.",
+   "journal": "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin",
+   "date": "2023-05-03",
+   "doi": "10.1055/a-2066-8009",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37137320/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "37181546",
+   "title": "Virtual simulation with AneuShape™ software for microcatheter shaping in intracranial aneurysm coiling: a validation study.",
+   "journal": "Frontiers in neurology",
+   "date": "2023-04-26",
+   "doi": "10.3389/fneur.2023.1095266",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37181546/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC10169654",
+   "fullTextUrl": "https://europepmc.org/articles/PMC10169654",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC10169654"
+   }
+  },
+  {
+   "pmid": "37350047",
+   "title": "Endovascular treatment simulations using a novel in vitro brain arteriovenous malformation model based on three-dimensional printing millifluidic technology.",
+   "journal": "Interventional neuroradiology : journal of peritherapeutic neuroradiology, surgical procedures and related neurosciences",
+   "date": "2023-06-22",
+   "doi": "10.1177/15910199231184605",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37350047/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC13434157"
+  },
+  {
+   "pmid": "37460915",
+   "title": "Comparative verification of control methodology for robotic interventional neuroradiology procedures.",
+   "journal": "International journal of computer assisted radiology and surgery",
+   "date": "2023-07-17",
+   "doi": "10.1007/s11548-023-02991-2",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37460915/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC10589154",
+   "fullTextUrl": "https://europepmc.org/articles/PMC10589154",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC10589154"
+   }
+  },
+  {
+   "pmid": "37600319",
+   "title": "Augmented reality-The way forward in patient education for intracranial aneurysms? A qualitative exploration of views, expectations and preferences of patients suffering from an unruptured intracranial aneurysm regarding augmented reality in patient education.",
+   "journal": "Frontiers in bioengineering and biotechnology",
+   "date": "2023-08-04",
+   "doi": "10.3389/fbioe.2023.1204643",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37600319/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC10436540",
+   "fullTextUrl": "https://europepmc.org/articles/PMC10436540",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC10436540"
+   }
+  },
+  {
+   "pmid": "37984704",
+   "title": "Radial artery occlusion after aneurysm treatment using the rist guide catheter: Single center cohort study.",
+   "journal": "Journal of neuroradiology = Journal de neuroradiologie",
+   "date": "2023-11-19",
+   "doi": "10.1016/j.neurad.2023.11.004",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37984704/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "38071031",
+   "title": "Virtual and Augmented Reality in Interventional Radiology: Current Applications, Challenges, and Future Directions.",
+   "journal": "Techniques in vascular and interventional radiology",
+   "date": "2023-09-01",
+   "doi": "10.1016/j.tvir.2023.100919",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38071031/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC11152052"
+  },
+  {
+   "pmid": "38230209",
+   "title": "Ablation for Single Pulmonary Nodules, Primary or Metastatic. Εndobronchial Ablation Systems or Percutaneous.",
+   "journal": "Journal of Cancer",
+   "date": "2024-01-01",
+   "doi": "10.7150/jca.90494",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38230209/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC10788723",
+   "fullTextUrl": "https://europepmc.org/articles/PMC10788723",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC10788723"
+   }
+  },
+  {
+   "pmid": "38262518",
+   "title": "Virtual diluted cone beam CT for device apposition assessment during endovascular treatment of intracranial aneurysm: A technical note.",
+   "journal": "Journal of neuroradiology = Journal de neuroradiologie",
+   "date": "2024-01-21",
+   "doi": "10.1016/j.neurad.2024.01.003",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38262518/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "38508386",
+   "title": "Optimizing Patient Care: A Multicentric Study on the Clinical Impact of Sim&Size™ Simulation Software in Intracranial Aneurysm Treatment With Pipeline Embolization Devices.",
+   "journal": "World neurosurgery",
+   "date": "2024-03-18",
+   "doi": "10.1016/j.wneu.2024.03.052",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38508386/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "38544579",
+   "title": "Augmented Reality in Interventional Radiology: Transforming Training Paradigms.",
+   "journal": "Cureus",
+   "date": "2024-02-25",
+   "doi": "10.7759/cureus.54907",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38544579/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC10966374",
+   "fullTextUrl": "https://europepmc.org/articles/PMC10966374",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC10966374"
+   }
+  },
+  {
+   "pmid": "38829913",
+   "title": "Accuracy and feasibility in building a personalized 3D printed femoral pseudoaneurysm model for endovascular training.",
+   "journal": "PloS one",
+   "date": "2024-06-03",
+   "doi": "10.1371/journal.pone.0304506",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38829913/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC11146720",
+   "fullTextUrl": "https://europepmc.org/articles/PMC11146720",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC11146720"
+   }
+  },
+  {
+   "pmid": "38958338",
+   "title": "Dynamic computed tomography angiography for noninvasive diagnosis of bow Hunter's syndrome: a case report.",
+   "journal": "Einstein (Sao Paulo, Brazil)",
+   "date": "2024-07-01",
+   "doi": "10.31744/einstein_journal/2024rc0582",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38958338/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC11196086",
+   "fullTextUrl": "https://europepmc.org/articles/PMC11196086",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC11196086"
+   }
+  },
+  {
+   "pmid": "38986364",
+   "title": "Utility of catheter-shaping using mixed-reality devices in cerebral aneurysm coil embolization.",
+   "journal": "Clinical neurology and neurosurgery",
+   "date": "2024-07-02",
+   "doi": "10.1016/j.clineuro.2024.108412",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38986364/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39054630",
+   "title": "Mixed reality in interventional radiology: a focus on first clinical use of XR90 augmented reality-based visualization and navigation platform.",
+   "journal": "Expert review of medical devices",
+   "date": "2024-07-25",
+   "doi": "10.1080/17434440.2024.2379925",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39054630/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39254598",
+   "title": "Neph-ex: a 3D printed interventional radiology training tool for nephrostomy exchange.",
+   "journal": "The British journal of radiology",
+   "date": "2024-11-01",
+   "doi": "10.1093/bjr/tqae184",
+   "topics": [
+    "education",
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39254598/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39277349",
+   "title": "3-Dimensional printing in vascular disease: From manufacturer to clinical use.",
+   "journal": "Seminars in vascular surgery",
+   "date": "2024-08-13",
+   "doi": "10.1053/j.semvascsurg.2024.08.002",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39277349/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39285065",
+   "title": "Development of a High-Fidelity Benchtop Model for Simultaneous Flow, Pressure, and Imaging Assessment of Transarterial Embolization Procedures.",
+   "journal": "Cardiovascular engineering and technology",
+   "date": "2024-09-16",
+   "doi": "10.1007/s13239-024-00749-8",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39285065/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC13011375"
+  },
+  {
+   "pmid": "39352972",
+   "title": "High accuracy patient-specific 3D coronary reconstruction from angiography and intravascular optical coherence tomography.",
+   "journal": "Optics letters",
+   "date": "2024-10-01",
+   "doi": "10.1364/ol.537693",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39352972/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39366404",
+   "title": "Acceptance and feasibility of an augmented reality-based navigation system with optical tracking for percutaneous procedures in interventional radiology - a simulation-based phantom study.",
+   "journal": "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin",
+   "date": "2024-10-04",
+   "doi": "10.1055/a-2416-1080",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39366404/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39522573",
+   "title": "Intraoperative position system guided with augmented reality improves the learning curve of endovascular navigation in endovascular-naïve operators.",
+   "journal": "Journal of vascular surgery",
+   "date": "2024-11-08",
+   "doi": "10.1016/j.jvs.2024.10.074",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39522573/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39552354",
+   "title": "Planning the use of endografts in the endovascular repair of complex abdominal and thoraco-abdominal aortic lesions leveraging 3D printing.",
+   "journal": "Expert review of medical devices",
+   "date": "2024-12-05",
+   "doi": "10.1080/17434440.2024.2431724",
+   "topics": [
+    "education",
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39552354/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "39750112",
+   "title": "Augmented Reality for Surgical Navigation: A Review of Advanced Needle Guidance Systems for Percutaneous Tumor Ablation.",
+   "journal": "Radiology. Imaging cancer",
+   "date": "2025-01-01",
+   "doi": "10.1148/rycan.230154",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39750112/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC11791678"
+  },
+  {
+   "pmid": "39795536",
+   "title": "In-House Fabrication and Validation of 3D-Printed Custom-Made Medical Devices for Planning and Simulation of Peripheral Endovascular Therapies.",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "date": "2024-12-25",
+   "doi": "10.3390/diagnostics15010008",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39795536/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC11719810",
+   "fullTextUrl": "https://europepmc.org/articles/PMC11719810",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC11719810"
+   }
+  },
+  {
+   "pmid": "39806207",
+   "title": "Comparison between ruptured anterior choroidal artery aneurysms and ruptured intracranial aneurysms in other locations in relation to aneurysm dimensions at rupture.",
+   "journal": "Acta neurochirurgica",
+   "date": "2025-01-13",
+   "doi": "10.1007/s00701-025-06425-7",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39806207/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC11729082",
+   "fullTextUrl": "https://europepmc.org/articles/PMC11729082",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC11729082"
+   }
+  },
+  {
+   "pmid": "39871262",
+   "title": "Outcome-based simulation training for ultrasound-guided central venous catheter placement: clinical impact on preventing mechanical complications.",
+   "journal": "BMC medical education",
+   "date": "2025-01-28",
+   "doi": "10.1186/s12909-025-06739-1",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39871262/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC11773738",
+   "fullTextUrl": "https://europepmc.org/articles/PMC11773738",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC11773738"
+   }
+  },
+  {
+   "pmid": "39944658",
+   "title": "Application of three-dimensional printing in the planning and execution of aortic aneurysm repair.",
+   "journal": "Frontiers in cardiovascular medicine",
+   "date": "2025-01-29",
+   "doi": "10.3389/fcvm.2024.1485267",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39944658/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC11814437",
+   "fullTextUrl": "https://europepmc.org/articles/PMC11814437",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC11814437"
+   }
+  },
+  {
+   "pmid": "40153208",
+   "title": "Current applications and future perspectives of extended reality in radiology.",
+   "journal": "La Radiologia medica",
+   "date": "2025-03-28",
+   "doi": "10.1007/s11547-025-02001-2",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40153208/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12185561",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12185561",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12185561"
+   }
+  },
+  {
+   "pmid": "40156739",
+   "title": "Effectiveness of a virtual reality-based interventional radiology simulator for medical student education.",
+   "journal": "Japanese journal of radiology",
+   "date": "2025-03-29",
+   "doi": "10.1007/s11604-025-01771-z",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40156739/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12287170",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12287170",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12287170"
+   }
+  },
+  {
+   "pmid": "40187153",
+   "title": "Single session segmentation and live registration for augmented reality image guidance of cryoneurolysis.",
+   "journal": "Clinical imaging",
+   "date": "2025-03-04",
+   "doi": "10.1016/j.clinimag.2025.110440",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40187153/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40202365",
+   "title": "Three-Dimensional Transjugular Intrahepatic Portosystemic Shunt Geometry Predicts Shunt Dysfunction.",
+   "journal": "Alimentary pharmacology & therapeutics",
+   "date": "2025-04-09",
+   "doi": "10.1111/apt.70133",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40202365/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12074561",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12074561",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12074561"
+   }
+  },
+  {
+   "pmid": "40239765",
+   "title": "Carotid Artery Stenting Using Sheathless 8Fr Optimo Balloon Guide Catheter System via Transradial Access.",
+   "journal": "Annals of vascular surgery",
+   "date": "2025-04-15",
+   "doi": "10.1016/j.avsg.2025.03.031",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40239765/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40246548",
+   "title": "Remote Robotic Neurointervention: Overcoming Procedural and Connectivity Challenges.",
+   "journal": "AJNR. American journal of neuroradiology",
+   "date": "2025-10-01",
+   "doi": "10.3174/ajnr.a8807",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40246548/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC12633671"
+  },
+  {
+   "pmid": "40366269",
+   "title": "Rarely Seen, Highly Significant: Aberrant Distal Esophageal Artery in TARE Treatments.",
+   "journal": "Clinical nuclear medicine",
+   "date": "2025-05-13",
+   "doi": "10.1097/rlu.0000000000005974",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40366269/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40553296",
+   "title": "A simulation environment for robot-assisted endovascular interventions.",
+   "journal": "International journal of computer assisted radiology and surgery",
+   "date": "2025-06-24",
+   "doi": "10.1007/s11548-025-03458-2",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40553296/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12575544",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12575544",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12575544"
+   }
+  },
+  {
+   "pmid": "40580594",
+   "title": "Percutaneous electromagnetic navigation system for computed tomography (CT)-guided liver ablation: how far can we insert the antenna in the first scan?",
+   "journal": "Clinical radiology",
+   "date": "2025-06-05",
+   "doi": "10.1016/j.crad.2025.106967",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40580594/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40580758",
+   "title": "Safety profile of trans-radial approach (TRA) in patients with radial artery loop in neurointervention: retrospective analysis of a TRA-dedicated neurovascular center experience over 4 years.",
+   "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+   "date": "2025-06-27",
+   "doi": "10.1016/j.jocn.2025.111400",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40580758/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40595176",
+   "title": "Hemodynamic assessment of rupture risk during growth stages in middle cerebral artery aneurysms treated with coiling.",
+   "journal": "Scientific reports",
+   "date": "2025-07-01",
+   "doi": "10.1038/s41598-025-07757-1",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40595176/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12217776",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12217776",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12217776"
+   }
+  },
+  {
+   "pmid": "40599997",
+   "title": "Early Detection of Contrast-Induced Encephalopathy Using Somatosensory Evoked Potential Monitoring during Coil Embolization of an Intracranial Aneurysm.",
+   "journal": "Journal of neuroendovascular therapy",
+   "date": "2025-06-28",
+   "doi": "10.5797/jnet.cr.2025-0039",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40599997/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12213068",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12213068",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12213068"
+   }
+  },
+  {
+   "pmid": "40628858",
+   "title": "Smartwatch-based wrist tremor assessment in neurosurgical simulator training.",
+   "journal": "Scientific reports",
+   "date": "2025-07-08",
+   "doi": "10.1038/s41598-025-08244-3",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40628858/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12238482",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12238482",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12238482"
+   }
+  },
+  {
+   "pmid": "40650357",
+   "title": "A Multicenter Comparative Study on Two Techniques for Creating Multifenestrated Physician-Modified Stent Grafts in the Treatment of Aortic Arch Pathologies.",
+   "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+   "date": "2025-07-11",
+   "doi": "10.1177/15266028251352801",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40650357/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40759608",
+   "title": "[Safety and Efficacy of Transcatheter Arterial Embolization for Renal Angiomyolipoma in Aichi Medical University Hospital].",
+   "journal": "Hinyokika kiyo. Acta urologica Japonica",
+   "date": "2025-07-01",
+   "doi": "10.14989/actauroljap_71_7_213",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40759608/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40784848",
+   "title": "Rates of volume reduction after selective arterial embolization for renal angiomyolipoma.",
+   "journal": "Urologic oncology",
+   "date": "2025-08-09",
+   "doi": "10.1016/j.urolonc.2025.06.021",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40784848/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC12342641"
+  },
+  {
+   "pmid": "40864210",
+   "title": "Utilization of a novel radio-opaque 3D printed phantom for simulation training of CT-guided interventional procedure.",
+   "journal": "Irish journal of medical science",
+   "date": "2025-08-27",
+   "doi": "10.1007/s11845-025-04070-8",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40864210/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "40868794",
+   "title": "Modulating CT Attenuation of Polyvinyl Alcohol Cryogels for Individualized Training Phantoms in Interventional Radiology: A Proof-of-Concept Study.",
+   "journal": "Gels (Basel, Switzerland)",
+   "date": "2025-08-20",
+   "doi": "10.3390/gels11080664",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40868794/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12385827",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12385827",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12385827"
+   }
+  },
+  {
+   "pmid": "40880876",
+   "title": "Development of an Affordable Silicone Phantom of The Kidney with 3D Printed Mould for Ultrasound Guided Percutaneous Nephrolithotomy Training in Indonesia.",
+   "journal": "F1000Research",
+   "date": "2025-07-23",
+   "doi": "10.12688/f1000research.156046.2",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40880876/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12381629",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12381629",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12381629"
+   }
+  },
+  {
+   "pmid": "40901582",
+   "title": "Optimal guiding methods for transjugular intrahepatic portosystemic shunt creation: Characteristics of intravascular ultrasound vs other techniques.",
+   "journal": "World journal of hepatology",
+   "date": "2025-08-01",
+   "doi": "10.4254/wjh.v17.i8.109496",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40901582/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12400442",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12400442",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12400442"
+   }
+  },
+  {
+   "pmid": "40901598",
+   "title": "Modern approach to hepatocellular carcinoma treatment.",
+   "journal": "World journal of hepatology",
+   "date": "2025-08-01",
+   "doi": "10.4254/wjh.v17.i8.107873",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40901598/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12400437",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12400437",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12400437"
+   }
+  },
+  {
+   "pmid": "40901957",
+   "title": "Hybrid pneumatic-hydraulic actuation for MRI-guided robotic stereotactic neurointervention.",
+   "journal": "Science advances",
+   "date": "2025-09-03",
+   "doi": "10.1126/sciadv.ady3624",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40901957/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12407083",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12407083",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12407083"
+   }
+  },
+  {
+   "pmid": "40922841",
+   "title": "Simulation-Based Training in Aortic Aneurysm Surgery: Toward a New Educational Standard.",
+   "journal": "Cureus",
+   "date": "2025-08-08",
+   "doi": "10.7759/cureus.89611",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40922841/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12414441",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12414441",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12414441"
+   }
+  },
+  {
+   "pmid": "41001080",
+   "title": "Recanalization of the Portal Vein and Transjugular Intrahepatic Portosystemic Shunt (PVR-TIPS) as an Aid for Live Donor Liver Transplantation in Cirrhotic Patients with Portal Vein Thrombosis.",
+   "journal": "Interventional radiology (Higashimatsuyama-shi (Japan)",
+   "date": "2025-09-03",
+   "doi": "10.22575/interventionalradiology.2024-0041",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41001080/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12460037",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12460037",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12460037"
+   }
+  },
+  {
+   "pmid": "41029216",
+   "title": "Process-oriented feedback for ultrasound-guided central venous access training: a randomized controlled trial.",
+   "journal": "BMC anesthesiology",
+   "date": "2025-09-30",
+   "doi": "10.1186/s12871-025-03341-2",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41029216/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12481974",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12481974",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12481974"
+   }
+  },
+  {
+   "pmid": "41036150",
+   "title": "Transrectal Endoscopic Ultrasound-Guided Drainage of a Deep Pelvic Abscess in a Postoperative Pediatric Patient: A Case Report.",
+   "journal": "Clinical case reports",
+   "date": "2025-09-29",
+   "doi": "10.1002/ccr3.71012",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41036150/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12479203",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12479203",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12479203"
+   }
+  },
+  {
+   "pmid": "41070957",
+   "title": "Real-Time Remote Telerobotic Magnetic Navigation for Endovascular Simulated Stroke Thrombectomy Across 5700 Miles.",
+   "journal": "Operative neurosurgery (Hagerstown, Md.)",
+   "date": "2025-10-10",
+   "doi": "10.1227/ons.0000000000001790",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41070957/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41087232",
+   "title": "Evolving Precision in Image-Guided Lung Ablation: The Hybrid Operating Room Advantage.",
+   "journal": "Academic radiology",
+   "date": "2025-10-13",
+   "doi": "10.1016/j.acra.2025.10.007",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41087232/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41095754",
+   "title": "Selective Angiographic Roadmap Analysis (SARA) of Hepatocellular Carcinoma Feeding Arteries for Transarterial Chemoembolization.",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "date": "2025-10-08",
+   "doi": "10.3390/diagnostics15192533",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41095754/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12523393",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12523393",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12523393"
+   }
+  },
+  {
+   "pmid": "41104984",
+   "title": "The unseen hands: Elevating neurointerventional education through operator hand visualization.",
+   "journal": "Interventional neuroradiology : journal of peritherapeutic neuroradiology, surgical procedures and related neurosciences",
+   "date": "2025-10-17",
+   "doi": "10.1177/15910199251386178",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41104984/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC12534832"
+  },
+  {
+   "pmid": "41156226",
+   "title": "Robotic-Assisted Vascular Surgery: Current Landscape, Challenges, and Future Directions.",
+   "journal": "Journal of clinical medicine",
+   "date": "2025-10-17",
+   "doi": "10.3390/jcm14207353",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41156226/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12565110",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12565110",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12565110"
+   }
+  },
+  {
+   "pmid": "41227906",
+   "title": "In Vitro Degradation Studies of 3D-Printed Thermoplastic Polyurethane for the Design of Vascular Implant.",
+   "journal": "Materials (Basel, Switzerland)",
+   "date": "2025-10-29",
+   "doi": "10.3390/ma18214948",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41227906/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12608279",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12608279",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12608279"
+   }
+  },
+  {
+   "pmid": "41257160",
+   "title": "Image-Guided Thrombin Injection for Post-procedural Hematomas in Various Surgical Settings: A Case Series.",
+   "journal": "Cureus",
+   "date": "2025-10-18",
+   "doi": "10.7759/cureus.94879",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41257160/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12622864",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12622864",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12622864"
+   }
+  },
+  {
+   "pmid": "41276376",
+   "title": "Augmented Interventional Radiology via Augmented Reality.",
+   "journal": "Journal of vascular and interventional radiology : JVIR",
+   "date": "2025-12-01",
+   "doi": "10.1016/j.jvir.2025.09.010",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41276376/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41301195",
+   "title": "Towards Realistic 3D-Printed Phantoms for Aneurysm Clipping: Mechanical Characterisation of Basilar Arteries.",
+   "journal": "Bioengineering (Basel, Switzerland)",
+   "date": "2025-11-12",
+   "doi": "10.3390/bioengineering12111239",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41301195/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12649961",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12649961",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12649961"
+   }
+  },
+  {
+   "pmid": "41308048",
+   "title": "Early experience with the SmartGUIDE: A new generation of in-situ deflectable 0.014-inch guidewire.",
+   "journal": "Interventional neuroradiology : journal of peritherapeutic neuroradiology, surgical procedures and related neurosciences",
+   "date": "2025-11-27",
+   "doi": "10.1177/15910199251399461",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41308048/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12660130",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12660130",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12660130"
+   }
+  },
+  {
+   "pmid": "41339013",
+   "title": "[Comparison of Low-tube-voltage Images and Virtual Monoenergetic Images in CTA Imaging of the Head with Photon-counting Detector CT].",
+   "journal": "Nihon Hoshasen Gijutsu Gakkai zasshi",
+   "date": "2026-01-01",
+   "doi": "10.6009/jjrt.26-1558",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41339013/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41356926",
+   "title": "Percutaneous Abscess Drainage: Basic Techniques and Technical Tips.",
+   "journal": "Cureus",
+   "date": "2025-11-03",
+   "doi": "10.7759/cureus.95980",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41356926/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12675837",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12675837",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12675837"
+   }
+  },
+  {
+   "pmid": "41366609",
+   "title": "Teaching and evolution in surgical planning of robotic partial nephrectomy with 3D printing models.",
+   "journal": "Journal of robotic surgery",
+   "date": "2025-12-10",
+   "doi": "10.1007/s11701-025-03007-8",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41366609/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12689782",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12689782",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12689782"
+   }
+  },
+  {
+   "pmid": "41368850",
+   "title": "Physician Modification of the TREO Stent Graft Using a Customized 3D-Printed Template (TREO FIT, Terumo Aortic, UK).",
+   "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+   "date": "2025-12-10",
+   "doi": "10.1177/15266028251396288",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41368850/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41377884",
+   "title": "Ultrasound-guided percutaneous drainage of collections in difficult locations after pancreaticoduodenectomy: experiences from a single Chinese institution.",
+   "journal": "Gland surgery",
+   "date": "2025-11-25",
+   "doi": "10.21037/gs-2025-278",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41377884/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12685782",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12685782",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12685782"
+   }
+  },
+  {
+   "pmid": "41401568",
+   "title": "Validation of a TOPAS cone beam computed tomography (CBCT) Monte Carlo model towards personalised CBCT dosimetry in interventional radiology (IR).",
+   "journal": "Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)",
+   "date": "2025-12-15",
+   "doi": "10.1016/j.ejmp.2025.105690",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41401568/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41409390",
+   "title": "Improving cone-beam computed tomography image quality for transarterial therapy of liver malignancies: Evaluation of a motion correction algorithm with and without automated bone removal.",
+   "journal": "Journal of clinical imaging science",
+   "date": "2025-11-20",
+   "doi": "10.25259/jcis_150_2025",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41409390/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12707598",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12707598",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12707598"
+   }
+  },
+  {
+   "pmid": "41440931",
+   "title": "Artificial Intelligence Applications in Interventional Radiology.",
+   "journal": "Journal of personalized medicine",
+   "date": "2025-11-28",
+   "doi": "10.3390/jpm15120569",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41440931/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12733845",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12733845",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12733845"
+   }
+  },
+  {
+   "pmid": "41452379",
+   "title": "Intraoperative use of mixed reality (MR) in humans across surgical disciplines: a major review.",
+   "journal": "3D printing in medicine",
+   "date": "2025-12-26",
+   "doi": "10.1186/s41205-025-00305-7",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41452379/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12746634",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12746634",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12746634"
+   }
+  },
+  {
+   "pmid": "41454306",
+   "title": "Multimodal innovations and clinical applications of Robotic-assisted bronchoscopy in pulmonary nodule diagnosis: a review of recent advances.",
+   "journal": "BMC pulmonary medicine",
+   "date": "2025-12-26",
+   "doi": "10.1186/s12890-025-03936-y",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41454306/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12874743",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12874743",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12874743"
+   }
+  },
+  {
+   "pmid": "41456746",
+   "title": "Technical refinement in transjugular intrahepatic portosystemic shunt for cavernous transformation of the portal vein: role of endoscopic ultrasound-guided navigation (with video).",
+   "journal": "Gastrointestinal endoscopy",
+   "date": "2025-12-26",
+   "doi": "10.1016/j.gie.2025.12.272",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41456746/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41472120",
+   "title": "Educational Impact of a 3D Canine Vascular Simulator for Learning Anatomy and Interventional Radiology Techniques in Veterinary Training.",
+   "journal": "Veterinary sciences",
+   "date": "2025-11-29",
+   "doi": "10.3390/vetsci12121139",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41472120/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12737331",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12737331",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12737331"
+   }
+  },
+  {
+   "pmid": "41474232",
+   "title": "Consensus from the Asian conference on tumor ablation working group on image-guided thermal ablation for lung tumor: 10 key questions and answers.",
+   "journal": "Journal of cancer research and therapeutics",
+   "date": "2025-12-31",
+   "doi": "10.4103/jcrt.jcrt_1705_25",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41474232/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41482407",
+   "title": "A Meta-analysis on Interventional Metrics of Transjugular Intrahepatic Portosystemic Shunt Placement With Cone-beam Computed Tomography Guidance and Fluoroscopy Guidance.",
+   "journal": "In vivo (Athens, Greece)",
+   "date": "2026-01-01",
+   "doi": "10.21873/invivo.14194",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41482407/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12764225",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12764225",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12764225"
+   }
+  },
+  {
+   "pmid": "41497776",
+   "title": "Percutaneous Drainage of a Post-ERCP Liver Abscess: Successful Management of a Rare Complication-A Case Report.",
+   "journal": "Clinical case reports",
+   "date": "2026-01-04",
+   "doi": "10.1002/ccr3.71814",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41497776/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12765663",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12765663",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12765663"
+   }
+  },
+  {
+   "pmid": "41499004",
+   "title": "Embolization of a wide-necked aneurysm of the renal artery ostium using an Amplatzer vascular plug 2: a case report.",
+   "journal": "CVIR endovascular",
+   "date": "2026-01-07",
+   "doi": "10.1186/s42155-025-00607-1",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41499004/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12779785",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12779785",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12779785"
+   }
+  },
+  {
+   "pmid": "41507473",
+   "title": "CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange.",
+   "journal": "Cardiovascular and interventional radiology",
+   "date": "2026-01-08",
+   "doi": "10.1007/s00270-025-04328-9",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41507473/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12963180",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12963180",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12963180"
+   }
+  },
+  {
+   "pmid": "41509180",
+   "title": "Overtake Technique for Navigating 8Fr Emboguard Balloon Guide Catheter for Anterior Circulation Neurointervention.",
+   "journal": "Neurosurgery practice",
+   "date": "2026-01-08",
+   "doi": "10.1227/neuprac.0000000000000196",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41509180/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12778072",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12778072",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12778072"
+   }
+  },
+  {
+   "pmid": "41545596",
+   "title": "Three-dimensional printed neonatal cannulation phantom for ultrasound-guided vascular access training.",
+   "journal": "Scientific reports",
+   "date": "2026-01-16",
+   "doi": "10.1038/s41598-025-34863-x",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41545596/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12868720",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12868720",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12868720"
+   }
+  },
+  {
+   "pmid": "41551102",
+   "title": "Rare renal metastasis: Oligometastatic non-small cell lung cancer diagnosed with ultrasound guided renal biopsy.",
+   "journal": "Radiology case reports",
+   "date": "2026-01-02",
+   "doi": "10.1016/j.radcr.2025.12.012",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41551102/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12805101",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12805101",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12805101"
+   }
+  },
+  {
+   "pmid": "41574327",
+   "title": "Endoscopic Ultrasound-Guided Pelvic Abscess Drainage Especially for Pediatric Patients: A Report of Two Cases.",
+   "journal": "Case reports in gastroenterology",
+   "date": "2025-12-15",
+   "doi": "10.1159/000550073",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41574327/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12823109",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12823109",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12823109"
+   }
+  },
+  {
+   "pmid": "41608338",
+   "title": "Arterial and biliary complications after transarterial chemoembolization for hepatocellular carcinoma.",
+   "journal": "World journal of clinical oncology",
+   "date": "2026-01-01",
+   "doi": "10.5306/wjco.v17.i1.113618",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41608338/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12835986",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12835986",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12835986"
+   }
+  },
+  {
+   "pmid": "41617398",
+   "title": "Feasibility and Safety of 8F Guiding Catheter Navigation in Transradial Neurointervention for Unruptured Intracranial Aneurysms: A Propensity Score-Matched Comparison of Sheath-Based versus Sheathless Approaches.",
+   "journal": "AJNR. American journal of neuroradiology",
+   "date": "2026-02-03",
+   "doi": "10.3174/ajnr.a8987",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41617398/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41629486",
+   "title": "Sideways arterial reconstructions in liver transplantation: lateral infrarenal aorta and common right iliac artery for extra-anatomic rescue revascularization.",
+   "journal": "Updates in surgery",
+   "date": "2026-02-02",
+   "doi": "10.1007/s13304-026-02530-z",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41629486/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41687010",
+   "title": "A Homemade Low-Cost Agar-Agar Extracorporeal Membrane Oxygenation Cannulation Model for Extracorporeal Resuscitation Simulation.",
+   "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
+   "date": "2026-02-13",
+   "doi": "10.1097/mat.0000000000002664",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41687010/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41737070",
+   "title": "Recurrent Symptomatic Renal Angiomyolipoma After Selective Arterial Embolization: A Case Report.",
+   "journal": "Cureus",
+   "date": "2026-01-24",
+   "doi": "10.7759/cureus.102222",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41737070/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12928712",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12928712",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12928712"
+   }
+  },
+  {
+   "pmid": "41755970",
+   "title": "Engineering a High-Fidelity Neonatal Silicone Phantom: Development, Optimization, and User Evaluation of a 3D-Printed Vascular Access Model.",
+   "journal": "Cureus",
+   "date": "2026-01-26",
+   "doi": "10.7759/cureus.102315",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41755970/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12933378",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12933378",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12933378"
+   }
+  },
+  {
+   "pmid": "41787575",
+   "title": "Simulation-based training in ultrasound-guided pediatric central venous catheterization for anesthesiology residents: transfer to the clinical setting.",
+   "journal": "Advances in simulation (London, England)",
+   "date": "2026-03-05",
+   "doi": "10.1186/s41077-026-00428-9",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41787575/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12961813",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12961813",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12961813"
+   }
+  },
+  {
+   "pmid": "41792429",
+   "title": "Percutaneous nephrostomy guidance by a convolutional-neural-network-based optical coherence tomography endoscope.",
+   "journal": "Communications engineering",
+   "date": "2026-03-06",
+   "doi": "10.1038/s44172-026-00613-8",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41792429/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC12976127",
+   "fullTextUrl": "https://europepmc.org/articles/PMC12976127",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC12976127"
+   }
+  },
+  {
+   "pmid": "41846513",
+   "title": "Shape-Sensing Robotic Bronchoscopy With Simultaneous Biopsy of Multiple Ipsilateral and Bilateral Pulmonary Nodules.",
+   "journal": "Journal of bronchology & interventional pulmonology",
+   "date": "2026-03-18",
+   "doi": "10.1097/lbr.0000000000001060",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41846513/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "41883971",
+   "title": "Cone-beam CT-derived parenchymal blood volume imaging in transarterial chemoembolization for hypovascular hepatic metastases: a case report.",
+   "journal": "Frontiers in oncology",
+   "date": "2026-03-10",
+   "doi": "10.3389/fonc.2026.1778300",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41883971/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13008697",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13008697",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13008697"
+   }
+  },
+  {
+   "pmid": "41902734",
+   "title": "A Position Statement on Endovascular Models and Effectiveness Metrics for Mechanical Thrombectomy Navigation, on Behalf of the Stakeholder Taskforce for Artificial Intelligence-Assisted Robotic Thrombectomy (START).",
+   "journal": "Journal of the American Heart Association",
+   "date": "2026-03-28",
+   "doi": "10.1161/jaha.125.044931",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41902734/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13279122",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13279122",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13279122"
+   }
+  },
+  {
+   "pmid": "41902869",
+   "title": "Evaluation of 3D-printed vs. digital models in simulation-based training for iliac endovascular interventions.",
+   "journal": "3D printing in medicine",
+   "date": "2026-03-28",
+   "doi": "10.1186/s41205-026-00320-2",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41902869/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13063738",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13063738",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13063738"
+   }
+  },
+  {
+   "pmid": "41912492",
+   "title": "Biostable wireless sensor-integrated bioresorbable stent for real-time monitoring of vascular pressure and fractional flow reserve.",
+   "journal": "Microsystems & nanoengineering",
+   "date": "2026-03-31",
+   "doi": "10.1038/s41378-026-01182-8",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41912492/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13036031",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13036031",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13036031"
+   }
+  },
+  {
+   "pmid": "41931099",
+   "title": "Anomalous Right Coronary Artery Intervention Guided by Patient-Specific 3-Dimensional Printed Modeling.",
+   "journal": "JACC. Case reports",
+   "date": "2026-04-02",
+   "doi": "10.1016/j.jaccas.2026.107757",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41931099/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13184868",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13184868",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13184868"
+   }
+  },
+  {
+   "pmid": "42008834",
+   "title": "Percutaneous direct carotid puncture using an elastic needle for coil embolization of a ruptured cerebral aneurysm with right-sided aortic arch and carotid stenosis: illustrative case.",
+   "journal": "Journal of neurosurgery. Case lessons",
+   "date": "2026-04-20",
+   "doi": "10.3171/case25869",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42008834/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13097036",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13097036",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13097036"
+   }
+  },
+  {
+   "pmid": "42019534",
+   "title": "Endoscopic ultrasound-guided biliary drainage after failed ERCP: are we ready for definitive conclusions?",
+   "journal": "Endoscopy",
+   "date": "2026-04-22",
+   "doi": "10.1055/a-2793-0609",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42019534/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42021105",
+   "title": "[Investigation of Metal Artifacts Occurring in Axial Planes without Intracranial Metal Coils: A Phantom Study Using Area Detector CT].",
+   "journal": "Nihon Hoshasen Gijutsu Gakkai zasshi",
+   "date": "2026-01-01",
+   "doi": "10.6009/jjrt.26-1603",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42021105/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42039713",
+   "title": "Dependence of Resolution Properties on Display Field-of-view Size in Deep Learning-based Reconstruction Computed Tomography Images for Peripheral Vascular Imaging.",
+   "journal": "Journal of medical physics",
+   "date": "2026-01-01",
+   "doi": "10.4103/jmp.jmp_213_25",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42039713/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13105369",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13105369",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13105369"
+   }
+  },
+  {
+   "pmid": "42041711",
+   "title": "Percutaneous Image-Guided Non-Target Renal Biopsy in Cancer Patients: A Tertiary Cancer Center Experience.",
+   "journal": "Current oncology (Toronto, Ont.)",
+   "date": "2026-03-30",
+   "doi": "10.3390/curroncol33040192",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42041711/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13114481",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13114481",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13114481"
+   }
+  },
+  {
+   "pmid": "42047074",
+   "title": "Impact of 3D printing on vascular surgery training and preoperative planning.",
+   "journal": "Medicinski glasnik : official publication of the Medical Association of Zenica-Doboj Canton, Bosnia and Herzegovina",
+   "date": "2026-02-27",
+   "doi": "10.17392/1975-23-01",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42047074/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42049455",
+   "title": "Evaluation of AI-Driven Automatic Segmentation Algorithms for Lung Shunt Fraction Estimation in 90Y-Labeled Microsphere Therapy.",
+   "journal": "Journal of nuclear medicine technology",
+   "date": "2026-09-03",
+   "doi": "10.2967/jnmt.125.271114",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42049455/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42094098",
+   "title": "Acute cholecystitis in an intrahepatic duplicated gallbladder mimicking a liver abscess: The pivotal diagnostic role of percutaneous drainage.",
+   "journal": "Radiology case reports",
+   "date": "2026-04-28",
+   "doi": "10.1016/j.radcr.2026.03.068",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42094098/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13141026",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13141026",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13141026"
+   }
+  },
+  {
+   "pmid": "42099949",
+   "title": "Acute left ovarian vein thrombosis following percutaneous renal biopsy: A case report.",
+   "journal": "Radiology case reports",
+   "date": "2026-04-30",
+   "doi": "10.1016/j.radcr.2026.03.057",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42099949/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13145373",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13145373",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13145373"
+   }
+  },
+  {
+   "pmid": "42103297",
+   "title": "Musculoskeletal Interventions: The Past, Present, and Future.",
+   "journal": "Seminars in musculoskeletal radiology",
+   "date": "2026-05-08",
+   "doi": "10.1055/a-2818-3761",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42103297/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42105566",
+   "title": "A multipurpose flowing vascular phantom for microsurgical training and flap-monitoring research.",
+   "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
+   "date": "2026-05-04",
+   "doi": "10.1016/j.bjps.2026.04.036",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42105566/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42126732",
+   "title": "The effect of boosted injection of saline on contrast effect in angiography.",
+   "journal": "Radiological physics and technology",
+   "date": "2026-05-13",
+   "doi": "10.1007/s12194-026-01067-5",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42126732/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42128242",
+   "title": "Human upper limbs and low‑cost phantom models for ultrasound‑guided learning of peripheral vascular access.",
+   "journal": "Annals of anatomy = Anatomischer Anzeiger : official organ of the Anatomische Gesellschaft",
+   "date": "2026-05-12",
+   "doi": "10.1016/j.aanat.2026.152855",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42128242/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42144013",
+   "title": "Low-Cost homemade Agar-Based phantoms for Ultrasound-Guided procedure Training: A randomized educational trial.",
+   "journal": "European journal of radiology",
+   "date": "2026-05-13",
+   "doi": "10.1016/j.ejrad.2026.112934",
+   "topics": [
+    "education",
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42144013/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42157883",
+   "title": "Ultrasound-Guided Vascular Access Simulation-Based Educational Training Improves Skills and Confidence in Preclinical Medical Students: A Pilot Study.",
+   "journal": "Advances in medical education and practice",
+   "date": "2026-05-14",
+   "doi": "10.2147/amep.s604095",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42157883/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13182834",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13182834",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13182834"
+   }
+  },
+  {
+   "pmid": "42161488",
+   "title": "[Effect of Different Look Up Tables on Contrast Effect in Lower Limb Angiography Using the Frequency Subtraction Method].",
+   "journal": "Nihon Hoshasen Gijutsu Gakkai zasshi",
+   "date": "2026-01-01",
+   "doi": "10.6009/jjrt.26-1630",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42161488/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42164321",
+   "title": "Articulated Untethered Magnetic Actuators for Multimodal and Cross-Scale Operations.",
+   "journal": "Cyborg and bionic systems (Washington, D.C.)",
+   "date": "2026-05-19",
+   "doi": "10.34133/cbsystems.0560",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42164321/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13184954",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13184954",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13184954"
+   }
+  },
+  {
+   "pmid": "42186522",
+   "title": "Refractory pancreatic fistula following distal pancreatectomy successfully treated with N-butyl-2-cyanoacrylate and vascular embolization coils using a pull-through technique.",
+   "journal": "Journal of surgical case reports",
+   "date": "2026-05-24",
+   "doi": "10.1093/jscr/rjag358",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42186522/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13198713",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13198713",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13198713"
+   }
+  },
+  {
+   "pmid": "42194728",
+   "title": "The Influence of Stent-Strut Morphology on Iliac Limb Hemodynamics During EVAR in Compliant 3D-Printed Arterial Models.",
+   "journal": "Journal of clinical medicine",
+   "date": "2026-05-14",
+   "doi": "10.3390/jcm15103768",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42194728/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13207197",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13207197",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13207197"
+   }
+  },
+  {
+   "pmid": "42207295",
+   "title": "Interpretable machine learning model for predicting hemorrhage following ultrasound-guided percutaneous renal biopsy: a multicenter study.",
+   "journal": "Abdominal radiology (New York)",
+   "date": "2026-05-28",
+   "doi": "10.1007/s00261-026-05582-2",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42207295/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42217824",
+   "title": "Clinical Implementation of a Contour-Consistent Workflow for Activity Calculation and Post-Treatment SPECT/CT Dosimetry in Y-90 Glass Microsphere Radioembolization.",
+   "journal": "Journal of vascular and interventional radiology : JVIR",
+   "date": "2026-05-30",
+   "doi": "10.1016/j.jvir.2026.108872",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42217824/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42229072",
+   "title": "Superiority of ultrasound-DSP fusion over CT guidance for percutaneous nephrostomy in complex hydronephrosis: a propensity-matched multicenter cohort study demonstrating enhanced procedural efficiency and secondary ureteroscopy success.",
+   "journal": "Clinical radiology",
+   "date": "2026-05-06",
+   "doi": "10.1016/j.crad.2026.107376",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42229072/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42234063",
+   "title": "Patronus: patient-specific training setup for aortic aneurysm repair.",
+   "journal": "International journal of computer assisted radiology and surgery",
+   "date": "2026-06-03",
+   "doi": "10.1007/s11548-026-03715-y",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42234063/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13759687",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13759687",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13759687"
+   }
+  },
+  {
+   "pmid": "42258865",
+   "title": "SonoGuar: A Self-healing Hydrogel for Higher Fidelity Ultrasound-guided Procedure Training.",
+   "journal": "The western journal of emergency medicine",
+   "date": "2026-05-19",
+   "doi": "10.5811/westjem.48400",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42258865/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13246207",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13246207",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13246207"
+   }
+  },
+  {
+   "pmid": "42265528",
+   "title": "Catheter monitoring in intelligent endovascular navigation systems: interactive simulations and mixed reality for enhanced navigational awareness.",
+   "journal": "International journal of computer assisted radiology and surgery",
+   "date": "2026-06-09",
+   "doi": "10.1007/s11548-026-03731-y",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42265528/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42266864",
+   "title": "Flow Diverter Stents for Recurrent Intracranial Aneurysms after Stent-Assisted Coil Embolization: Safety, Efficacy, and Technical Considerations-A Comprehensive Review.",
+   "journal": "Journal of neuroendovascular therapy",
+   "date": "2026-06-06",
+   "doi": "10.5797/jnet.ra.2026-0061",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42266864/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42277807",
+   "title": "Ultrasound reliance and landmark-based proficiency in vascular access training: a multicenter cross-sectional survey of anesthesia trainees and teaching faculty in Eastern China.",
+   "journal": "BMC medical education",
+   "date": "2026-06-12",
+   "doi": "10.1186/s12909-026-09702-w",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42277807/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13483389",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13483389",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13483389"
+   }
+  },
+  {
+   "pmid": "42286857",
+   "title": "Ultrasound-guided percutaneous renal biopsy: Free-hand versus puncture attachment.",
+   "journal": "The Journal of international medical research",
+   "date": "2026-06-12",
+   "doi": "10.1177/03000605261455146",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42286857/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13263490",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13263490",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13263490"
+   }
+  },
+  {
+   "pmid": "42291701",
+   "title": "Anatomical deformation prediction using artificial intelligence for fusion imaging during aortic endovascular procedures.",
+   "journal": "Journal of vascular surgery cases and innovative techniques",
+   "date": "2026-05-04",
+   "doi": "10.1016/j.jvscit.2026.102297",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42291701/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13253116",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13253116",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13253116"
+   }
+  },
+  {
+   "pmid": "42297038",
+   "title": "Direct dilation-free stent delivery using a novel 0.035-inch guidewire in endoscopic ultrasound-guided biliary drainage: the new 'Flush surface' method.",
+   "journal": "Endoscopy",
+   "date": "2026-06-15",
+   "doi": "10.1055/a-2868-3185",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42297038/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13286086",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13286086",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13286086"
+   }
+  },
+  {
+   "pmid": "42306404",
+   "title": "Page Kidney Following Ruptured Renal Angiomyolipoma Managed With Selective Embolization: A Case Report.",
+   "journal": "Cureus",
+   "date": "2026-05-16",
+   "doi": "10.7759/cureus.108976",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42306404/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13267942",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13267942",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13267942"
+   }
+  },
+  {
+   "pmid": "42314902",
+   "title": "Custom Made Three Dimensional Printed Models for Pre-operative Planning and Simulation of Endovascular Treatment of Peripheral Artery Disease (3DPAD-1): A Single Blind Randomised Controlled Trial.",
+   "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+   "date": "2026-06-19",
+   "doi": "10.1016/j.ejvs.2026.06.035",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42314902/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42326266",
+   "title": "Assessment of Technical and Clinical Success of Percutaneous Transhepatic Biliary Drainage for Postoperative Bile Leaks: A Favorable Alternative to Early Surgical Revision?",
+   "journal": "Cureus",
+   "date": "2026-05-19",
+   "doi": "10.7759/cureus.109240",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42326266/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13280318",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13280318",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13280318"
+   }
+  },
+  {
+   "pmid": "42328052",
+   "title": "Utility of intraoperative 3-dimensional C-arm cone-beam computed tomography for hepatic transarterial chemoembolization.",
+   "journal": "Frontiers in veterinary science",
+   "date": "2026-06-04",
+   "doi": "10.3389/fvets.2026.1795904",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42328052/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13275348",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13275348",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13275348"
+   }
+  },
+  {
+   "pmid": "42328779",
+   "title": "Magnetic Control of Intravascular Collaborative Robotic (Cobot) Guidewire: Neurovascular Intervention Studies in Phantom and Swine Models.",
+   "journal": "Advanced healthcare materials",
+   "date": "2026-06-22",
+   "doi": "10.1002/adhm.71365",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42328779/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC13410658"
+  },
+  {
+   "pmid": "42335973",
+   "title": "Concurrent endoscopic ultrasound-guided biliary drainage and ultra-slim (6.5-French) cholangioscopy for malignant biliary obstruction: A one-procedure technical innovation.",
+   "journal": "Endoscopy",
+   "date": "2026-06-23",
+   "doi": "10.1055/a-2879-0393",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42335973/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13331709",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13331709",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13331709"
+   }
+  },
+  {
+   "pmid": "42336639",
+   "title": "Quantifying expert resistance perception from vessel wall deformation in intracranial catheter navigation.",
+   "journal": "Journal of neurointerventional surgery",
+   "date": "2026-06-23",
+   "doi": "10.1136/jnis-2026-025559",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42336639/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42351115",
+   "title": "Educational impact of a simulation-based renal biopsy workshop for medical students during nephrology clerkship.",
+   "journal": "BMC medical education",
+   "date": "2026-06-25",
+   "doi": "10.1186/s12909-026-09805-4",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42351115/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13556090",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13556090",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13556090"
+   }
+  },
+  {
+   "pmid": "42351577",
+   "title": "Current State and Future of Artificial Intelligence in Pediatric Interventional Radiology: A Narrative Review.",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "date": "2026-06-20",
+   "doi": "10.3390/diagnostics16121918",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42351577/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13297674",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13297674",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13297674"
+   }
+  },
+  {
+   "pmid": "42385737",
+   "title": "Is ERCP losing its dominance to endoscopic ultrasound-guided biliary drainage for malignant distal biliary obstruction?",
+   "journal": "Endoscopy",
+   "date": "2026-07-01",
+   "doi": "10.1055/a-2886-9022",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42385737/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42395701",
+   "title": "Photopolymerized radiopaque composites for long-term imaging in transcatheter arterial embolization.",
+   "journal": "RSC advances",
+   "date": "2026-07-02",
+   "doi": "10.1039/d6ra02716d",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42395701/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13326674",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13326674",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13326674"
+   }
+  },
+  {
+   "pmid": "42407086",
+   "title": "Cost-Effectiveness of Modalities of Palliative Biliary Drainage in Malignant Extrahepatic Biliary Obstruction.",
+   "journal": "Clinical and translational gastroenterology",
+   "date": "2026-07-06",
+   "doi": "10.14309/ctg.0000000000001062",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42407086/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13593249",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13593249",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13593249"
+   }
+  },
+  {
+   "pmid": "42413516",
+   "title": "A novel cold-cutting direct-deployment stent for endoscopic ultrasound-guided biliary drainage: a porcine feasibility study.",
+   "journal": "Endoscopy",
+   "date": "2026-07-07",
+   "doi": "10.1055/a-2885-8346",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42413516/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13372526",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13372526",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13372526"
+   }
+  },
+  {
+   "pmid": "42417983",
+   "title": "Extremely long celiac trunk continuing as the splenic artery with replaced right hepatic artery originating from the superior mesenteric artery: a rare anatomical variation.",
+   "journal": "Surgical and radiologic anatomy : SRA",
+   "date": "2026-07-08",
+   "doi": "10.1007/s00276-026-03946-3",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42417983/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42431372",
+   "title": "Postinsertion iliac vein stent position and relationship to contralateral deep vein thrombosis after unilateral iliac vein stenting.",
+   "journal": "Journal of vascular surgery. Venous and lymphatic disorders",
+   "date": "2026-07-10",
+   "doi": "10.1016/j.jvsv.2026.102577",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42431372/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13476616",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13476616",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13476616"
+   }
+  },
+  {
+   "pmid": "42437430",
+   "title": "Multi-modal Features Analysis and Performance Assessment for Endovascular Surgery Skills.",
+   "journal": "Annals of biomedical engineering",
+   "date": "2026-07-12",
+   "doi": "10.1007/s10439-026-04256-w",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42437430/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42438715",
+   "title": "Evaluation of a Portable Ultrasound System for Peripheral Intravenous Access: Performance and Safety in a Clinical Setting.",
+   "journal": "Medical devices (Auckland, N.Z.)",
+   "date": "2026-07-08",
+   "doi": "10.2147/mder.s631735",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42438715/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13356862",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13356862",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13356862"
+   }
+  },
+  {
+   "pmid": "42454789",
+   "title": "Endoscopic ultrasound-guided liver biopsy: refining a new approach.",
+   "journal": "Proceedings (Baylor University. Medical Center)",
+   "date": "2026-07-15",
+   "doi": "10.1080/08998280.2026.2701610",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42454789/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC13523953"
+  },
+  {
+   "pmid": "42463427",
+   "title": "Reconsidering the Clinical Significance of Histological Adequacy in Endoscopic Ultrasound-Guided Liver Biopsy.",
+   "journal": "Journal of gastroenterology and hepatology",
+   "date": "2026-07-16",
+   "doi": "10.1111/jgh.70597",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42463427/",
+   "source": "MED",
+   "openAccess": false,
+   "pmcid": "PMC13534275"
+  },
+  {
+   "pmid": "42468568",
+   "title": "A proof-of-concept study of sub-resolution hepatic vasculature modeling to assess dose heterogeneity in transarterial radioembolization.",
+   "journal": "Physics in medicine and biology",
+   "date": "2026-08-03",
+   "doi": "10.1088/1361-6560/ae8ca0",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42468568/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42473162",
+   "title": "Validation of a 3D-Printed Template for Fenestrations in Physician-Modified Endografts.",
+   "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+   "date": "2026-07-19",
+   "doi": "10.1177/15266028261467291",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42473162/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42480363",
+   "title": "Preoperative path planning for percutaneous renal biopsy using the hybrid sampling rapidly-exploring random tree (HS-RRT*) method.",
+   "journal": "Computer methods and programs in biomedicine",
+   "date": "2026-07-18",
+   "doi": "10.1016/j.cmpb.2026.109558",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42480363/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42484160",
+   "title": "Development and preliminary evaluation of a camera-assisted endovascular simulator using a three-dimensional printing.",
+   "journal": "Acta cirurgica brasileira",
+   "date": "2026-07-17",
+   "doi": "10.1590/acb413826",
+   "topics": [
+    "education",
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42484160/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13367115",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13367115",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13367115"
+   }
+  },
+  {
+   "pmid": "42492769",
+   "title": "Augmented and Virtual Reality for Preprocedural Planning in Hepatic Transarterial Interventional Oncology: A Pilot Study in 50 Cases.",
+   "journal": "Journal of vascular and interventional radiology : JVIR",
+   "date": "2026-07-23",
+   "doi": "10.1016/j.jvir.2026.108979",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42492769/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42527303",
+   "title": "A Multimodal Imaging Workflow for Intraprocedural Targeting of Endovascular Stentrode Deployment: Technical Feasibility in a Phantom Model.",
+   "journal": "AJNR. American journal of neuroradiology",
+   "date": "2026-12-08",
+   "doi": "10.3174/ajnr.a9551",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42527303/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42553010",
+   "title": "An open-source framework for image-based planning and PET/computed tomography dosimetry in yttrium-90 radioembolization.",
+   "journal": "Nuclear medicine communications",
+   "date": "2026-08-05",
+   "doi": "10.1097/mnm.0000000000002228",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42553010/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42553874",
+   "title": "Predictive simulation of coil mechanics uncovers shape-driven determinants of endovascular coiling efficacy in intracranial aneurysms.",
+   "journal": "APL bioengineering",
+   "date": "2026-08-04",
+   "doi": "10.1063/5.0312971",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42553874/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13437136",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13437136",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13437136"
+   }
+  },
+  {
+   "pmid": "42562635",
+   "title": "Ankyras simulation for flow diversion of intracranial aneurysms: a standardized workflow integrated clinical validation study.",
+   "journal": "Journal of neurointerventional surgery",
+   "date": "2026-08-06",
+   "doi": "10.1136/jnis-2026-025755",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42562635/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42562790",
+   "title": "Three-dimensional simulations for planning fenestrated/branched endografts in endovascular aneurysm repair for complex abdominal aortic aneurysm: a retrospective cohort study.",
+   "journal": "Therapeutic advances in cardiovascular disease",
+   "date": "2026-01-01",
+   "doi": "10.1177/17539447261457539",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42562790/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13451754",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13451754",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13451754"
+   }
+  },
+  {
+   "pmid": "42576071",
+   "title": "Predictive value of [99mTc]Tc-MAA SPECT/CT personalised dosimetry in 90Y radioembolization of hepatocellular carcinoma: a DOSISPHERE-01 ancillary study.",
+   "journal": "European journal of nuclear medicine and molecular imaging",
+   "date": "2026-08-11",
+   "doi": "10.1007/s00259-026-08079-8",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42576071/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13727850",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13727850",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13727850"
+   }
+  },
+  {
+   "pmid": "42580077",
+   "title": "Improved detection of endovascular stent fractures with photon counting computed tomography: A phantom study.",
+   "journal": "European journal of radiology",
+   "date": "2026-07-31",
+   "doi": "10.1016/j.ejrad.2026.113121",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42580077/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42583389",
+   "title": "The evolving role of interventional radiology in ophthalmology: advancements in imaging, therapeutic applications, and future prospects, a narrative review.",
+   "journal": "Annals of medicine and surgery (2012)",
+   "date": "2026-07-24",
+   "doi": "10.1097/ms9.0000000000005402",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42583389/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13460922",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13460922",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13460922"
+   }
+  },
+  {
+   "pmid": "42586416",
+   "title": "Cervical Positional Changes Alter Supra-Aortic Branching Geometry: Implications for Transradial Neurointervention.",
+   "journal": "World neurosurgery",
+   "date": "2026-08-12",
+   "doi": "10.1016/j.wneu.2026.125250",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42586416/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42598474",
+   "title": "Multistaged endovascular management of a complex extracranial internal carotid artery aneurysm using a new-generation flow diverter CARESTO® heal Stent and 3D printing simulation.",
+   "journal": "Postepy w kardiologii interwencyjnej = Advances in interventional cardiology",
+   "date": "2026-05-19",
+   "doi": "10.5114/aic.2026.161973",
+   "topics": [
+    "education",
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42598474/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13471007",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13471007",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13471007"
+   }
+  },
+  {
+   "pmid": "42603190",
+   "title": "Patient-specific static and dynamic 3D-printed models for planning endovascular repair of complex aortic disease with physician-modified stent grafts.",
+   "journal": "CVIR endovascular",
+   "date": "2026-08-15",
+   "doi": "10.1186/s42155-026-00755-y",
+   "topics": [
+    "education",
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42603190/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13477463",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13477463",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13477463"
+   }
+  },
+  {
+   "pmid": "42613737",
+   "title": "Cross-Sectional coaxial technique: optimizing specimen adequacy and safety in ultrasound-guided renal biopsy procedures.",
+   "journal": "Renal failure",
+   "date": "2026-08-18",
+   "doi": "10.1080/0886022x.2026.2656545",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42613737/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13491899",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13491899",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13491899"
+   }
+  },
+  {
+   "pmid": "42616093",
+   "title": "Development of a standardized intracranial vessel model from 3D time-of-flight magnetic resonance angiography data of the SHIP cohort.",
+   "journal": "Neuroradiology",
+   "date": "2026-08-19",
+   "doi": "10.1007/s00234-026-04147-w",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42616093/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13680334",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13680334",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13680334"
+   }
+  },
+  {
+   "pmid": "42632640",
+   "title": "Autonomous Vascular Access Devices: Current Solutions and Future Challenges.",
+   "journal": "Military medicine",
+   "date": "2026-08-22",
+   "doi": "10.1093/milmed/usag377",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42632640/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42634232",
+   "title": "Comment on \"Randomized Controlled Trial of Endoscopic Ultrasound-Guided Liver Biopsy Versus Percutaneous Liver Biopsy for Obtaining Histologically Adequate Specimens\".",
+   "journal": "Journal of gastroenterology and hepatology",
+   "date": "2026-08-23",
+   "doi": "10.1111/jgh.70688",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42634232/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42656107",
+   "title": "[Numerical simulation of coping strategies for the \"bird-beak\" phenomenon in thoracic endovascular aortic repair].",
+   "journal": "Sheng wu yi xue gong cheng xue za zhi = Journal of biomedical engineering = Shengwu yixue gongchengxue zazhi",
+   "date": "2026-08-01",
+   "doi": "10.7507/1001-5515.202511037",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42656107/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42662443",
+   "title": "Clinicopathological Spectrum of Pediatric Renal Biopsies: A Retrospective Observational Study From South India.",
+   "journal": "Cureus",
+   "date": "2026-08-20",
+   "doi": "10.7759/cureus.114894",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42662443/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13519859",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13519859",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13519859"
+   }
+  },
+  {
+   "pmid": "42669925",
+   "title": "Clinical treatment strategies and perioperative management of restenosis or secondary deep venous thrombosis after iliac vein balloon angioplasty.",
+   "journal": "Phlebology",
+   "date": "2026-08-30",
+   "doi": "10.1177/02683555261486513",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42669925/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42688765",
+   "title": "Patient-specific computational simulation for thoracic endovascular aortic repair in patients with Stanford type B aortic dissection.",
+   "journal": "Frontiers in cardiovascular medicine",
+   "date": "2026-08-19",
+   "doi": "10.3389/fcvm.2026.1821123",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42688765/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13535285",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13535285",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13535285"
+   }
+  },
+  {
+   "pmid": "42693749",
+   "title": "Lower eGFR is independently associated with embolization‑requiring severe bleeding after percutaneous renal biopsy: a matched case-control study with dose-respons e analysis.",
+   "journal": "Renal failure",
+   "date": "2026-09-03",
+   "doi": "10.1080/0886022x.2026.2714663",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42693749/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13552286",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13552286",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13552286"
+   }
+  },
+  {
+   "pmid": "42695016",
+   "title": "Cholecystocutaneous fistula complicating percutaneous drainage of a pericholecystic abscess, managed conservatively.",
+   "journal": "Journal of surgical case reports",
+   "date": "2026-09-03",
+   "doi": "10.1093/jscr/rjag799",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42695016/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13540740",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13540740",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13540740"
+   }
+  },
+  {
+   "pmid": "42707659",
+   "title": "The evolution of surrogate microspheres in transarterial radioembolization: from SPECT prediction to multimodal AI-guided precision dosimetry.",
+   "journal": "Theranostics",
+   "date": "2026-08-12",
+   "doi": "10.7150/thno.134985",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42707659/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13549141",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13549141",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13549141"
+   }
+  },
+  {
+   "pmid": "42717031",
+   "title": "POCUS for the general pediatrician: a narrative review of practical applications, policy, and training.",
+   "journal": "European journal of pediatrics",
+   "date": "2026-09-10",
+   "doi": "10.1007/s00431-026-07384-6",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42717031/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42717110",
+   "title": "Simulation and Virtual Reality as Training Modalities in Interventional Radiology: A Systematic Review.",
+   "journal": "Cardiovascular and interventional radiology",
+   "date": "2026-09-09",
+   "doi": "10.1007/s00270-026-04592-3",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42717110/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13841705",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13841705",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13841705"
+   }
+  },
+  {
+   "pmid": "42726130",
+   "title": "Augmented and virtual reality for preprocedural planning and intraprocedural guidance in transplant hepatic artery stenting.",
+   "journal": "Abdominal radiology (New York)",
+   "date": "2026-09-11",
+   "doi": "10.1007/s00261-026-05777-7",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42726130/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42728383",
+   "title": "User validation of an AI-assisted ultrasound guidance system for rapid vascular access.",
+   "journal": "European radiology",
+   "date": "2026-09-11",
+   "doi": "10.1007/s00330-026-12854-4",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42728383/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42729812",
+   "title": "Fabrication of anatomical sonographic phantoms through direct 3D-printing.",
+   "journal": "BJR open",
+   "date": "2026-01-01",
+   "doi": "10.1093/bjro/tzag017",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42729812/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13563663",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13563663",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13563663"
+   }
+  },
+  {
+   "pmid": "42733339",
+   "title": "Endoscopic retrograde cholangiopancreatography versus endoscopic ultrasound-guided primary biliary drainage for malignant distal biliary obstruction: a review.",
+   "journal": "Clinical endoscopy",
+   "date": "2026-09-14",
+   "doi": "10.5946/ce.2026.122",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42733339/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13624767",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13624767",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13624767"
+   }
+  },
+  {
+   "pmid": "42742383",
+   "title": "Helical 3D DSA for Whole-Head-and-Neck Vascular Imaging: Technical Development and First-in-Human Application.",
+   "journal": "Radiology",
+   "date": "2026-09-01",
+   "doi": "10.1148/radiol.260398",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42742383/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42752064",
+   "title": "Implementation of an Ultrasound-Guided Peripheral Access Training Program in a Pediatric Emergency Department.",
+   "journal": "Journal of emergency nursing",
+   "date": "2026-09-17",
+   "doi": "10.1016/j.jen.2026.08.009",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42752064/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42753744",
+   "title": "Contrast-enhanced endoscopic ultrasound for vascular mapping: a paradigm shift from target enhancement to danger marking in endoscopic ultrasound-guided biliary drainage.",
+   "journal": "Endoscopy",
+   "date": "2026-09-17",
+   "doi": "10.1055/a-2952-8509",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42753744/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13612144",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13612144",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13612144"
+   }
+  },
+  {
+   "pmid": "42755856",
+   "title": "Human placenta as a biological vascular model for endovascular training.",
+   "journal": "Frontiers in neurology",
+   "date": "2026-09-03",
+   "doi": "10.3389/fneur.2026.1856017",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42755856/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13581842",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13581842",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13581842"
+   }
+  },
+  {
+   "pmid": "42762301",
+   "title": "Predictors of clinically significant hemorrhage following ultrasound-guided percutaneous renal biopsy in pediatric patients.",
+   "journal": "Pediatric radiology",
+   "date": "2026-09-19",
+   "doi": "10.1007/s00247-026-06794-w",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42762301/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42768236",
+   "title": "Impact of catheter angle on microsphere distribution in transarterial radioembolization: an in silico study based on ex vivo porcine liver data.",
+   "journal": "Biomechanics and modeling in mechanobiology",
+   "date": "2026-09-21",
+   "doi": "10.1007/s10237-026-02115-0",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42768236/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13593647",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13593647",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13593647"
+   }
+  },
+  {
+   "pmid": "42769942",
+   "title": "High-Fidelity Simulation for Assessing Catheterization-Based Skills Among Trainees.",
+   "journal": "Journal of the Society for Cardiovascular Angiography & Interventions",
+   "date": "2026-06-30",
+   "doi": "10.1016/j.jscai.2026.105499",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42769942/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13591528",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13591528",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13591528"
+   }
+  },
+  {
+   "pmid": "42770076",
+   "title": "Balloon-Assisted Squid 12 Embolization of a Renal Angiomyolipoma With Imaging Findings Suggestive of Arteriovenous Communication: A Technical Report.",
+   "journal": "Cureus",
+   "date": "2026-08-22",
+   "doi": "10.7759/cureus.114989",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42770076/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13592439",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13592439",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13592439"
+   }
+  },
+  {
+   "pmid": "42770883",
+   "title": "Bench testing of bridging stent-grafts in fenestrated and branched endovascular aortic repair: a scoping review.",
+   "journal": "The Journal of cardiovascular surgery",
+   "date": "2026-08-01",
+   "doi": "10.23736/s0021-9509.26.13686-6",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42770883/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42771494",
+   "title": "Percutaneous Renal Biopsy of Native Kidneys in Adults: A Single Center 40-Year Experience.",
+   "journal": "Kidney360",
+   "date": "2026-09-22",
+   "doi": "10.34067/kid.0000001362",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42771494/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42782619",
+   "title": "May-Thurner Syndrome Presenting as Extensive Left Iliofemoral Deep-vein Thrombosis with Inferior Vena Cava Extension Following Lower Limb Fracture Fixation: A Computed Tomography Venography.",
+   "journal": "Annals of African medicine",
+   "date": "2026-09-24",
+   "doi": "10.4103/aam.aam_330_26",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42782619/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42796372",
+   "title": "Current Evidence on Endoscopic Biliary Drainage in the Era of Surgically Altered Anatomy: A Narrative Review.",
+   "journal": "Medicina (Kaunas, Lithuania)",
+   "date": "2026-09-14",
+   "doi": "10.3390/medicina62091766",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42796372/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13609357",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13609357",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13609357"
+   }
+  },
+  {
+   "pmid": "42801913",
+   "title": "Plastic stent-based management versus metal stent exposure for lifelong biliary drainage in unresectable malignant hilar biliary obstruction.",
+   "journal": "Endoscopy",
+   "date": "2026-11-25",
+   "doi": "10.1055/a-2964-4838",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42801913/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42806723",
+   "title": "A motion-compensated reconstruction algorithm improves reader-assessed cone-beam CT image quality during TACE.",
+   "journal": "Minimally invasive therapy & allied technologies : MITAT : official journal of the Society for Minimally Invasive Therapy",
+   "date": "2026-09-28",
+   "doi": "10.1080/13645706.2026.2734220",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42806723/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42809029",
+   "title": "Transition from a detector-dose-based to a CNR-based cerebral angiography system: evaluation of image quality and radiation dose.",
+   "journal": "Radiological physics and technology",
+   "date": "2026-09-29",
+   "doi": "10.1007/s12194-026-01141-y",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42809029/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13740081",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13740081",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13740081"
+   }
+  },
+  {
+   "pmid": "42823562",
+   "title": "Angio-CT does not increase patient radiation exposure compared to conventional cone-beam CT for intra-arterial liver procedures.",
+   "journal": "European radiology",
+   "date": "2026-10-02",
+   "doi": "10.1007/s00330-026-12906-9",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42823562/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42830972",
+   "title": "Inflammatory Pseudotumor of the liver mimicking peritoneal Carcinomatosis: a diagnostic challenge.",
+   "journal": "Oxford medical case reports",
+   "date": "2026-10-04",
+   "doi": "10.1093/omcr/omag185",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42830972/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13634198",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13634198",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13634198"
+   }
+  },
+  {
+   "pmid": "42838444",
+   "title": "Impact on Renal Function, Tumor Volume, and Complications of Transarterial Embolization for Renal Angiomyolipomas: An Evidence-Based Systematic Review and Meta-analysis.",
+   "journal": "Journal of vascular and interventional radiology : JVIR",
+   "date": "2026-10-06",
+   "doi": "10.1016/j.jvir.2026.109113",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42838444/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42838699",
+   "title": "Same-day diagnosis and robotic resection of rare primary pulmonary melanoma: a robotic bronchoscopy-guided approach.",
+   "journal": "BMJ case reports",
+   "date": "2026-10-06",
+   "doi": "10.1136/bcr-2026-272596",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42838699/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42841770",
+   "title": "AASLD EXPO: Liver biopsy.",
+   "journal": "Hepatology (Baltimore, Md.)",
+   "date": "2026-10-07",
+   "doi": "10.1097/hep.0000000000001828",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42841770/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42861103",
+   "title": "Feasibility of vault configuration of the Neuroform Atlas stent in the treatment of bifurcation intracranial aneurysm: clinical observation and hemodynamic simulation.",
+   "journal": "Quantitative imaging in medicine and surgery",
+   "date": "2026-08-30",
+   "doi": "10.21037/qims-2026-0958",
+   "topics": [
+    "cerebral"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42861103/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13654153",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13654153",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13654153"
+   }
+  },
+  {
+   "pmid": "42882847",
+   "title": "Dynamic Multi-Phase-Fused Photon-Counting CT for Pre-TACE Feeding Artery Mapping and DSA Procedural Road-Mapping in Hepatocellular Carcinoma.",
+   "journal": "Cancers",
+   "date": "2026-09-29",
+   "doi": "10.3390/cancers18193152",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42882847/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13664630",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13664630",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13664630"
+   }
+  },
+  {
+   "pmid": "42892646",
+   "title": "Multistage Preclinical Evaluation of MRI-Guided Stenting for Coarctation of the Aorta using in vitro and Porcine Models.",
+   "journal": "Cardiovascular and interventional radiology",
+   "date": "2026-10-17",
+   "doi": "10.1007/s00270-026-04642-w",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42892646/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13841691",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13841691",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13841691"
+   }
+  },
+  {
+   "pmid": "42894369",
+   "title": "Trans-Patch Retrograde Re-Entry During Hybrid Revascularization of an External Iliac Artery Chronic Total Occlusion: A Technical Note and Review of Re-Entry Strategies.",
+   "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+   "date": "2026-10-18",
+   "doi": "10.1002/ccd.70937",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42894369/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13826896",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13826896",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13826896"
+   }
+  },
+  {
+   "pmid": "42900942",
+   "title": "Impact of Ultrasound-Guided Peripheral Intravenous Training on Central Line Placement in the Emergency Department.",
+   "journal": "The western journal of emergency medicine",
+   "date": "2026-09-09",
+   "doi": "10.5811/westjem.58319",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42900942/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13660602",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13660602",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13660602"
+   }
+  },
+  {
+   "pmid": "42900954",
+   "title": "A Procedural Faculty Development Course for Emergency Physicians Practicing in Community and Academic Settings.",
+   "journal": "The western journal of emergency medicine",
+   "date": "2026-07-31",
+   "doi": "10.5811/westjem.61860",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42900954/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13660566",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13660566",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13660566"
+   }
+  },
+  {
+   "pmid": "42902040",
+   "title": "3D-DDN Faster R-CNN: Pulmonary Nodule Detection Through Cross-Slice Feature Fusion and Dynamic Displacement Modeling.",
+   "journal": "Journal of imaging informatics in medicine",
+   "date": "2026-10-20",
+   "doi": "10.1007/s10278-026-02432-x",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42902040/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42904742",
+   "title": "Microsurgical Clipping of a Posterior Communicating Artery-Incorporated Internal Carotid-Posterior Communicating Artery Aneurysm using Patient-Specific Three-Dimensional Aneurysm Models.",
+   "journal": "Neurology India",
+   "date": "2026-10-20",
+   "doi": "10.4103/neurol-india.neurol-india-d-26-00442",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42904742/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42909508",
+   "title": "AI-enhanced intraoperative decision-making in robotic surgery: from augmented reality navigation to foundation models.",
+   "journal": "Journal of robotic surgery",
+   "date": "2026-10-23",
+   "doi": "10.1007/s11701-026-04095-w",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42909508/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42938821",
+   "title": "Complications of Percutaneous Thermal Ablation of Primary and Metastatic Lung Tumors: Review of Prevention and Management Strategies.",
+   "journal": "Cancers",
+   "date": "2026-10-12",
+   "doi": "10.3390/cancers18203284",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42938821/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13702536",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13702536",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13702536"
+   }
+  },
+  {
+   "pmid": "42960307",
+   "title": "Ultrasound-Guided Vascular Access Training: A Single-Center Experience Using Gelatin-Based Simulation Models.",
+   "journal": "Cureus",
+   "date": "2026-09-29",
+   "doi": "10.7759/cureus.117123",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42960307/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13718998",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13718998",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13718998"
+   }
+  },
+  {
+   "pmid": "42978679",
+   "title": "Thoracic Endometriosis Mimicking a Lung Mass: Management With Single-Stage Biopsy and Microwave Ablation.",
+   "journal": "Respirology case reports",
+   "date": "2026-11-02",
+   "doi": "10.1002/rcr2.70811",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42978679/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13727506",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13727506",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13727506"
+   }
+  },
+  {
+   "pmid": "42988475",
+   "title": "Image-guided lung ablation: Experience at an intermediate complexity centre.",
+   "journal": "Radiologia",
+   "date": "2026-09-12",
+   "doi": "10.1016/j.rxeng.2026.501792",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42988475/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42992699",
+   "title": "Percutaneous Transhepatic Cholangioscopy: Technical Evolution and Expanding Clinical Roles.",
+   "journal": "Journal of visualized experiments : JoVE",
+   "date": "2026-11-05",
+   "doi": "10.3791/74131",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42992699/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "42994523",
+   "title": "AngioSeg: Automated Hepatic Angiosome Segmentation on Cone-Beam CT for Yttrium-90 Radioembolization Dosimetry.",
+   "journal": "Journal of vascular and interventional radiology : JVIR",
+   "date": "2026-11-06",
+   "doi": "10.1016/j.jvir.2026.109185",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42994523/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43011608",
+   "title": "How to Place a Central Line: Preparing Your Kit & Performing the Procedure.",
+   "journal": "Journal of education & teaching in emergency medicine",
+   "date": "2026-10-31",
+   "doi": "10.5070/m5.54074",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43011608/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13750689",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13750689",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13750689"
+   }
+  },
+  {
+   "pmid": "43030697",
+   "title": "Delayed Renal Artery Stump Pseudoaneurysm and Arteriovenous Fistula Following Nephrectomy Complicated by Pulmonary Coil Migration: Successful Laparoscopic Management.",
+   "journal": "Journal of clinical medicine",
+   "date": "2026-11-03",
+   "doi": "10.3390/jcm15218555",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43030697/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13764183",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13764183",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13764183"
+   }
+  },
+  {
+   "pmid": "43034938",
+   "title": "Three-dimensional automated muscle and adipose analysis to predict hepatic encephalopathy after transjugular intrahepatic portosystemic shunt.",
+   "journal": "European radiology",
+   "date": "2026-11-15",
+   "doi": "10.1007/s00330-026-13063-9",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43034938/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43041110",
+   "title": "Preoperative Biliary Drainage for Pancreatobiliary Tumor.",
+   "journal": "Journal of Korean medical science",
+   "date": "2026-11-16",
+   "doi": "10.3346/jkms.2026.41.e349",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43041110/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13774083",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13774083",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13774083"
+   }
+  },
+  {
+   "pmid": "43050334",
+   "title": "Why standardised performance-based ultrasound mastery training is needed now: a narrative review.",
+   "journal": "British journal of nursing (Mark Allen Publishing)",
+   "date": "2026-11-18",
+   "doi": "10.12968/bjon.2026.0091",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43050334/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43054453",
+   "title": "Single-session endoscopic repair of an iatrogenic esophageal perforation and endoscopic ultrasound-guided biliary drainage in a patient presenting with distal malignant biliary obstruction.",
+   "journal": "VideoGIE : an official video journal of the American Society for Gastrointestinal Endoscopy",
+   "date": "2026-06-11",
+   "doi": "10.1016/j.vgie.2026.05.011",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43054453/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13779202",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13779202",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13779202"
+   }
+  },
+  {
+   "pmid": "43054854",
+   "title": "Dual Delayed Vascular Complications Following Total Hip Arthroplasty (Distal Arterial Thrombosis and Subsequent External Iliac Artery Pseudoaneurysm).",
+   "journal": "Case reports in surgery",
+   "date": "2026-11-18",
+   "doi": "10.1155/cris/6666977",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43054854/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13779558",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13779558",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13779558"
+   }
+  },
+  {
+   "pmid": "43065491",
+   "title": "Robotic bronchoscopy delivery of optical ultrasound imaging for transbronchial lung biopsy guidance.",
+   "journal": "Frontiers in medical technology",
+   "date": "2026-11-06",
+   "doi": "10.3389/fmedt.2026.1980489",
+   "topics": [
+    "lung"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43065491/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13785254",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13785254",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13785254"
+   }
+  },
+  {
+   "pmid": "43066576",
+   "title": "When Hip Pain Is Vascular: Internal Iliac Artery Aneurysmal Lesion in Behçet's Disease Treated with a Covered Stent.",
+   "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+   "date": "2026-11-21",
+   "doi": "10.1177/15266028261508746",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43066576/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43067972",
+   "title": "Multistage management of pediatric septic aortoiliac disease: 6-year outcomes after endovascular repair of a common iliac artery infective native pseudoaneurysm.",
+   "journal": "Journal of vascular surgery cases and innovative techniques",
+   "date": "2026-10-22",
+   "doi": "10.1016/j.jvscit.2026.102572",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43067972/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13788584",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13788584",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13788584"
+   }
+  },
+  {
+   "pmid": "43080117",
+   "title": "Comparison of Classical Image Processing Methods and the Artificial Intelligence-Based MedSAM2 Model for Liver Tumor Segmentation in Radioembolization Dosimetry: A LiTS Dataset Analysis.",
+   "journal": "Molecular imaging and radionuclide therapy",
+   "date": "2026-11-25",
+   "doi": "10.4274/mirt.galenos.2026.56578",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43080117/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43098517",
+   "title": "Endoscopic ultrasound-guided biliary drainage may be preferred over enteroscopy-assisted ERCP for malignant biliary obstruction in surgically altered anatomy.",
+   "journal": "Endoscopy",
+   "date": "2026-11-26",
+   "doi": "10.1055/a-2994-6697",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098517/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43098637",
+   "title": "Contemporary endovascular management of iliac artery aneurysms: Bell-bottom, internal iliac exclusion, and branch preservation techniques.",
+   "journal": "Seminars in vascular surgery",
+   "date": "2026-10-06",
+   "doi": "10.1053/j.semvascsurg.2026.09.008",
+   "topics": [
+    "iliac"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098637/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43102081",
+   "title": "Impact of Bridging Stent Flaring Angle on Hemodynamic Performance-In Vitro Analysis.",
+   "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
+   "date": "2026-11-27",
+   "doi": "10.1177/15266028261504673",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43102081/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43117087",
+   "title": "EUS-Guided Biliary Drainage in Patients with Surgically Altered Anatomy.",
+   "journal": "Digestion",
+   "date": "2026-12-01",
+   "doi": "10.1159/dig/acmag044",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117087/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43120029",
+   "title": "Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation.",
+   "journal": "npj biomedical innovations",
+   "date": "2026-12-01",
+   "doi": "10.1038/s44385-026-00116-3",
+   "topics": [
+    "devices"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120029/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13824418",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13824418",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13824418"
+   }
+  },
+  {
+   "pmid": "43129114",
+   "title": "Beyond stone clearance: Redefining percutaneous biliary surgery for complex hepatolithiasis.",
+   "journal": "Intractable & rare diseases research",
+   "date": "2026-11-14",
+   "doi": "10.5582/irdr.2026.01068",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129114/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43143689",
+   "title": "Is it time to replace endoscopic retrograde cholangiopancreatography with endoscopic ultrasound-guided biliary drainage as the default strategy for primary biliary drainage in unresectable malignant distal biliary obstruction?",
+   "journal": "Translational gastroenterology and hepatology",
+   "date": "2026-11-10",
+   "doi": "10.21037/tgh-2026-0170",
+   "topics": [
+    "hepatic"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143689/",
+   "source": "MED",
+   "openAccess": true,
+   "pmcid": "PMC13838563",
+   "fullTextUrl": "https://europepmc.org/articles/PMC13838563",
+   "fullTextEvidence": {
+    "isOpenAccess": "Y",
+    "availabilityCode": "OA",
+    "apiUrl": "https://europepmc.org/articles/PMC13838563"
+   }
+  },
+  {
+   "pmid": "43147233",
+   "title": "Prediction of bleeding complication following percutaneous nephrostomy using clinical and ultrasound features: a nested case-control study with an exploratory analysis.",
+   "journal": "Abdominal radiology (New York)",
+   "date": "2026-12-07",
+   "doi": "10.1007/s00261-026-05909-z",
+   "topics": [
+    "renal"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147233/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43167074",
+   "title": "Part 1-Towards a Systematic and Anticipatory Approach to Vascular Access in the Critically Ill Newborn.",
+   "journal": "Archives of disease in childhood. Education and practice edition",
+   "date": "2026-12-10",
+   "doi": "10.1136/archdischild-2025-330094",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167074/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43171578",
+   "title": "Monte Carlo Simulations on the Effect of Outside-Apron Dosimeter Placement on Personal Dose Equivalent Monitoring in Cardiovascular Interventional Radiology Workers.",
+   "journal": "Health physics",
+   "date": "2026-12-11",
+   "doi": "10.1097/hp.0000000000002281",
+   "topics": [
+    "education"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43171578/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43180832",
+   "title": "Clinical Performance of a Portable Ultrasound System with Needle-Tracking Technology for Peripheral Vascular Access: A Prospective Single-Arm Observational Study.",
+   "journal": "Medical devices (Auckland, N.Z.)",
+   "date": "2026-12-08",
+   "doi": "10.2147/mder.s639534",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180832/",
+   "source": "MED",
+   "openAccess": false
+  },
+  {
+   "pmid": "43186463",
+   "title": "Rapid computational assessment of portal pressure after transjugular intrahepatic portosystemic shunt (TIPS).",
+   "journal": "Journal of biomechanics",
+   "date": "2026-12-07",
+   "doi": "10.1016/j.jbiomech.2026.113729",
+   "topics": [
+    "venous"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186463/",
+   "source": "MED",
+   "openAccess": false
+  }
+ ]
+}

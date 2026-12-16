@@ -1,0 +1,104 @@
+#findAssets,#pickAsset{color:#116e60;border:1px solid #d5e7e1;border-radius:8px;background:#f7fbf9;font-size:13px;padding:7px 10px}
+#pickAsset{font:600 16px/1.1 'Segoe UI';padding:6px 7px;margin-right:5px}
+#findAssets:hover,#pickAsset:hover{background:var(--select)}
+#discovery{width:min(930px,96vw);max-width:96vw;max-height:none;height:min(830px,93dvh);padding:0;overflow:hidden;border-radius:18px;border:1px solid #d4e2de;background:white;box-shadow:0 25px 90px #173c3438}
+#discovery[open]{display:flex;flex-direction:column}
+#discovery::backdrop{background:#0c2a2b66;backdrop-filter:blur(4px)}
+#discovery header,#globalKinds,#globalExamples,#globalStatus,#globalResults,#boardTray,#assetFacts{padding-inline:26px}
+#discovery header{display:flex;align-items:center;justify-content:space-between;padding-top:21px;padding-bottom:16px}
+#discovery h2{font-size:22px;font-weight:650;margin:0 0 4px}
+#discovery header small{font-size:12px}
+.discovery-search{margin-inline:26px;border:1px solid #a5c8bf;background:white;border-radius:11px;display:flex;align-items:center;padding:0 14px;gap:10px;color:var(--blue)}
+.discovery-search:focus-within{outline:3px solid #10826b12;border-color:#4a9788}
+#globalSearch{color:var(--ink);border:0;padding:12px 0;outline:none;margin:0;min-width:0;font-size:15px}
+#globalKinds,#globalExamples,.catalog-item,.catalog-actions,#boardTray,#assetFacts,#artTabs{display:flex;align-items:center;gap:7px}
+#globalExamples{margin:8px 0 13px;flex-wrap:wrap}
+#globalExamples button{color:#57746e;background:#f2f7f5;font-size:12px;padding:4px 10px}
+#globalKinds{gap:14px;border-bottom:1px solid var(--line);overflow-x:auto;flex:none}
+#globalKinds button,#artTabs button{padding:8px 7px;border-radius:0;border:0;border-bottom:2px solid transparent;color:var(--muted);font-size:13px}
+#globalKinds button[aria-pressed=true],#artTabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue);font-weight:600}
+#globalStatus{font-size:12px;color:#637873;padding-block:12px;background:#f8faf9}
+#globalResults{overflow:auto;min-height:0;flex:1;overscroll-behavior:contain;scrollbar-width:thin;padding-bottom:12px}
+.catalog-item{gap:16px;padding:13px 0;border-bottom:1px solid #e4ebe8}
+.catalog-item img,.catalog-glyph{width:92px;height:68px;border-radius:9px;background:#f5f8f7;object-fit:contain;flex:none}
+.catalog-item .open-thumb{padding:5px}
+.catalog-glyph{display:grid;place-items:center;color:#5b837c}
+.catalog-glyph svg{width:25px;height:25px}
+.catalog-copy{flex:1;min-width:0;display:grid;gap:3px}
+.catalog-copy b{color:#1a3833;overflow-wrap:anywhere;font-size:14px;font-weight:620}
+.catalog-copy small{font-size:11px;color:#27796c}
+.catalog-copy small.partial{color:#916326}
+#discovery .catalog-copy p{font-size:12px;color:#637773;margin:0;line-height:1.6;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.catalog-actions button,.catalog-actions a,#boardTray button{color:var(--blue);padding:6px 9px;border:1px solid #d9e5e1;font-size:12px;display:inline-flex;gap:4px;align-items:center;border-radius:8px}
+.catalog-actions a svg{width:12px;height:12px}
+.catalog-actions{justify-content:flex-end;flex-wrap:wrap}
+.catalog-actions .attach-hit{color:#627570;border-color:transparent}
+.catalog-actions .open-hit,.catalog-actions .insert-hit{background:#e5f3ee;border-color:transparent}
+#assetFacts{padding-block:10px;font-size:13px;background:#e8f4ef;flex-wrap:wrap}
+#boardTray{background:#f4faf7;padding-block:13px;flex-wrap:wrap;border-top:1px solid #dfede7;max-height:26dvh;overflow:auto}
+#boardTray button{background:white;max-width:100%;white-space:normal}
+#boardTray button.primary{background:var(--blue);color:white;margin-left:auto}
+.more-hits{grid-column:1/-1;display:flex;margin:10px auto;color:var(--blue);font-size:13px}
+#artTabs{margin-top:8px}
+#artDialog #artList{margin-top:10px;max-height:min(51dvh,calc(90dvh - 218px))}
+#artList button small{font-size:10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#artList img.open-thumb{padding:8px}
+#artList [data-art^="art:health"] img{padding:19px}
+#designDialog{width:min(610px,94vw)}
+#designCode{font:13px/1.55 Consolas,monospace;min-height:150px;max-height:50vh;resize:vertical;background:#f8faf9}
+#designError{color:#9b3f28;font-size:12px}
+.pose-controls label{display:block;font-size:12px;margin:9px 0}
+.pose-controls output{float:right;color:var(--blue);font-variant-numeric:tabular-nums}
+#selection:has(.pose-controls){order:-1;border-bottom:1px solid var(--line)}
+#inspector:has(.pose-controls){display:flex;flex-direction:column}
+#inspector:has(.pose-controls)>section{flex:none}
+@media(max-width:700px){
+ #findAssets span{display:none}#findAssets{padding:6px}
+ #discovery{width:100vw;max-width:100vw;height:100dvh;border:0;border-radius:0}
+ #discovery header,#globalKinds,#globalExamples,#globalStatus,#globalResults,#boardTray,#assetFacts{padding-inline:15px}
+ .discovery-search{margin-inline:15px}
+ #globalKinds{gap:8px}#globalKinds button{padding-inline:4px;font-size:12px}
+ #globalExamples{gap:5px;margin-bottom:7px}#globalExamples button{font-size:11px;padding-inline:6px}
+ .catalog-item{display:grid;grid-template-columns:68px minmax(0,1fr);gap:8px 12px}
+ .catalog-item img,.catalog-glyph{width:68px;height:56px}
+ .catalog-actions{grid-column:2;justify-content:flex-start;gap:4px}
+ .catalog-actions button,.catalog-actions a{padding:6px 9px;font-size:12px}
+ #globalStatus{padding-block:8px}
+ #catalogTotals{font-size:11px}
+ .launch-tools #startEngine{max-width:105px}.launch-tools #layout{max-width:82px}
+}
+@media(max-width:380px){.launch-tools #startEngine{max-width:85px}.launch-tools #layout{max-width:68px}.launch-tools #launchBtn{padding-inline:7px}#globalKinds{gap:6px}#artTabs{gap:4px}#artTabs button{font-size:12px}}
+#modelList .catalog-thumb{object-fit:contain;background:#f4f7f5}
+.workflow-scope{padding:8px 0;color:var(--muted)}
+#refList .workflow-open{font-weight:600;color:var(--blue);font-size:12px}
+
+#myAssets{width:min(560px,94vw);max-height:86dvh}
+#myAssets .row{gap:12px;margin-top:0}
+#myAssets input{margin:0}
+#personalItems{margin-top:18px;max-height:50dvh;overflow:auto}
+#personalItems article{display:flex;align-items:center;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+#personalItems article>div{flex:1;min-width:0;overflow-wrap:anywhere}
+#personalItems article small{display:block;color:var(--muted);margin-top:4px}
+#personalItems button{color:var(--blue);background:var(--light);padding:6px 9px;font-size:12px}
+#personalItems button:last-child{background:none;color:var(--muted)}
+
+.recipe-controls{margin:10px 0}
+.recipe-controls select{width:100%;padding:7px;background:var(--light);border-radius:7px}
+.recipe-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0}
+.recipe-fields label{font-size:11px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.recipe-fields input,.recipe-fields input[type=color]{box-sizing:border-box;width:100%!important;height:30px!important;border-radius:5px;border:1px solid var(--line);padding:3px 6px}
+.recipe-fields button{font-size:12px;padding:6px;background:#eff6f3;color:var(--blue)}
+.recipe-controls small{font-size:11px}
+
+.starter.example .starter-art{background:white}
+.starter.example .starter-art img{height:100%;width:100%}
+#artList .open-thumb{background:white}
+@media(max-width:660px){.template-head{flex-wrap:wrap;gap:5px 10px}.template-head h2{order:1}.template-head #seeAll{order:2;margin-left:auto}.template-head #categories{order:3;flex-basis:100%;gap:5px}.template-head #categories button{padding:6px 10px}.template-head .spacer{display:none}.mobile-brand button{padding:6px;font-size:12px}}
+@media(max-width:360px){.mobile-brand{gap:5px}.mobile-brand button{padding:4px}.mobile-brand b{font-size:14px}.mobile-brand svg{display:none}}
+
+@media(min-width:960px){#starters:has(.example){grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#starters .starter.example .starter-art{height:clamp(125px,17vh,200px);background:linear-gradient(90deg,#fafcfc,#fff 18%,#fff 82%,#fafcfc)}}
+#selection:has(.recipe-controls) h2{font-size:13px}
+#artTabs{flex-wrap:wrap}
+#artList button{min-width:0}
+#artList button span{max-width:100%;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#refList .launch-tool,#refList>a{font-size:12px;color:var(--blue);display:flex;align-items:center;gap:6px;margin:8px}

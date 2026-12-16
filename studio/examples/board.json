@@ -1,0 +1,232 @@
+{
+  "format": "IR3D-2",
+  "appVersion": "0.6.0-preview.1",
+  "projectId": "67e3ec59-a2c8-48fe-9ec9-f0a462c387cc",
+  "version": 2,
+  "approved": false,
+  "state": {
+    "model": "board:kit:vessel-dissection+kit:thrombus+kit:arterial-stenosis",
+    "organ": true,
+    "artery": true,
+    "lesion": true,
+    "catheter": true,
+    "device": true,
+    "labels": true,
+    "light": true,
+    "opacity": 1,
+    "size": 1,
+    "caliber": 1,
+    "variant": 0,
+    "angle": 0,
+    "pitch": 0,
+    "zoom": 1,
+    "x": 0,
+    "y": 0,
+    "t": 1,
+    "duration": 12,
+    "clip": false,
+    "plane": "Z",
+    "cut": 0,
+    "flip": false,
+    "hidden": [],
+    "notes": [],
+    "colors": {},
+    "alphas": {},
+    "objects": [],
+    "layoutText": null,
+    "poses": {
+      "part2": {
+        "scale": 1.2
+      }
+    },
+    "program": null
+  },
+  "records": [
+    {
+      "time": "2026-12-15T14:59:43.455Z",
+      "version": 1,
+      "label": "载入初始示意",
+      "actor": "system",
+      "detail": "",
+      "steps": [],
+      "patch": {
+        "model": "proc:hepatic",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 0.42,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": null
+      },
+      "model": "proc:hepatic",
+      "approved": false,
+      "previous": "",
+      "hash": "ad834fddeb60ab58209bde530069ea762ac89d8b1ce5277f0b443d80bf231bc5"
+    },
+    {
+      "time": "2026-12-15T15:00:33.545Z",
+      "version": 2,
+      "label": "GPT-6.3 Astra 工具执行",
+      "actor": "xmapi",
+      "detail": "gpt-6.3-astra · XMAPI",
+      "steps": [
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 1 轮 · 分析指令"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 0 个候选模型"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 2 个候选模型"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 10 个候选模型"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 2 轮 · 读取工具结果"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 1 个候选模型"
+        },
+        {
+          "agent": "跨库检索",
+          "detail": "匹配 0 项素材或资源"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 3 轮 · 读取工具结果"
+        },
+        {
+          "agent": "编排三维组件",
+          "detail": "已编排 3 个独立三维对象"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 4 轮 · 读取工具结果"
+        },
+        {
+          "agent": "调整独立对象",
+          "detail": "仅调整 part2 的显示变换"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 5 轮 · 读取工具结果"
+        },
+        {
+          "agent": "本地校验",
+          "detail": "模型、图层及参数范围通过，等待画布应用。"
+        }
+      ],
+      "patch": {
+        "model": "board:kit:vessel-dissection+kit:thrombus+kit:arterial-stenosis",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 1,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {
+          "part2": {
+            "scale": 1.2
+          }
+        },
+        "program": null
+      },
+      "model": "board:kit:vessel-dissection+kit:thrombus+kit:arterial-stenosis",
+      "approved": false,
+      "previous": "ad834fddeb60ab58209bde530069ea762ac89d8b1ce5277f0b443d80bf231bc5",
+      "hash": "281a501bc143fa200496d24f70c6aa7c3175dea48a128972463f1cf9921bce58"
+    }
+  ],
+  "provenance": {
+    "title": "三维对照 · 3 个组件",
+    "type": "原创组件组合",
+    "notice": "各组件独立缩放，位置是画面布局。没有建立解剖配准、实体连接或真实尺寸关系。",
+    "credit": "Intervention3D · 原创参数化教学示意",
+    "license": "",
+    "source": "",
+    "revision": "components-1",
+    "changes": "Independent educational display meshes, not spatially registered.",
+    "parts": [],
+    "components": [
+      {
+        "id": "kit:vessel-dissection",
+        "name": "血管内膜瓣示意",
+        "source": "Intervention3D",
+        "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。"
+      },
+      {
+        "id": "kit:thrombus",
+        "name": "腔内血栓形态示意",
+        "source": "Intervention3D",
+        "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。"
+      },
+      {
+        "id": "kit:arterial-stenosis",
+        "name": "偏心斑块与狭窄管腔",
+        "source": "Intervention3D",
+        "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。"
+      }
+    ],
+    "schematic": [
+      "血管内膜瓣示意",
+      "腔内血栓形态示意",
+      "偏心斑块与狭窄管腔"
+    ],
+    "refs": [],
+    "insets": []
+  },
+  "checksum": "615f434aca57e77aecd9d7955e6238c77350827b51ed3bdd6410d025b3f245ed"
+}

@@ -1,0 +1,205 @@
+{
+  "format": "IR3D-2",
+  "appVersion": "0.6.0-preview.1",
+  "projectId": "f94bfd00-3ec1-4c09-8358-776f8eb71ca8",
+  "version": 2,
+  "approved": false,
+  "state": {
+    "model": "proc:hepatic",
+    "organ": true,
+    "artery": true,
+    "lesion": true,
+    "catheter": true,
+    "device": true,
+    "labels": true,
+    "light": true,
+    "opacity": 0.42,
+    "size": 1,
+    "caliber": 1,
+    "variant": 0,
+    "angle": 0,
+    "pitch": 0,
+    "zoom": 1,
+    "x": 0,
+    "y": 0,
+    "t": 1,
+    "duration": 12,
+    "clip": false,
+    "plane": "Z",
+    "cut": 0,
+    "flip": false,
+    "hidden": [],
+    "notes": [],
+    "colors": {},
+    "alphas": {},
+    "objects": [
+      {
+        "type": "image",
+        "id": "b90b2ae8-0e1a-45a5-a9bd-b44faf584a16",
+        "src": "/studio/artwork/bio-45b4b576090c.svg",
+        "x": 0.78,
+        "y": 0.72,
+        "w": 0.2,
+        "h": 0.22857077551206995,
+        "color": "#146e62"
+      }
+    ],
+    "layoutText": null,
+    "poses": {},
+    "program": null
+  },
+  "records": [
+    {
+      "time": "2026-12-15T15:20:41.591Z",
+      "version": 1,
+      "label": "载入初始示意",
+      "actor": "system",
+      "detail": "",
+      "steps": [],
+      "patch": {
+        "model": "proc:hepatic",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 0.42,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": null
+      },
+      "model": "proc:hepatic",
+      "approved": false,
+      "previous": "",
+      "hash": "e33ebb80166d40fe9458d8414627b3930286c00ee784ee79a84717a9d5d361ad"
+    },
+    {
+      "time": "2026-12-15T15:20:58.940Z",
+      "version": 2,
+      "label": "GPT-6.3 Astra 工具执行",
+      "actor": "xmapi",
+      "detail": "gpt-6.3-astra · XMAPI",
+      "steps": [
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 1 轮 · 分析指令"
+        },
+        {
+          "agent": "跨库检索",
+          "detail": "匹配 1 项素材或资源"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 2 轮 · 读取工具结果"
+        },
+        {
+          "agent": "插入开放配图",
+          "detail": "添加可编辑配图 · art:bio-45b4b576090c"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 3 轮 · 读取工具结果"
+        },
+        {
+          "agent": "本地校验",
+          "detail": "模型、图层及参数范围通过，等待画布应用。"
+        }
+      ],
+      "patch": {
+        "objects": [
+          {
+            "type": "image",
+            "id": "b90b2ae8-0e1a-45a5-a9bd-b44faf584a16",
+            "src": "/studio/artwork/bio-45b4b576090c.svg",
+            "x": 0.78,
+            "y": 0.72,
+            "w": 0.2,
+            "h": 0.22857077551206995,
+            "color": "#146e62"
+          }
+        ]
+      },
+      "model": "proc:hepatic",
+      "approved": false,
+      "previous": "e33ebb80166d40fe9458d8414627b3930286c00ee784ee79a84717a9d5d361ad",
+      "hash": "6349b6aa1dbd1c35a9a49035f72679eaa210b853f07378f4ed57673b2e67afb8"
+    }
+  ],
+  "provenance": {
+    "title": "肝动脉栓塞",
+    "type": "通用术式示意",
+    "notice": "这是通用解剖示意。颗粒、颜色和流动均被放大或简化，未模拟药物、血流动力学或疗效。TAE 与 TACE 不等同。",
+    "credit": "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan · STL conversion by Kevin M. Moerman · simplified by Intervention3D",
+    "license": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+    "source": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D",
+    "revision": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+    "changes": "STL conversion by Kevin M. Moerman. Vertex deduplication, surface decimation where needed, uint16 quantization, gzip. Original atlas axes.",
+    "parts": [
+      {
+        "id": "FMA7197",
+        "name": "肝脏",
+        "label": "liver",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA7197.stl",
+        "sha256": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d",
+        "packedSha256": "ee5e8374e947fbd3f62666cbea145c7b31060fe4282a29895bc248571ebd03c0",
+        "triangles": 13500
+      }
+    ],
+    "refs": [
+      {
+        "title": "肝动脉栓塞说明",
+        "url": "https://www.mskcc.org/cancer-care/patient-education/about-your-hepatic-embolization",
+        "publisher": "纪念斯隆凯特琳癌症中心"
+      },
+      {
+        "title": "经动脉化疗栓塞原理",
+        "url": "https://www.radiologyinfo.org/en/info/chemoembol",
+        "publisher": "美国放射学会 RSNA 及美国放射学院 ACR"
+      },
+      {
+        "title": "肝癌栓塞的不同类型",
+        "url": "https://www.cancerresearchuk.org/about-cancer/liver-cancer/treatment/embolisation",
+        "publisher": "英国癌症研究基金会"
+      }
+    ],
+    "schematic": [
+      "肝动脉分支",
+      "肝内病灶",
+      "微导管",
+      "栓塞颗粒"
+    ],
+    "insets": [
+      {
+        "title": "liver with hcc",
+        "asset": "/studio/artwork/bio-45b4b576090c.svg",
+        "source": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Human_physiology/Jan-Clusmann/liver_with_hcc.svg",
+        "credit": "Jan-Clusmann via Bioicons",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "45b4b576090ce64f92b549b114326206c39e5e67bec8572749176722a8d42c66",
+        "short": "Jan-Clusmann via Bioicons · CC0-1.0"
+      }
+    ]
+  },
+  "checksum": "c59b05549be2f3a0791dcf961e50535d526291ccb9e6f2d8c284b21aed66fafe"
+}

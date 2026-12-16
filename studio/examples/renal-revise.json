@@ -1,0 +1,273 @@
+{
+  "format": "IR3D-2",
+  "appVersion": "0.9.0b1",
+  "projectId": "dce7facc-58b2-4359-9d47-0d5364fe01e9",
+  "version": 2,
+  "approved": false,
+  "state": {
+    "model": "study:FMA14335+FMA14752+FMA7204|device:dev-microcatheter+device:dev-microspheres",
+    "organ": true,
+    "artery": true,
+    "lesion": true,
+    "catheter": true,
+    "device": true,
+    "labels": true,
+    "light": true,
+    "opacity": 1,
+    "size": 1,
+    "caliber": 1,
+    "variant": 0,
+    "angle": 14,
+    "pitch": -6,
+    "zoom": 1,
+    "x": 0,
+    "y": 0,
+    "t": 1,
+    "duration": 12,
+    "clip": false,
+    "plane": "Z",
+    "cut": 0,
+    "flip": false,
+    "hidden": [],
+    "notes": [],
+    "colors": {
+      "FMA14752": "#c8443b"
+    },
+    "alphas": {
+      "FMA7204": 0.48
+    },
+    "objects": [],
+    "layoutText": null,
+    "poses": {
+      "part1": {
+        "roll": 8
+      },
+      "part2": {
+        "y": -1.2,
+        "scale": 1.15
+      }
+    },
+    "program": null
+  },
+  "records": [
+    {
+      "time": "2026-12-16T01:02:58.679Z",
+      "version": 1,
+      "label": "载入初始示意",
+      "actor": "system",
+      "detail": "",
+      "steps": [],
+      "patch": {
+        "model": "proc:hepatic",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 0.42,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": null
+      },
+      "model": "proc:hepatic",
+      "approved": false,
+      "previous": "",
+      "hash": "1412c442c4c7304d3c2b13bdd9f9d52c0ba79edec462efdbc047addd1f52f306"
+    },
+    {
+      "time": "2026-12-16T01:02:59.700Z",
+      "version": 2,
+      "label": "项目工作流生成草稿",
+      "actor": "xmapi",
+      "detail": "",
+      "steps": [
+        {
+          "agent": "配方来源",
+          "detail": "SHA-256 9278e4bb21a52c3e59fc4d3023982bce804dd92af10cd43969821d4aca9cf468"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 1 轮 · 分析指令"
+        },
+        {
+          "agent": "跨库检索",
+          "detail": "匹配 9 项素材或资源"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 2 轮 · 读取工具结果"
+        },
+        {
+          "agent": "替换已有组件",
+          "detail": "替换 part2 · 栓塞微球放大示意"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 3 轮 · 读取工具结果"
+        },
+        {
+          "agent": "调整独立对象",
+          "detail": "仅调整 part2 的显示变换"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 4 轮 · 读取工具结果"
+        },
+        {
+          "agent": "本地校验",
+          "detail": "模型、图层及参数范围通过，等待画布应用。"
+        },
+        {
+          "agent": "配方复核",
+          "detail": "已核对素材编号、显示范围及可见图层。"
+        }
+      ],
+      "patch": {
+        "model": "study:FMA14335+FMA14752+FMA7204|device:dev-microcatheter+device:dev-microspheres",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 1,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 14,
+        "pitch": -6,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {
+          "FMA14752": "#c8443b"
+        },
+        "alphas": {
+          "FMA7204": 0.48
+        },
+        "objects": [],
+        "layoutText": null,
+        "poses": {
+          "part1": {
+            "roll": 8
+          },
+          "part2": {
+            "y": -1.2,
+            "scale": 1.15
+          }
+        },
+        "program": null
+      },
+      "model": "study:FMA14335+FMA14752+FMA7204|device:dev-microcatheter+device:dev-microspheres",
+      "approved": false,
+      "previous": "1412c442c4c7304d3c2b13bdd9f9d52c0ba79edec462efdbc047addd1f52f306",
+      "hash": "dbfe7b491d5117e56a02d6641b9bf8d92af4e4aa4a1bd11822200c149e6f6d8e"
+    }
+  ],
+  "provenance": {
+    "title": "右肾与相关血管 · 独立特写",
+    "type": "图谱与独立特写",
+    "notice": "主图中的解剖部件共用图谱坐标。特写为独立教学模型，未与解剖结构配准，不代表实际位置、尺寸或治疗路径。",
+    "credit": "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan · STL conversion by Kevin M. Moerman · simplified by Intervention3D · Intervention3D 原创独立特写",
+    "license": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+    "source": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D",
+    "revision": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+    "changes": "STL conversion by Kevin M. Moerman. Vertex deduplication, surface decimation where needed, uint16 quantization, gzip. Original atlas axes. Independent unregistered detail views.",
+    "parts": [
+      {
+        "id": "FMA14335",
+        "name": "右肾静脉",
+        "label": "right renal vein",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA14335.stl",
+        "sha256": "6106193924e9c0d023afe40223989277a376136f67b7a4e0d6efee84329a8d6c",
+        "packedSha256": "64d51d13404a96108c911aeb5828e579324cf8053412df8ba312b5a013688a0d",
+        "triangles": 1538
+      },
+      {
+        "id": "FMA14752",
+        "name": "右肾动脉",
+        "label": "right renal artery",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA14752.stl",
+        "sha256": "56d9672033c906919fcc1cb82d733da1c07e05880b660ea63bc422db82778c95",
+        "packedSha256": "72113bd46580a365a503f4dfa08e899a9c6e4e653bcf2492f780d31eddde5aeb",
+        "triangles": 1754
+      },
+      {
+        "id": "FMA7204",
+        "name": "右肾",
+        "label": "right kidney",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA7204.stl",
+        "sha256": "c69330266787669e89ef343ea294ca3fdcf0205382079c4b38e1b7252863d6f3",
+        "packedSha256": "fce8fec214210d14c45ea160a3b9fc0ca1decf2ffc5e941a43ce8844cd48293d",
+        "triangles": 12394
+      }
+    ],
+    "refs": [
+      {
+        "title": "弯头微导管剖示",
+        "publisher": "器械资料",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679593/"
+      },
+      {
+        "title": "栓塞微球放大示意",
+        "publisher": "器械资料",
+        "url": "https://www.merit.com/product/embosphere-microspheres/"
+      }
+    ],
+    "schematic": [
+      "弯头微导管剖示",
+      "栓塞微球放大示意"
+    ],
+    "components": [
+      {
+        "id": "device:dev-microcatheter",
+        "slot": "part1",
+        "name": "弯头微导管剖示",
+        "source": "Intervention3D",
+        "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679593/",
+        "limits": "透明度用于展示内部层次，编织方式与标记数量不是通用器械标准，形态不对应真实规格。"
+      },
+      {
+        "id": "device:dev-microspheres",
+        "slot": "part2",
+        "name": "栓塞微球放大示意",
+        "source": "Intervention3D",
+        "reference": "https://www.merit.com/product/embosphere-microspheres/",
+        "limits": "颗粒尺寸、颜色、数量和相对位置均为放大示意，未模拟真实输注、颗粒分布或血管闭塞。"
+      }
+    ],
+    "independentScale": true,
+    "insets": []
+  },
+  "checksum": "11064242aa94d84e3d6c3a644518788ffac46a5803b21ab225a70a0e7daf9a9e"
+}

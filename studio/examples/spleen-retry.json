@@ -1,0 +1,216 @@
+{
+  "format": "IR3D-2",
+  "appVersion": "0.6.0-preview.1",
+  "projectId": "8cfc6579-3b12-4faf-b675-d11d11fe0619",
+  "version": 2,
+  "approved": false,
+  "state": {
+    "model": "atlas:mix-FMA14331+FMA14773+FMA7196",
+    "organ": true,
+    "artery": true,
+    "lesion": true,
+    "catheter": true,
+    "device": true,
+    "labels": true,
+    "light": true,
+    "opacity": 1,
+    "size": 1,
+    "caliber": 1,
+    "variant": 0,
+    "angle": 0,
+    "pitch": 0,
+    "zoom": 1,
+    "x": 0,
+    "y": 0,
+    "t": 1,
+    "duration": 12,
+    "clip": false,
+    "plane": "Z",
+    "cut": 0,
+    "flip": false,
+    "hidden": [],
+    "notes": [],
+    "colors": {},
+    "alphas": {
+      "FMA7196": 0.3
+    },
+    "objects": [],
+    "layoutText": null,
+    "poses": {},
+    "program": null
+  },
+  "records": [
+    {
+      "time": "2026-12-15T15:24:26.887Z",
+      "version": 1,
+      "label": "载入初始示意",
+      "actor": "system",
+      "detail": "",
+      "steps": [],
+      "patch": {
+        "model": "proc:hepatic",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 0.42,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": null
+      },
+      "model": "proc:hepatic",
+      "approved": false,
+      "previous": "",
+      "hash": "e3676a95e127a8de3d1f7129eeb67452b74d46b39fbc0e8d34a5bfcd7a5115a0"
+    },
+    {
+      "time": "2026-12-15T15:24:50.166Z",
+      "version": 2,
+      "label": "GPT-6.3 Astra 工具执行",
+      "actor": "xmapi",
+      "detail": "gpt-6.3-astra · XMAPI",
+      "steps": [
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 1 轮 · 分析指令"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 1 个候选模型"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 1 个候选模型"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 1 个候选模型"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 2 轮 · 读取工具结果"
+        },
+        {
+          "agent": "实测网格拓扑",
+          "detail": "核查 atlas:FMA14773 · 3200 面 · 0 条边界边"
+        },
+        {
+          "agent": "组合图谱",
+          "detail": "已暂存 atlas:mix-FMA14331+FMA14773+FMA7196"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 3 轮 · 读取工具结果"
+        },
+        {
+          "agent": "本地校验",
+          "detail": "模型、图层及参数范围通过，等待画布应用。"
+        }
+      ],
+      "patch": {
+        "model": "atlas:mix-FMA14331+FMA14773+FMA7196",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 1,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {
+          "FMA7196": 0.3
+        },
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": null
+      },
+      "model": "atlas:mix-FMA14331+FMA14773+FMA7196",
+      "approved": false,
+      "previous": "e3676a95e127a8de3d1f7129eeb67452b74d46b39fbc0e8d34a5bfcd7a5115a0",
+      "hash": "106706dfd528d457f8291140a0b2d399f4dd78f5078991afd311b29ad671aaf8"
+    }
+  ],
+  "provenance": {
+    "title": "组合图谱 · 3 个部件",
+    "type": "标准解剖图谱",
+    "notice": "同一标准图谱中的表面，保留原有相对位置。模型经过简化，不用于个体测量。",
+    "credit": "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan · STL conversion by Kevin M. Moerman · simplified by Intervention3D",
+    "license": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+    "source": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D",
+    "revision": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+    "changes": "STL conversion by Kevin M. Moerman. Vertex deduplication, surface decimation where needed, uint16 quantization, gzip. Original atlas axes.",
+    "parts": [
+      {
+        "id": "FMA14331",
+        "name": "脾静脉",
+        "label": "splenic vein",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA14331.stl",
+        "sha256": "101efccfdb587cf27fb4e721e44ea5af182dd0ad012750266a74044aca018e6a",
+        "packedSha256": "e2a4ff381d06d643343998233afc7b32b865385830458fcf605639a77379fe96",
+        "triangles": 1352
+      },
+      {
+        "id": "FMA14773",
+        "name": "脾动脉",
+        "label": "splenic artery",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA14773.stl",
+        "sha256": "dff6e8f727071fbb75e2faa6d738f67c1b95117a5c7fb1ad3deb65eaa681ea14",
+        "packedSha256": "a6421a90b558bbab23c207f8549bc4a6e584553064b03c411abdcd7c29e22e0e",
+        "triangles": 3200
+      },
+      {
+        "id": "FMA7196",
+        "name": "脾脏",
+        "label": "spleen",
+        "source": "https://raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl/FMA7196.stl",
+        "sha256": "72c0248b1e35490c66a0d0bde0ecdde6a362f3940a5bb6d3e770718ff5eeb94a",
+        "packedSha256": "ae226e5b8c7b88224cf7a3d9630e42ba3db14f2e611fc00cb11c2332982e0abc",
+        "triangles": 6300
+      }
+    ],
+    "refs": [],
+    "schematic": [],
+    "insets": []
+  },
+  "checksum": "a18ba87ea4b3419c8dc8d20b86fbad255dd3b99a7164c8b38f91a9930b1394ec"
+}

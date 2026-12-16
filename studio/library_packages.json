@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "pkg-numpy",
+    "name": "numpy",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/numpy/2.5.5/",
+    "publisher": "PyPI · numpy",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "体素数组、顶点坐标和三角面索引计算。",
+    "rights": "复合许可，详见版本元数据。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "2.5.5",
+    "tested_version": "2.4.6",
+    "requires_python": ">=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "numpy",
+      "python",
+      "numpy",
+      "体素数组、顶点坐标和三角面索引计算"
+    ]
+  },
+  {
+    "id": "pkg-scipy",
+    "name": "scipy",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scipy/1.18.1/",
+    "publisher": "PyPI · scipy",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "标签连通性、稀疏图与空间变换。",
+    "rights": "BSD 及随包组件许可。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "1.18.1",
+    "tested_version": "1.16.3",
+    "requires_python": ">=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "scipy",
+      "python",
+      "scipy",
+      "标签连通性、稀疏图与空间变换"
+    ]
+  },
+  {
+    "id": "pkg-scikit-image",
+    "name": "scikit-image",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scikit-image/0.26.0/",
+    "publisher": "PyPI · scikit-image",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "Marching Cubes 等值面与区域测量。",
+    "rights": "BSD 及随包组件许可。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "0.26.0",
+    "tested_version": "0.25.2",
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "scikit-image",
+      "python",
+      "scikit-image",
+      "Marching Cubes 等值面与区域测量"
+    ]
+  },
+  {
+    "id": "pkg-nibabel",
+    "name": "nibabel",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/nibabel/5.5.0/",
+    "publisher": "PyPI · nibabel",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "NIfTI 读写和仿射坐标。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "5.5.0",
+    "tested_version": "5.5.0",
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "nibabel",
+      "python",
+      "nibabel",
+      "NIfTI 读写和仿射坐标"
+    ]
+  },
+  {
+    "id": "pkg-fast-simplification",
+    "name": "fast-simplification",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/fast-simplification/0.2.0/",
+    "publisher": "PyPI · fast-simplification",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三角面简化与网格压缩前处理。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "0.2.0",
+    "tested_version": "0.2.0",
+    "requires_python": ">=3.9",
+    "checked": "2026-12-15",
+    "tags": [
+      "fast-simplification",
+      "python",
+      "fast-simplification",
+      "三角面简化与网格压缩前处理"
+    ]
+  },
+  {
+    "id": "pkg-trimesh",
+    "name": "trimesh",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/trimesh/5.2.5/",
+    "publisher": "PyPI · trimesh",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "STL 拓扑、包围盒和闭合性检查。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "5.2.5",
+    "tested_version": "5.2.5",
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "trimesh",
+      "python",
+      "trimesh",
+      "STL 拓扑、包围盒和闭合性检查"
+    ]
+  },
+  {
+    "id": "pkg-meshio",
+    "name": "meshio",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/meshio/5.3.5/",
+    "publisher": "PyPI · meshio",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "网格格式转换和三角面索引核查。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "5.3.5",
+    "tested_version": "5.3.5",
+    "requires_python": ">=3.8",
+    "checked": "2026-12-15",
+    "tags": [
+      "meshio",
+      "python",
+      "meshio",
+      "网格格式转换和三角面索引核查"
+    ]
+  },
+  {
+    "id": "pkg-pydicom",
+    "name": "pydicom",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pydicom/3.0.2/",
+    "publisher": "PyPI · pydicom",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "DICOM 数据元素解析。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "3.0.2",
+    "tested_version": "3.0.2",
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "pydicom",
+      "python",
+      "pydicom",
+      "DICOM 数据元素解析"
+    ]
+  },
+  {
+    "id": "pkg-simpleitk",
+    "name": "simpleitk",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/simpleitk/2.5.8/",
+    "publisher": "PyPI · simpleitk",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "图像维度、物理坐标与重采样。",
+    "rights": "Apache-2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "2.5.8",
+    "tested_version": "2.5.8",
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "SimpleITK",
+      "python",
+      "simpleitk",
+      "图像维度、物理坐标与重采样"
+    ]
+  },
+  {
+    "id": "pkg-vtk",
+    "name": "vtk",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/vtk/9.7.2/",
+    "publisher": "PyPI · vtk",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "科学可视化与网格管线。",
+    "rights": "BSD。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "9.7.2",
+    "tested_version": "9.7.2",
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "vtk",
+      "python",
+      "vtk",
+      "科学可视化与网格管线"
+    ]
+  },
+  {
+    "id": "pkg-pyvista",
+    "name": "pyvista",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pyvista/0.49.3/",
+    "publisher": "PyPI · pyvista",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "交互网格检查与表面处理。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "0.49.3",
+    "tested_version": "0.49.3",
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "pyvista",
+      "python",
+      "pyvista",
+      "交互网格检查与表面处理"
+    ]
+  },
+  {
+    "id": "pkg-networkx",
+    "name": "networkx",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/networkx/3.7/",
+    "publisher": "PyPI · networkx",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "连通分量与血管分支图分析。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "3.7",
+    "tested_version": "3.7",
+    "requires_python": "!=3.14.1,>=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "networkx",
+      "python",
+      "networkx",
+      "连通分量与血管分支图分析"
+    ]
+  },
+  {
+    "id": "pkg-numpy-stl",
+    "name": "numpy-stl",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/numpy-stl/4.1.4/",
+    "publisher": "PyPI · numpy-stl",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "二进制及 ASCII STL 读写。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "4.1.4",
+    "tested_version": "4.1.4",
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "numpy-stl",
+      "python",
+      "numpy-stl",
+      "二进制及 ASCII STL 读写"
+    ]
+  },
+  {
+    "id": "pkg-pillow",
+    "name": "pillow",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pillow/13.0.0/",
+    "publisher": "PyPI · pillow",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "切片预览和示意图导出。",
+    "rights": "MIT-CMU。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "Colab 已实测",
+    "version": "13.0.0",
+    "tested_version": "13.0.0",
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "pillow",
+      "python",
+      "pillow",
+      "切片预览和示意图导出"
+    ]
+  },
+  {
+    "id": "pkg-itk",
+    "name": "itk",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/itk/5.4.8/",
+    "publisher": "PyPI · itk",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "医学图像处理核心算法的 Python 接口。",
+    "rights": "Apache License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "5.4.8",
+    "tested_version": null,
+    "requires_python": ">=3.8",
+    "checked": "2026-12-15",
+    "tags": [
+      "itk",
+      "python",
+      "itk",
+      "医学图像处理核心算法的 Python 接口"
+    ]
+  },
+  {
+    "id": "pkg-monai",
+    "name": "monai",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/monai/1.6.2/",
+    "publisher": "PyPI · monai",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "医学深度学习变换、评估和推理组件。",
+    "rights": "Apache-2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.6.2",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "monai",
+      "python",
+      "monai",
+      "医学深度学习变换、评估和推理组件"
+    ]
+  },
+  {
+    "id": "pkg-monailabel",
+    "name": "monailabel",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/monailabel/0.8.8/",
+    "publisher": "PyPI · monailabel",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "交互标注模型服务。",
+    "rights": "Apache License 2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.8.8",
+    "tested_version": null,
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "monailabel",
+      "python",
+      "monailabel",
+      "交互标注模型服务"
+    ]
+  },
+  {
+    "id": "pkg-totalsegmentator",
+    "name": "TotalSegmentator",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/TotalSegmentator/2.18.0/",
+    "publisher": "PyPI · TotalSegmentator",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "CT 多结构自动分割，另查权重授权。",
+    "rights": "Apache 2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.18.0",
+    "tested_version": null,
+    "requires_python": ">=3.9",
+    "checked": "2026-12-15",
+    "tags": [
+      "TotalSegmentator",
+      "python",
+      "TotalSegmentator",
+      "CT 多结构自动分割，另查权重授权"
+    ]
+  },
+  {
+    "id": "pkg-nnunetv2",
+    "name": "nnunetv2",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/nnunetv2/2.8.1/",
+    "publisher": "PyPI · nnunetv2",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "分割网络数据准备与训练流程。",
+    "rights": "Apache License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.8.1",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "nnunetv2",
+      "python",
+      "nnunetv2",
+      "分割网络数据准备与训练流程"
+    ]
+  },
+  {
+    "id": "pkg-torchio",
+    "name": "torchio",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/torchio/1.2.1/",
+    "publisher": "PyPI · torchio",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三维影像增强与采样。",
+    "rights": "Apache-2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.2.1",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "torchio",
+      "python",
+      "torchio",
+      "三维影像增强与采样"
+    ]
+  },
+  {
+    "id": "pkg-highdicom",
+    "name": "highdicom",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/highdicom/0.29.1/",
+    "publisher": "PyPI · highdicom",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "DICOM SEG 与结构化对象。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.29.1",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "highdicom",
+      "python",
+      "highdicom",
+      "DICOM SEG 与结构化对象"
+    ]
+  },
+  {
+    "id": "pkg-open3d",
+    "name": "open3d",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/open3d/0.20.0/",
+    "publisher": "PyPI · open3d",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "点云配准与网格处理。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.20.0",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "open3d",
+      "python",
+      "open3d",
+      "点云配准与网格处理"
+    ]
+  },
+  {
+    "id": "pkg-cadquery",
+    "name": "cadquery",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/cadquery/2.8.0/",
+    "publisher": "PyPI · cadquery",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "参数化实体建模。",
+    "rights": "Apache Public License 2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.8.0",
+    "tested_version": null,
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "cadquery",
+      "python",
+      "cadquery",
+      "参数化实体建模"
+    ]
+  },
+  {
+    "id": "pkg-vedo",
+    "name": "vedo",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/vedo/2026.6.3/",
+    "publisher": "PyPI · vedo",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "医学表面和体数据可视化。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2026.6.3",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "vedo",
+      "python",
+      "vedo",
+      "医学表面和体数据可视化"
+    ]
+  },
+  {
+    "id": "pkg-napari",
+    "name": "napari",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/napari/0.10.0/",
+    "publisher": "PyPI · napari",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "多层切片标注与复核。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.10.0",
+    "tested_version": null,
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "napari",
+      "python",
+      "napari",
+      "多层切片标注与复核"
+    ]
+  },
+  {
+    "id": "pkg-pymeshlab",
+    "name": "pymeshlab",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pymeshlab/2025.7.post1/",
+    "publisher": "PyPI · pymeshlab",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "批处理网格滤波、清理和重采样。",
+    "rights": "GPL3。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2025.7.post1",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "pymeshlab",
+      "python",
+      "pymeshlab",
+      "批处理网格滤波、清理和重采样"
+    ]
+  },
+  {
+    "id": "pkg-dicomweb-client",
+    "name": "dicomweb-client",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/dicomweb-client/0.61.2/",
+    "publisher": "PyPI · dicomweb-client",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "DICOMweb 接口访问。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.61.2",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "dicomweb-client",
+      "python",
+      "dicomweb-client",
+      "DICOMweb 接口访问"
+    ]
+  },
+  {
+    "id": "pkg-pynetdicom",
+    "name": "pynetdicom",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pynetdicom/3.0.4/",
+    "publisher": "PyPI · pynetdicom",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "医学影像通信协议与服务测试。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "3.0.4",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "pynetdicom",
+      "python",
+      "pynetdicom",
+      "医学影像通信协议与服务测试"
+    ]
+  },
+  {
+    "id": "pkg-pyvistaqt",
+    "name": "pyvistaqt",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pyvistaqt/0.14.1/",
+    "publisher": "PyPI · pyvistaqt",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "Qt 桌面网格交互。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.14.1",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "pyvistaqt",
+      "python",
+      "pyvistaqt",
+      "Qt 桌面网格交互"
+    ]
+  },
+  {
+    "id": "pkg-pyacvd",
+    "name": "pyacvd",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pyacvd/0.5.0/",
+    "publisher": "PyPI · pyacvd",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三角网格聚类重采样。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.5.0",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "pyacvd",
+      "python",
+      "pyacvd",
+      "三角网格聚类重采样"
+    ]
+  },
+  {
+    "id": "pkg-pyigtl",
+    "name": "pyigtl",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pyigtl/0.3.4/",
+    "publisher": "PyPI · pyigtl",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "OpenIGTLink 数据交换。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.3.4",
+    "tested_version": null,
+    "requires_python": ">=3.6",
+    "checked": "2026-12-15",
+    "tags": [
+      "pyigtl",
+      "python",
+      "pyigtl",
+      "OpenIGTLink 数据交换"
+    ]
+  },
+  {
+    "id": "pkg-itk-elastix",
+    "name": "itk-elastix",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/itk-elastix/0.25.4/",
+    "publisher": "PyPI · itk-elastix",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "多期图像配准。",
+    "rights": "Apache License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.25.4",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "itk-elastix",
+      "python",
+      "itk-elastix",
+      "多期图像配准"
+    ]
+  },
+  {
+    "id": "pkg-pyradiomics",
+    "name": "pyradiomics",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pyradiomics/3.1.0/",
+    "publisher": "PyPI · pyradiomics",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "影像组学特征提取。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "3.1.0",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "pyradiomics",
+      "python",
+      "pyradiomics",
+      "影像组学特征提取"
+    ]
+  },
+  {
+    "id": "pkg-dicom2nifti",
+    "name": "dicom2nifti",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/dicom2nifti/2.6.2/",
+    "publisher": "PyPI · dicom2nifti",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "格式转换，仍需单独处理隐私字段。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.6.2",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "dicom2nifti",
+      "python",
+      "dicom2nifti",
+      "格式转换，仍需单独处理隐私字段"
+    ]
+  },
+  {
+    "id": "pkg-gmsh",
+    "name": "gmsh",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/gmsh/4.15.2/",
+    "publisher": "PyPI · gmsh",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "数值仿真网格生成。",
+    "rights": "GPLv2+。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "4.15.2",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "gmsh",
+      "python",
+      "gmsh",
+      "数值仿真网格生成"
+    ]
+  },
+  {
+    "id": "pkg-manifold3d",
+    "name": "manifold3d",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/manifold3d/4.0.0/",
+    "publisher": "PyPI · manifold3d",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "闭合网格布尔运算。",
+    "rights": "Apache Software License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "4.0.0",
+    "tested_version": null,
+    "requires_python": ">=3.9",
+    "checked": "2026-12-15",
+    "tags": [
+      "manifold3d",
+      "python",
+      "manifold3d",
+      "闭合网格布尔运算"
+    ]
+  },
+  {
+    "id": "pkg-shapely",
+    "name": "shapely",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/shapely/2.2.0/",
+    "publisher": "PyPI · shapely",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "二维轮廓及剖面几何计算。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.2.0",
+    "tested_version": null,
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "shapely",
+      "python",
+      "shapely",
+      "二维轮廓及剖面几何计算"
+    ]
+  },
+  {
+    "id": "pkg-rtree",
+    "name": "rtree",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/rtree/1.4.1/",
+    "publisher": "PyPI · rtree",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "几何包围盒空间索引。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.4.1",
+    "tested_version": null,
+    "requires_python": ">=3.9",
+    "checked": "2026-12-15",
+    "tags": [
+      "rtree",
+      "python",
+      "rtree",
+      "几何包围盒空间索引"
+    ]
+  },
+  {
+    "id": "pkg-ezdxf",
+    "name": "ezdxf",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/ezdxf/1.4.5/",
+    "publisher": "PyPI · ezdxf",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "CAD 轮廓数据交换。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.4.5",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "ezdxf",
+      "python",
+      "ezdxf",
+      "CAD 轮廓数据交换"
+    ]
+  },
+  {
+    "id": "pkg-pygltflib",
+    "name": "pygltflib",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pygltflib/1.16.5/",
+    "publisher": "PyPI · pygltflib",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "glTF 与 GLB 数据结构读写。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.16.5",
+    "tested_version": null,
+    "requires_python": ">=3.6",
+    "checked": "2026-12-15",
+    "tags": [
+      "pygltflib",
+      "python",
+      "pygltflib",
+      "glTF 与 GLB 数据结构读写"
+    ]
+  },
+  {
+    "id": "pkg-pygalmesh",
+    "name": "pygalmesh",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pygalmesh/0.10.7/",
+    "publisher": "PyPI · pygalmesh",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三维体网格生成。",
+    "rights": "GPL-3.0-or-later。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.10.7",
+    "tested_version": null,
+    "requires_python": ">=3.7",
+    "checked": "2026-12-15",
+    "tags": [
+      "pygalmesh",
+      "python",
+      "pygalmesh",
+      "三维体网格生成"
+    ]
+  },
+  {
+    "id": "pkg-nilearn",
+    "name": "nilearn",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/nilearn/0.14.1/",
+    "publisher": "PyPI · nilearn",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "脑影像研究数据处理与展示。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.14.1",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "nilearn",
+      "python",
+      "nilearn",
+      "脑影像研究数据处理与展示"
+    ]
+  },
+  {
+    "id": "pkg-scikit-learn",
+    "name": "scikit-learn",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scikit-learn/1.10.0/",
+    "publisher": "PyPI · scikit-learn",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "研究指标与模型评价。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.10.0",
+    "tested_version": null,
+    "requires_python": ">=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "scikit-learn",
+      "python",
+      "scikit-learn",
+      "研究指标与模型评价"
+    ]
+  },
+  {
+    "id": "pkg-scikit-surgerycore",
+    "name": "scikit-surgerycore",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scikit-surgerycore/0.8.3/",
+    "publisher": "PyPI · scikit-surgerycore",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "空间变换与配准基础组件。",
+    "rights": "BSD-3 license。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.8.3",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "scikit-surgerycore",
+      "python",
+      "scikit-surgerycore",
+      "空间变换与配准基础组件"
+    ]
+  },
+  {
+    "id": "pkg-scikit-surgeryvtk",
+    "name": "scikit-surgeryvtk",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scikit-surgeryvtk/2.5.2/",
+    "publisher": "PyPI · scikit-surgeryvtk",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三维场景和影像叠加研究。",
+    "rights": "BSD-3 license。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.5.2",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "scikit-surgeryvtk",
+      "python",
+      "scikit-surgeryvtk",
+      "三维场景和影像叠加研究"
+    ]
+  },
+  {
+    "id": "pkg-pydicom-seg",
+    "name": "pydicom-seg",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pydicom-seg/0.4.1/",
+    "publisher": "PyPI · pydicom-seg",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "DICOM 分割对象读写，核对 pydicom 兼容性。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.4.1",
+    "tested_version": null,
+    "requires_python": ">=3.7,<4.0",
+    "checked": "2026-12-15",
+    "tags": [
+      "pydicom-seg",
+      "python",
+      "pydicom-seg",
+      "DICOM 分割对象读写，核对 pydicom 兼容性"
+    ]
+  },
+  {
+    "id": "pkg-dicom-csv",
+    "name": "dicom-csv",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/dicom-csv/0.5.1/",
+    "publisher": "PyPI · dicom-csv",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "影像序列元数据表格整理。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.5.1",
+    "tested_version": null,
+    "requires_python": ">=3.7",
+    "checked": "2026-12-15",
+    "tags": [
+      "dicom-csv",
+      "python",
+      "dicom-csv",
+      "影像序列元数据表格整理"
+    ]
+  },
+  {
+    "id": "pkg-opencv-python-headless",
+    "name": "opencv-python-headless",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/opencv-python-headless/5.1.0.95/",
+    "publisher": "PyPI · opencv-python-headless",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "无界面环境的视频帧读取和质检。",
+    "rights": "Apache 2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "5.1.0.95",
+    "tested_version": null,
+    "requires_python": ">=3.6",
+    "checked": "2026-12-15",
+    "tags": [
+      "opencv-python-headless",
+      "python",
+      "opencv-python-headless",
+      "无界面环境的视频帧读取和质检"
+    ]
+  },
+  {
+    "id": "pkg-scikit-surgeryimage",
+    "name": "scikit-surgeryimage",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scikit-surgeryimage/1.1.0/",
+    "publisher": "PyPI · scikit-surgeryimage",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "图像引导研究的图像处理组件。",
+    "rights": "BSD-3 license。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.1.0",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "scikit-surgeryimage",
+      "python",
+      "scikit-surgeryimage",
+      "图像引导研究的图像处理组件"
+    ]
+  },
+  {
+    "id": "pkg-pytransform3d",
+    "name": "pytransform3d",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pytransform3d/4.0.0/",
+    "publisher": "PyPI · pytransform3d",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "坐标变换链可视化。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "4.0.0",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "pytransform3d",
+      "python",
+      "pytransform3d",
+      "坐标变换链可视化"
+    ]
+  },
+  {
+    "id": "pkg-svgwrite",
+    "name": "svgwrite",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/svgwrite/1.4.3/",
+    "publisher": "PyPI · svgwrite",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "矢量引线和图例生成。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.4.3",
+    "tested_version": null,
+    "requires_python": ">=3.6",
+    "checked": "2026-12-15",
+    "tags": [
+      "svgwrite",
+      "python",
+      "svgwrite",
+      "矢量引线和图例生成"
+    ]
+  },
+  {
+    "id": "pkg-simpleitkutilities",
+    "name": "SimpleITKUtilities",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/SimpleITKUtilities/0.3.0/",
+    "publisher": "PyPI · SimpleITKUtilities",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "影像数据预处理辅助函数。",
+    "rights": "Apache Software License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.3.0",
+    "tested_version": null,
+    "requires_python": ">=3.8",
+    "checked": "2026-12-15",
+    "tags": [
+      "SimpleITKUtilities",
+      "python",
+      "SimpleITKUtilities",
+      "影像数据预处理辅助函数"
+    ]
+  },
+  {
+    "id": "pkg-imageio",
+    "name": "ImageIO",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/ImageIO/2.38.2/",
+    "publisher": "PyPI · ImageIO",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "切片序列读写。",
+    "rights": "BSD-2-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.38.2",
+    "tested_version": null,
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "imageio",
+      "python",
+      "ImageIO",
+      "切片序列读写"
+    ]
+  },
+  {
+    "id": "pkg-imageio-ffmpeg",
+    "name": "imageio-ffmpeg",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/imageio-ffmpeg/0.8.2/",
+    "publisher": "PyPI · imageio-ffmpeg",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "视频编解码接口，二进制许可另查。",
+    "rights": "BSD-2-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "0.8.2",
+    "tested_version": null,
+    "requires_python": ">=3.10",
+    "checked": "2026-12-15",
+    "tags": [
+      "imageio-ffmpeg",
+      "python",
+      "imageio-ffmpeg",
+      "视频编解码接口，二进制许可另查"
+    ]
+  },
+  {
+    "id": "pkg-pynrrd",
+    "name": "pynrrd",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/pynrrd/1.1.4/",
+    "publisher": "PyPI · pynrrd",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "NRRD 分割体读写。",
+    "rights": "MIT License。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.1.4",
+    "tested_version": null,
+    "requires_python": ">=3.7",
+    "checked": "2026-12-15",
+    "tags": [
+      "pynrrd",
+      "python",
+      "pynrrd",
+      "NRRD 分割体读写"
+    ]
+  },
+  {
+    "id": "pkg-tifffile",
+    "name": "tifffile",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/tifffile/2026.12.12/",
+    "publisher": "PyPI · tifffile",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "多页 TIFF 切片与显微图像序列。",
+    "rights": "BSD-3-Clause。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2026.12.12",
+    "tested_version": null,
+    "requires_python": ">=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "tifffile",
+      "python",
+      "tifffile",
+      "多页 TIFF 切片与显微图像序列"
+    ]
+  },
+  {
+    "id": "pkg-natsort",
+    "name": "natsort",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/natsort/8.4.0/",
+    "publisher": "PyPI · natsort",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "切片和分镜文件名的自然排序。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "8.4.0",
+    "tested_version": null,
+    "requires_python": ">=3.7",
+    "checked": "2026-12-15",
+    "tags": [
+      "natsort",
+      "python",
+      "natsort",
+      "切片和分镜文件名的自然排序"
+    ]
+  },
+  {
+    "id": "pkg-openpyxl",
+    "name": "openpyxl",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/openpyxl/3.1.5/",
+    "publisher": "PyPI · openpyxl",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "素材清单及审核数据表读写。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "3.1.5",
+    "tested_version": null,
+    "requires_python": ">=3.8",
+    "checked": "2026-12-15",
+    "tags": [
+      "openpyxl",
+      "python",
+      "openpyxl",
+      "素材清单及审核数据表读写"
+    ]
+  },
+  {
+    "id": "pkg-sqlalchemy",
+    "name": "SQLAlchemy",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/SQLAlchemy/2.1.10/",
+    "publisher": "PyPI · SQLAlchemy",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "病例与素材元数据索引。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2.1.10",
+    "tested_version": null,
+    "requires_python": ">=3.11",
+    "checked": "2026-12-15",
+    "tags": [
+      "sqlalchemy",
+      "python",
+      "SQLAlchemy",
+      "病例与素材元数据索引"
+    ]
+  },
+  {
+    "id": "pkg-zarr",
+    "name": "zarr",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/zarr/3.4.2/",
+    "publisher": "PyPI · zarr",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "大体积数组分块存储。",
+    "rights": "MIT。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "3.4.2",
+    "tested_version": null,
+    "requires_python": ">=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "zarr",
+      "python",
+      "zarr",
+      "大体积数组分块存储"
+    ]
+  },
+  {
+    "id": "pkg-xarray",
+    "name": "xarray",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/xarray/2026.12.0/",
+    "publisher": "PyPI · xarray",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "带维度和坐标的体数据组织。",
+    "rights": "Apache-2.0。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "2026.12.0",
+    "tested_version": null,
+    "requires_python": ">=3.12",
+    "checked": "2026-12-15",
+    "tags": [
+      "xarray",
+      "python",
+      "xarray",
+      "带维度和坐标的体数据组织"
+    ]
+  },
+  {
+    "id": "pkg-connected-components-3d",
+    "name": "connected-components-3d",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/connected-components-3d/4.1.1/",
+    "publisher": "PyPI · connected-components-3d",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三维标签连通分量分析。",
+    "rights": "LGPL-3.0-or-later。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "4.1.1",
+    "tested_version": null,
+    "requires_python": "<4.0,>=3.9",
+    "checked": "2026-12-15",
+    "tags": [
+      "connected-components-3d",
+      "python",
+      "connected-components-3d",
+      "三维标签连通分量分析"
+    ]
+  },
+  {
+    "id": "pkg-edt",
+    "name": "edt",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/edt/3.1.2/",
+    "publisher": "PyPI · edt",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "三维欧氏距离变换。",
+    "rights": "LGPL-3.0-or-later。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "3.1.2",
+    "tested_version": null,
+    "requires_python": "<4,>=3.8",
+    "checked": "2026-12-15",
+    "tags": [
+      "edt",
+      "python",
+      "edt",
+      "三维欧氏距离变换"
+    ]
+  },
+  {
+    "id": "pkg-scikit-surgerycalibration",
+    "name": "scikit-surgerycalibration",
+    "category": "Python 软件包",
+    "url": "https://pypi.org/project/scikit-surgerycalibration/1.2.6/",
+    "publisher": "PyPI · scikit-surgerycalibration",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "description": "相机标定与多视角变换研究。",
+    "rights": "BSD-3 license。仅为包元数据，依赖、权重、数据另行核对。",
+    "access_status": "仅版本索引",
+    "version": "1.2.6",
+    "tested_version": null,
+    "requires_python": "未声明",
+    "checked": "2026-12-15",
+    "tags": [
+      "scikit-surgerycalibration",
+      "python",
+      "scikit-surgerycalibration",
+      "相机标定与多视角变换研究"
+    ]
+  }
+]

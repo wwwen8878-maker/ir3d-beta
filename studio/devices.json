@@ -1,0 +1,107 @@
+[
+  {
+    "id":"dev-balloon",
+    "name":"球囊导管近景",
+    "description":"半透明球囊膜、纵向褶线、连续导管轴、细内腔和成对显影标记。",
+    "limits":"外形、褶线和标记颜色均为归一化示意，不对应真实压力、顺应性、尺寸或某款器械。",
+    "variant":"0 较细球囊，1 较饱满球囊，仅比较形态。",
+    "source":"https://www.radiologyinfo.org/en/info/angioplasty",
+    "publisher":"美国放射学会 RSNA 与美国放射学院 ACR",
+    "stages":[
+      {"t":0,"title":"观察收拢外形","body":"球囊膜贴近导管轴，两个显影标记保留可见。"},
+      {"t":0.35,"title":"膜体逐渐展开","body":"半透明膜体开始径向展开，内轴与褶线同时显示。"},
+      {"t":0.7,"title":"比较肩部过渡","body":"球囊主体变得饱满，注意两端肩部与细导管轴的连接。"},
+      {"t":1,"title":"球囊完整近景","body":"展示展开形态、标记和内轴，动画未模拟压力或血管反应。"}
+    ]
+  },
+  {
+    "id":"dev-stent",
+    "name":"编织网状支架",
+    "description":"双向金属丝构成开放菱形网孔，端部回弯与少量金色标记强化结构辨识。",
+    "limits":"丝数、网孔、径向展开与长度变化均为原创示意，不代表真实支架力学或产品释放曲线。",
+    "variant":"0 较疏编织，1 较密编织，均保持开放网孔。",
+    "source":"https://pmc.ncbi.nlm.nih.gov/articles/PMC11505524/",
+    "publisher":"自膨式金属支架制造与表征综述，PubMed Central",
+    "stages":[
+      {"t":0,"title":"收拢网架","body":"网架径向收拢，沿轴向仍可辨认两组交叉丝线。"},
+      {"t":0.35,"title":"径向展开","body":"支架外径逐渐增大，菱形网孔随示意形变而打开。"},
+      {"t":0.7,"title":"观察交叉与端部","body":"交叉丝线、回弯端部和标记在近景中同时可见。"},
+      {"t":1,"title":"开放网孔近景","body":"完整展示管状编织结构，不据此推断支撑力或实际血管尺寸。"}
+    ]
+  },
+  {
+    "id":"dev-coil",
+    "name":"栓塞弹簧圈绕丝",
+    "description":"细密一次绕丝沿较大的圈体路径排列，配以输送端与示意连接点。",
+    "limits":"绕丝与圈体均被放大，逐段显现用于看清结构，未模拟血栓形成、填塞或实际解脱机制。",
+    "variant":"0 较疏圈体，1 较多回环，仅改变原创展示曲线。",
+    "source":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8856776/",
+    "publisher":"Embolic Agents: Coils 综述，PubMed Central",
+    "stages":[
+      {"t":0,"title":"输送端近景","body":"先显示短导管段和连接点，便于辨认圈体起点。"},
+      {"t":0.35,"title":"绕丝逐段显现","body":"金属绕丝沿空间曲线逐渐显现，局部可见细密螺旋。"},
+      {"t":0.7,"title":"观察回环结构","body":"更多圈体回环出现，细绕丝与较大回环保持可区分。"},
+      {"t":1,"title":"完整圈体形态","body":"展示完整绕丝与连接区，连接点变化仅是视觉示意。"}
+    ]
+  },
+  {
+    "id":"dev-microcatheter",
+    "name":"弯头微导管剖示",
+    "description":"连续弯曲管体、内腔轮廓、编织增强层与末段显影标记的近景。",
+    "limits":"透明度用于展示内部层次，编织方式与标记数量不是通用器械标准，形态不对应真实规格。",
+    "variant":"0 轻弯末端，1 较明显弯头，仅作结构比较。",
+    "source":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10679593/",
+    "publisher":"Catheters in vascular interventional radiology: an illustrated review，PubMed Central",
+    "stages":[
+      {"t":0,"title":"观察连续管体","body":"管体外层较清晰，末端弯曲与显影标记突出显示。"},
+      {"t":0.35,"title":"外层逐渐透明","body":"外层透明度变化，内部增强编织开始更容易辨认。"},
+      {"t":0.7,"title":"比较管壁层次","body":"内腔轮廓、增强层和外层同时出现，保持连续弯曲关系。"},
+      {"t":1,"title":"弯头与层次近景","body":"完整显示弯头、标记和结构层次，颜色不代表真实材料组成。"}
+    ]
+  },
+  {
+    "id":"dev-guidewire",
+    "name":"柔软 J 形导丝",
+    "description":"细金属芯、近段涂层、末段弹簧结构与圆钝 J 形末端。",
+    "limits":"弧形变化是形态演示，不代表导丝可主动弯曲或实际受力，所有厚度均被放大。",
+    "variant":"0 紧凑 J 形，1 较宽 J 形，不对应商业型号。",
+    "source":"https://www.cardiovascular.abbott/content/cv/cardiovascular/us/en/hcp/products/peripheral-intervention/guide-wires/workhorse/guideright-guidewire.html",
+    "publisher":"雅培官方导丝结构资料，仅参考通用概念",
+    "stages":[
+      {"t":0,"title":"观察轴与末段","body":"先显示较直的比较形态，末段弹簧结构仍可辨认。"},
+      {"t":0.35,"title":"弧形逐渐显现","body":"末段出现弧形，近段涂层与金属芯保持连续。"},
+      {"t":0.7,"title":"辨认 J 形轮廓","body":"圆钝末端与 J 形回弯更清楚，细弹簧沿弧形排列。"},
+      {"t":1,"title":"柔软末段近景","body":"完整展示 J 形与弹簧结构，动画没有计算接触力或通过性。"}
+    ]
+  },
+  {
+    "id":"dev-microspheres",
+    "name":"栓塞微球放大示意",
+    "description":"短透明管腔、金属标记与分散的球形颗粒，突出单颗微球的圆形表面。",
+    "limits":"颗粒尺寸、颜色、数量和相对位置均为放大示意，未模拟真实输注、颗粒分布或血管闭塞。",
+    "variant":"0 青绿色微球，1 暖色微球，仅改变视觉配色。",
+    "source":"https://www.merit.com/product/embosphere-microspheres/",
+    "publisher":"麦瑞通官方微球资料，仅参考球形材料概念",
+    "stages":[
+      {"t":0,"title":"观察管腔与颗粒","body":"短透明管腔内出现放大的球形颗粒，尺寸不按真实比例。"},
+      {"t":0.35,"title":"颗粒逐渐分散","body":"更多微球显现并在画面中分开，便于观察球形表面。"},
+      {"t":0.7,"title":"比较单颗形态","body":"微球分布更清楚，较大的示意球用于强调表面与反光。"},
+      {"t":1,"title":"微球完整近景","body":"展示球形颗粒群和管腔出口，不据此推断粒径或栓塞位置。"}
+    ]
+  },
+  {
+    "id":"dev-ablation",
+    "name":"射频消融电极近景",
+    "description":"绝缘轴、暴露电极段、尖端过渡和概念性局部作用区域。",
+    "limits":"彩色区域只是概念表达，没有温度、功率、时长或组织坏死真值，不代表实际消融边界。",
+    "variant":"0 较短暴露段，1 较长暴露段，仅作结构对照。",
+    "source":"https://www.nice.org.uk/guidance/htg244/chapter/2-Information-about-the-procedure",
+    "publisher":"英国国家卫生与临床优化研究所 NICE",
+    "stages":[
+      {"t":0,"title":"识别绝缘与暴露段","body":"电极轴、绝缘过渡和尖端同时可见，先辨认结构差异。"},
+      {"t":0.35,"title":"作用区域逐渐显示","body":"暴露段周围出现半透明彩色区域，仅表示局部作用概念。"},
+      {"t":0.7,"title":"比较端部与区域","body":"彩色轮廓扩大，便于观察它与暴露电极端部的相对位置。"},
+      {"t":1,"title":"电极完整近景","body":"完整展示结构与概念区域，不把彩色边界视为真实组织结果。"}
+    ]
+  }
+]

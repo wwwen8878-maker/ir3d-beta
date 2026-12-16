@@ -1,0 +1,1261 @@
+[
+  {
+    "id": "access-sheath",
+    "name": "血管鞘与扩张芯",
+    "category": "access",
+    "aliases": [
+      "introducer sheath",
+      "vascular sheath",
+      "鞘管",
+      "扩张器"
+    ],
+    "description": "透明鞘管、可分离显示的内芯、侧支与连接部。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/access-sheath",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "hemostatic-valve",
+    "name": "旋转止血阀",
+    "category": "access",
+    "aliases": [
+      "hemostatic valve",
+      "Tuohy Borst",
+      "止血阀"
+    ],
+    "description": "透明阀体、旋转帽、轴向接口与侧支连接。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/hemostatic-valve",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "threeway-stopcock",
+    "name": "三通旋塞",
+    "category": "hardware",
+    "aliases": [
+      "three way stopcock",
+      "三通阀",
+      "旋塞"
+    ],
+    "description": "三个连接端口和旋转方向手柄。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/threeway-stopcock",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "contrast-manifold",
+    "name": "多联造影连接阀",
+    "category": "hardware",
+    "aliases": [
+      "contrast manifold",
+      "manifold",
+      "多联阀",
+      "造影连接"
+    ],
+    "description": "主通路、三个分支接口及独立阀柄的外观组合。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/contrast-manifold",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "inflation-device",
+    "name": "球囊加压装置示意",
+    "category": "hardware",
+    "aliases": [
+      "inflation device",
+      "indeflator",
+      "加压泵",
+      "压力泵"
+    ],
+    "description": "透明筒体、推杆、无数值表盘和连接管。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/inflation-device",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "pressure-transducer",
+    "name": "压力传感组件",
+    "category": "hardware",
+    "aliases": [
+      "pressure transducer",
+      "传感器",
+      "测压连接"
+    ],
+    "description": "透明腔体、两侧流体接口、传感窗与信号线。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/pressure-transducer",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "access-port",
+    "name": "植入式静脉输液港",
+    "category": "access",
+    "aliases": [
+      "implantable port",
+      "venous port",
+      "输液港",
+      "port"
+    ],
+    "description": "储液腔、穿刺隔膜、固定环及连接导管。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/access-port",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "dialysis-catheter",
+    "name": "双腔静脉导管示意",
+    "category": "access",
+    "aliases": [
+      "dual lumen catheter",
+      "dialysis catheter",
+      "透析导管",
+      "双腔导管"
+    ],
+    "description": "连续导管轴、末端侧孔、双色延长管与夹持件。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/dialysis-catheter",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "pigtail-drain",
+    "name": "猪尾引流管",
+    "category": "drainage",
+    "aliases": [
+      "pigtail catheter",
+      "pigtail drain",
+      "猪尾管",
+      "引流管"
+    ],
+    "description": "卷曲末端、可见侧孔、长导管轴及接口。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/pigtail-drain",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "drainage-bag",
+    "name": "引流收集袋",
+    "category": "drainage",
+    "aliases": [
+      "drainage bag",
+      "collection bag",
+      "引流袋"
+    ],
+    "description": "柔和透明袋体、入口软管、示意液面与底部连接。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/drainage-bag",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "biopsy-needle",
+    "name": "取样针与槽口",
+    "category": "biopsy",
+    "aliases": [
+      "biopsy needle",
+      "core needle",
+      "活检针",
+      "取样针"
+    ],
+    "description": "金属针体、针尖、可见取样槽与手柄。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/biopsy-needle",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "coaxial-introducer",
+    "name": "同轴套管与内芯",
+    "category": "biopsy",
+    "aliases": [
+      "coaxial introducer",
+      "coaxial needle",
+      "同轴针",
+      "穿刺套管"
+    ],
+    "description": "套管、内芯及两个可区分连接部的外观关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/coaxial-introducer",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "cryo-probe",
+    "name": "冷冻探针及概念性冷区",
+    "category": "ablation",
+    "aliases": [
+      "cryo probe",
+      "cryoprobe",
+      "冷冻针",
+      "冷冻消融"
+    ],
+    "description": "细探针、绝缘手柄、连接线与半透明概念区域。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/cryo-probe",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "microwave-probe",
+    "name": "微波天线探针示意",
+    "category": "ablation",
+    "aliases": [
+      "microwave antenna",
+      "microwave probe",
+      "微波消融针",
+      "微波天线"
+    ],
+    "description": "金属杆、天线区标记、手柄、双连接管与概念性作用区。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/microwave-probe",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "vascular-plug",
+    "name": "多叶编织封堵器",
+    "category": "embolization",
+    "aliases": [
+      "vascular plug",
+      "embolization plug",
+      "封堵器",
+      "血管塞"
+    ],
+    "description": "开放编织网丝、连接部与双叶或三叶轮廓。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/vascular-plug",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "caval-filter",
+    "name": "静脉滤器结构示意",
+    "category": "venous",
+    "aliases": [
+      "IVC filter",
+      "caval filter",
+      "vena cava filter",
+      "腔静脉滤器",
+      "滤器"
+    ],
+    "description": "锥形金属支杆、顶环和末端回弯的独立结构。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/caval-filter",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "retrieval-snare",
+    "name": "圈套回收器",
+    "category": "retrieval",
+    "aliases": [
+      "retrieval snare",
+      "loop snare",
+      "圈套器",
+      "回收环"
+    ],
+    "description": "柔性外鞘和可独立展示的金属圈套。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/retrieval-snare",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "retrieval-basket",
+    "name": "金属回收网篮",
+    "category": "retrieval",
+    "aliases": [
+      "retrieval basket",
+      "thrombectomy basket",
+      "取物篮",
+      "回收网篮"
+    ],
+    "description": "轴向连接杆与多根连续弯曲网丝形成的开放篮体。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/retrieval-basket",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "aspiration-catheter",
+    "name": "抽吸导管开口示意",
+    "category": "retrieval",
+    "aliases": [
+      "aspiration catheter",
+      "抽吸导管",
+      "取栓导管"
+    ],
+    "description": "可见中空末端、显影环、弯曲导管轴和示意颗粒。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/aspiration-catheter",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "guidewire-torquer",
+    "name": "导丝扭控器",
+    "category": "access",
+    "aliases": [
+      "guidewire torquer",
+      "torque device",
+      "扭控器",
+      "导丝控制器"
+    ],
+    "description": "细导丝、带纵向纹理的握持件和收口部。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/guidewire-torquer",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "syringe",
+    "name": "透明注射器组件",
+    "category": "hardware",
+    "aliases": [
+      "syringe",
+      "注射器"
+    ],
+    "description": "开放透明筒体、活塞、推杆和无单位示意刻线。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/syringe",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "观察基础外观",
+        "body": "展示原创组件的起始形态。"
+      },
+      {
+        "t": 0.35,
+        "title": "查看连接与结构",
+        "body": "观察接口、外壳或内部细节的示意关系。"
+      },
+      {
+        "t": 0.7,
+        "title": "比较局部细节",
+        "body": "改变观察角度可进一步检查空间形态。"
+      },
+      {
+        "t": 1,
+        "title": "完整结构示意",
+        "body": "通用教学外观不构成操作步骤或真实产品规格。"
+      }
+    ]
+  },
+  {
+    "id": "biliary-stent",
+    "name": "侧孔塑料引流支架",
+    "category": "drainage",
+    "aliases": [
+      "plastic biliary stent",
+      "biliary drainage stent",
+      "胆道塑料支架",
+      "引流支架"
+    ],
+    "description": "开放管口、连续侧孔和防移位翼的通用示意外观。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/biliary-stent",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "fusiform-aneurysm",
+    "name": "梭形血管扩张",
+    "category": "pathology",
+    "aliases": [
+      "fusiform aneurysm",
+      "梭形动脉瘤",
+      "梭形扩张"
+    ],
+    "description": "连续管腔在中央平滑扩张，保留两端参考管段。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/fusiform-aneurysm",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "pseudoaneurysm",
+    "name": "相通囊腔示意",
+    "category": "pathology",
+    "aliases": [
+      "pseudoaneurysm",
+      "假性动脉瘤",
+      "假性瘤"
+    ],
+    "description": "母管、细颈、相通囊腔及囊内区域的概念性关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/pseudoaneurysm",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "arterial-stenosis",
+    "name": "偏心斑块与狭窄管腔",
+    "category": "pathology",
+    "aliases": [
+      "arterial stenosis",
+      "plaque",
+      "血管狭窄",
+      "斑块"
+    ],
+    "description": "变径管腔与偏心斑块的独立可见形态。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/arterial-stenosis",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "vessel-dissection",
+    "name": "血管内膜瓣示意",
+    "category": "pathology",
+    "aliases": [
+      "dissection",
+      "intimal flap",
+      "动脉夹层",
+      "内膜瓣"
+    ],
+    "description": "透明外壁内的弯曲内膜瓣，展示腔隙关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/vessel-dissection",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "thrombus",
+    "name": "腔内血栓形态示意",
+    "category": "pathology",
+    "aliases": [
+      "thrombus",
+      "血栓",
+      "血管内血栓"
+    ],
+    "description": "半透明管段内的非规则团块。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/thrombus",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "vascular-malformation",
+    "name": "迂曲血管团示意",
+    "category": "pathology",
+    "aliases": [
+      "vascular malformation",
+      "AVM",
+      "血管畸形",
+      "血管团"
+    ],
+    "description": "红蓝管段和多根迂曲连续细管形成的合成血管团。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/vascular-malformation",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "arteriovenous-fistula",
+    "name": "动静脉连接示意",
+    "category": "pathology",
+    "aliases": [
+      "arteriovenous fistula",
+      "AVF",
+      "动静脉瘘"
+    ],
+    "description": "两条平行管段与连接部构成的概念性关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/arteriovenous-fistula",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "venous-compression",
+    "name": "静脉受压形态示意",
+    "category": "pathology",
+    "aliases": [
+      "venous compression",
+      "静脉压迫",
+      "静脉受压"
+    ],
+    "description": "静脉管腔局部变扁，上方交叉管段作结构背景。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/venous-compression",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "solid-lesion",
+    "name": "不规则实性病灶",
+    "category": "lesion",
+    "aliases": [
+      "solid lesion",
+      "tumor",
+      "tumour",
+      "肿瘤",
+      "实性结节",
+      "病灶"
+    ],
+    "description": "连续可旋转的不规则三维体块，带轻微表面起伏。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/solid-lesion",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "cyst",
+    "name": "囊性结构",
+    "category": "lesion",
+    "aliases": [
+      "cyst",
+      "囊肿",
+      "囊性病灶"
+    ],
+    "description": "透明囊壁和内部区域，可选择含隔膜示意。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/cyst",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  },
+  {
+    "id": "vessel-bifurcation",
+    "name": "血管分叉基础组件",
+    "category": "anatomy",
+    "aliases": [
+      "vessel bifurcation",
+      "bifurcation",
+      "血管分叉",
+      "血管基础组件"
+    ],
+    "description": "母管与两条弯曲分支，用于合成教学场景。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": false,
+    "source": "original:Intervention3D/kit/vessel-bifurcation",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame"
+    ]
+  }
+]

@@ -1,0 +1,3319 @@
+{
+  "format": "IR3D-reference-views-1",
+  "categories": {
+    "overview": "人体定位",
+    "abdomen": "腹部与泌尿",
+    "vascular": "血管与心脏",
+    "chest": "胸部与肺",
+    "neuro": "头部与脊髓",
+    "pelvis": "盆腔",
+    "skeleton": "骨骼与肌群"
+  },
+  "views": [
+    {
+      "id": "dbcls-liver",
+      "title": "肝内血管与胆道",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-liver",
+        "D-commonHepatic",
+        "D-properHepatic",
+        "D-hepaticAR",
+        "D-hepaticAL",
+        "D-hepaticARBranches",
+        "D-hepaticALBranches",
+        "D-portal",
+        "D-portalR",
+        "D-portalL",
+        "D-portalRBranches",
+        "D-portalLBranches",
+        "D-hepaticVR",
+        "D-hepaticVM",
+        "D-hepaticVL",
+        "D-bileDuct",
+        "D-biliaryL",
+        "D-biliaryR",
+        "D-gallbladder"
+      ],
+      "desc": "同一官方图谱的肝动脉、肝静脉、肝门静脉与胆道。肝轮廓仅作定位，不定义临床肝段。",
+      "aliases": [
+        "肝内管道",
+        "精细肝内血管",
+        "肝内胆管",
+        "胆管",
+        "肝胆胰",
+        "hepatic vessels",
+        "biliary tree"
+      ],
+      "alphas": {
+        "D-liver": 0.12
+      },
+      "hidden": [
+        "D-bileDuct",
+        "D-biliaryL",
+        "D-biliaryR",
+        "D-gallbladder"
+      ],
+      "angle": -14,
+      "pitch": 8,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 214374,
+      "bytes": 1467686
+    },
+    {
+      "id": "kidney-right",
+      "title": "右肾内部结构",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-capsuleR",
+        "M-cortexR",
+        "M-columnR",
+        "M-pyramidR",
+        "M-papillaR",
+        "M-minorR",
+        "M-majorR",
+        "M-pelvisR",
+        "M-hilumR",
+        "M-renalVR"
+      ],
+      "desc": "从被膜、皮质到肾锥体和肾盏，分层观察右肾。当前男性图谱未纳入侧别待核的肾动脉。",
+      "aliases": [
+        "精细右肾",
+        "高清右肾",
+        "right kidney",
+        "renal pyramid",
+        "renal cortex",
+        "renal calyx",
+        "肾脏内部",
+        "肾盂肾盏"
+      ],
+      "alphas": {
+        "M-capsuleR": 0.11,
+        "M-cortexR": 0.14,
+        "M-columnR": 0.22
+      },
+      "hidden": [
+        "M-hilumR"
+      ],
+      "angle": 24,
+      "pitch": -5,
+      "sources": [
+        "kidney-male-right",
+        "ureter-male-right",
+        "blood-vasculature-male"
+      ],
+      "faces": 102570,
+      "bytes": 727113
+    },
+    {
+      "id": "dbcls-skeleton",
+      "title": "全身骨骼与体表",
+      "category": "overview",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-cervical",
+        "D-costal",
+        "D-discs",
+        "D-feet",
+        "D-femur",
+        "D-forearm",
+        "D-hands",
+        "D-humerus",
+        "D-hyoid",
+        "D-jaw",
+        "D-lumbar",
+        "D-pelvis",
+        "D-ribsL",
+        "D-ribsR",
+        "D-shoulder",
+        "D-skull",
+        "D-sternum",
+        "D-teeth",
+        "D-thoracic",
+        "D-tibia",
+        "D-skin"
+      ],
+      "desc": "头颅、胸廓、脊柱、骨盆及四肢骨均可独立显示。半透明轮廓保留原图谱位置。",
+      "aliases": [
+        "全身骨骼",
+        "人体骨架",
+        "人体骨骼",
+        "body skeleton",
+        "skeleton",
+        "skeletal system"
+      ],
+      "alphas": {
+        "D-skin": 0.14
+      },
+      "hidden": [],
+      "angle": 11,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 824854,
+      "bytes": 5971502
+    },
+    {
+      "id": "pulmonary-tree",
+      "title": "气道与肺血管",
+      "category": "chest",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-trachea",
+        "M-trachCartilage",
+        "M-mainBronchus",
+        "M-lobarBronchi",
+        "M-bronchialCartilage",
+        "M-pulmonaryA",
+        "M-pulmonaryV",
+        "M-seg-L-ant",
+        "M-seg-L-antBas",
+        "M-seg-L-apex",
+        "M-seg-L-infLing",
+        "M-seg-L-latBas",
+        "M-seg-L-medBas",
+        "M-seg-L-post",
+        "M-seg-L-postBas",
+        "M-seg-L-sup",
+        "M-seg-L-supLing",
+        "M-seg-R-ant",
+        "M-seg-R-antBas",
+        "M-seg-R-apex",
+        "M-seg-R-lat",
+        "M-seg-R-latBas",
+        "M-seg-R-med",
+        "M-seg-R-medBas",
+        "M-seg-R-post",
+        "M-seg-R-postBas",
+        "M-seg-R-sup"
+      ],
+      "desc": "按层观察气管、支气管及肺动静脉。肺段表面用于定位。",
+      "aliases": [
+        "精细支气管",
+        "支气管树",
+        "trachea",
+        "bronchi",
+        "pulmonary vessel"
+      ],
+      "alphas": {
+        "M-seg-L-ant": 0.12,
+        "M-seg-L-antBas": 0.12,
+        "M-seg-L-apex": 0.12,
+        "M-seg-L-infLing": 0.12,
+        "M-seg-L-latBas": 0.12,
+        "M-seg-L-medBas": 0.12,
+        "M-seg-L-post": 0.12,
+        "M-seg-L-postBas": 0.12,
+        "M-seg-L-sup": 0.12,
+        "M-seg-L-supLing": 0.12,
+        "M-seg-R-ant": 0.12,
+        "M-seg-R-antBas": 0.12,
+        "M-seg-R-apex": 0.12,
+        "M-seg-R-lat": 0.12,
+        "M-seg-R-latBas": 0.12,
+        "M-seg-R-med": 0.12,
+        "M-seg-R-medBas": 0.12,
+        "M-seg-R-post": 0.12,
+        "M-seg-R-postBas": 0.12,
+        "M-seg-R-sup": 0.12
+      },
+      "hidden": [
+        "M-bronchialCartilage"
+      ],
+      "angle": -13,
+      "pitch": 0,
+      "sources": [
+        "trachea-male",
+        "main-bronchus-male",
+        "lung-male",
+        "blood-vasculature-male"
+      ],
+      "faces": 291448,
+      "bytes": 2083596
+    },
+    {
+      "id": "dbcls-renal",
+      "title": "肾动脉分支与双肾",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-rightKidney",
+        "D-leftKidney",
+        "D-renalAR",
+        "D-renalAL",
+        "D-renalRBranches",
+        "D-renalLBranches",
+        "D-renalVR",
+        "D-renalVL",
+        "D-leftAdrenal",
+        "D-rightAdrenal"
+      ],
+      "desc": "双肾、肾门静脉与肾动脉分支。该视图只使用 DBCLS 官方 OBJ，未拼入 HRA。",
+      "aliases": [
+        "肾段动脉",
+        "精细肾动脉",
+        "肾动脉分支",
+        "renal arterial tree",
+        "renal artery branches"
+      ],
+      "alphas": {
+        "D-rightKidney": 0.17,
+        "D-leftKidney": 0.17
+      },
+      "hidden": [],
+      "angle": 8,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 50979,
+      "bytes": 344834
+    },
+    {
+      "id": "heart",
+      "title": "心腔与冠状血管",
+      "category": "vascular",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-atriumR",
+        "M-atriumL",
+        "M-ventricleR",
+        "M-ventricleL",
+        "M-septum",
+        "M-mitralValve",
+        "M-tricuspidValve",
+        "M-aorticValve",
+        "M-pulmonaryValve",
+        "M-papillary",
+        "M-coronaryA",
+        "M-coronaryV",
+        "M-ascendingAorta",
+        "M-pulmonaryA",
+        "M-pulmonaryV",
+        "M-arch",
+        "M-svc"
+      ],
+      "desc": "心腔、室间隔、瓣膜及冠状血管可分别显示。",
+      "aliases": [
+        "精细心脏",
+        "心脏",
+        "心腔",
+        "冠脉",
+        "心脏内部",
+        "heart",
+        "cardiac chambers",
+        "coronary"
+      ],
+      "alphas": {
+        "M-atriumL": 0.68,
+        "M-atriumR": 0.68,
+        "M-ventricleR": 0.68,
+        "M-ventricleL": 0.68
+      },
+      "hidden": [],
+      "angle": -20,
+      "pitch": 8,
+      "sources": [
+        "heart-male",
+        "blood-vasculature-male"
+      ],
+      "faces": 248862,
+      "bytes": 1713498
+    },
+    {
+      "id": "dbcls-trunk",
+      "title": "人体躯干与脏器定位",
+      "category": "overview",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-thoracic",
+        "D-shoulder",
+        "D-sternum",
+        "D-ribsR",
+        "D-ribsL",
+        "D-costal",
+        "D-cervical",
+        "D-lumbar",
+        "D-pelvis",
+        "D-diaphragm",
+        "D-liver",
+        "D-spleen",
+        "D-pancreas",
+        "D-leftKidney",
+        "D-rightKidney",
+        "D-pulmonaryA",
+        "D-pulmonaryV",
+        "D-airway",
+        "D-aorta",
+        "D-thoracicAorta",
+        "D-abdominalAorta",
+        "D-ivc",
+        "D-svc",
+        "D-bladder"
+      ],
+      "desc": "胸廓、膈肌、腹部器官与大血管均可分别显示。",
+      "aliases": [
+        "躯干解剖",
+        "上半身",
+        "人体躯干",
+        "trunk anatomy",
+        "body trunk"
+      ],
+      "alphas": {
+        "D-thoracic": 0.29,
+        "D-shoulder": 0.29,
+        "D-sternum": 0.29,
+        "D-ribsR": 0.29,
+        "D-ribsL": 0.29,
+        "D-costal": 0.29,
+        "D-cervical": 0.29,
+        "D-lumbar": 0.29,
+        "D-pelvis": 0.29,
+        "D-diaphragm": 0.14,
+        "D-liver": 0.57
+      },
+      "hidden": [],
+      "angle": -19,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 669214,
+      "bytes": 4773642
+    },
+    {
+      "id": "dbcls-neck",
+      "title": "头颈与颅内动脉",
+      "category": "neuro",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-carotidA",
+        "D-carotidInternal",
+        "D-vertebralA",
+        "D-basilar",
+        "D-communicating",
+        "D-cerebralA",
+        "D-headA",
+        "D-skull",
+        "D-jaw",
+        "D-cervical",
+        "D-jugularV"
+      ],
+      "desc": "颈动脉、椎动脉和部分颅内分支。颅骨可隐藏以查看内部。",
+      "aliases": [
+        "颅内动脉",
+        "颈内动脉",
+        "椎动脉",
+        "脑动脉",
+        "头颈血管",
+        "cerebral artery",
+        "carotid artery",
+        "vertebral artery"
+      ],
+      "alphas": {
+        "D-skull": 0.11,
+        "D-jaw": 0.27,
+        "D-cervical": 0.27
+      },
+      "hidden": [
+        "D-jugularV"
+      ],
+      "angle": 32,
+      "pitch": 8,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 265913,
+      "bytes": 1877200
+    },
+    {
+      "id": "brain",
+      "title": "脑与深部结构",
+      "category": "neuro",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-brain-L",
+        "M-brain-R",
+        "M-deep-L",
+        "M-deep-R",
+        "M-cerebellum-L",
+        "M-cerebellum-R",
+        "M-optic"
+      ],
+      "desc": "上游模型参考 Allen 图谱并经镜像与尺度调整。可单独观察深部组。",
+      "aliases": [
+        "精细大脑",
+        "颅脑",
+        "脑组织",
+        "brain",
+        "Allen"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": 25,
+      "pitch": 15,
+      "sources": [
+        "brain-male"
+      ],
+      "faces": 653194,
+      "bytes": 5691937
+    },
+    {
+      "id": "dbcls-vessels",
+      "title": "全身血管定位",
+      "category": "overview",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-skin",
+        "D-aorta",
+        "D-thoracicAorta",
+        "D-abdominalAorta",
+        "D-svc",
+        "D-ivc",
+        "D-carotidA",
+        "D-carotidInternal",
+        "D-vertebralA",
+        "D-basilar",
+        "D-communicating",
+        "D-cerebralA",
+        "D-headA",
+        "D-commonIliacA",
+        "D-internalIliacA",
+        "D-externalIliacA",
+        "D-femoralA",
+        "D-poplitealA",
+        "D-tibialA",
+        "D-lowerA",
+        "D-commonIliacV",
+        "D-internalIliacV",
+        "D-externalIliacV",
+        "D-femoralV",
+        "D-poplitealV",
+        "D-saphenousG",
+        "D-saphenousS",
+        "D-lowerV",
+        "D-subclavianA",
+        "D-axillaryA",
+        "D-brachialA",
+        "D-radialA",
+        "D-ulnarA",
+        "D-upperA",
+        "D-subclavianV",
+        "D-brachiocephalicA",
+        "D-brachiocephalicV",
+        "D-upperV",
+        "D-renalAR",
+        "D-renalAL",
+        "D-renalVR",
+        "D-renalVL",
+        "D-pulmonaryA",
+        "D-pulmonaryV"
+      ],
+      "desc": "在同一参考体中查看主要动静脉。原始数据没有覆盖的部分保持缺失。",
+      "aliases": [
+        "人体血管",
+        "血管定位",
+        "人体血管树",
+        "全身动静脉",
+        "body vessels"
+      ],
+      "alphas": {
+        "D-skin": 0.17
+      },
+      "hidden": [],
+      "angle": 4,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 1150233,
+      "bytes": 7825040
+    },
+    {
+      "id": "dbcls-bile",
+      "title": "肝内外胆道与胰管",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-liver",
+        "D-bileDuct",
+        "D-biliaryL",
+        "D-biliaryR",
+        "D-gallbladder",
+        "D-pancreas",
+        "D-pancreaticDuct",
+        "D-portal",
+        "D-portalR",
+        "D-portalL",
+        "D-portalRBranches",
+        "D-portalLBranches"
+      ],
+      "desc": "沿用原模型的胆道、胆囊、胰管与门静脉分支。未补画源数据中缺失的连接。",
+      "aliases": [
+        "胆道",
+        "胆管树",
+        "精细胆管",
+        "胰胆管",
+        "biliary ducts"
+      ],
+      "alphas": {
+        "D-liver": 0.1,
+        "D-pancreas": 0.24
+      },
+      "hidden": [
+        "D-portal",
+        "D-portalR",
+        "D-portalL",
+        "D-portalRBranches",
+        "D-portalLBranches"
+      ],
+      "angle": 18,
+      "pitch": 5,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 181079,
+      "bytes": 1243723
+    },
+    {
+      "id": "uterus",
+      "title": "子宫与相关血管",
+      "category": "pelvis",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-uterus",
+        "F-fundus",
+        "F-cervix",
+        "F-tubeR",
+        "F-tubeL",
+        "F-ovaryR",
+        "F-ovaryL",
+        "F-uterineAL",
+        "F-uterineAR",
+        "F-uterineVL",
+        "F-uterineVR",
+        "F-bladder"
+      ],
+      "desc": "可切换子宫、附件与子宫动静脉。卵巢在两个来源字段中使用不同本体体系。",
+      "aliases": [
+        "子宫动脉",
+        "子宫静脉",
+        "妇科",
+        "uterus",
+        "uterine arteries",
+        "ovaries"
+      ],
+      "alphas": {
+        "F-bladder": 0.15,
+        "F-uterus": 0.58
+      },
+      "hidden": [
+        "F-bladder"
+      ],
+      "angle": -16,
+      "pitch": 14,
+      "sources": [
+        "uterus-female",
+        "fallopian-tube-female-right",
+        "fallopian-tube-female-left",
+        "ovary-female-right",
+        "ovary-female-left",
+        "blood-vasculature-female",
+        "urinary-bladder-female"
+      ],
+      "faces": 124412,
+      "bytes": 864308
+    },
+    {
+      "id": "dbcls-iliac",
+      "title": "髂血管与骨盆",
+      "category": "pelvis",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-pelvis",
+        "D-lumbar",
+        "D-commonIliacA",
+        "D-internalIliacA",
+        "D-externalIliacA",
+        "D-commonIliacV",
+        "D-internalIliacV",
+        "D-externalIliacV",
+        "D-pelvicA",
+        "D-pelvicV",
+        "D-bladder"
+      ],
+      "desc": "髂总、髂内和髂外动静脉与骨盆同坐标展示。可隐藏骨盆和膀胱。",
+      "aliases": [
+        "髂动静脉",
+        "骨盆血管",
+        "髂动脉和髂静脉",
+        "iliac vessels"
+      ],
+      "alphas": {
+        "D-pelvis": 0.22,
+        "D-lumbar": 0.22,
+        "D-bladder": 0.15
+      },
+      "hidden": [],
+      "angle": -17,
+      "pitch": 8,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 151050,
+      "bytes": 1020527
+    },
+    {
+      "id": "dbcls-arteries",
+      "title": "全身动脉树",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-abdominalA",
+        "D-abdominalAorta",
+        "D-aorta",
+        "D-axillaryA",
+        "D-basilar",
+        "D-brachialA",
+        "D-brachiocephalicA",
+        "D-carotidA",
+        "D-carotidInternal",
+        "D-celiac",
+        "D-cerebralA",
+        "D-chestA",
+        "D-commonHepatic",
+        "D-commonIliacA",
+        "D-communicating",
+        "D-coronaryA",
+        "D-externalIliacA",
+        "D-femoralA",
+        "D-headA",
+        "D-hepaticAL",
+        "D-hepaticALBranches",
+        "D-hepaticAR",
+        "D-hepaticARBranches",
+        "D-infMesA",
+        "D-internalIliacA",
+        "D-lowerA",
+        "D-otherA",
+        "D-pelvicA",
+        "D-poplitealA",
+        "D-properHepatic",
+        "D-pulmonaryA",
+        "D-radialA",
+        "D-renalAL",
+        "D-renalAR",
+        "D-renalLBranches",
+        "D-renalRBranches",
+        "D-splenicA",
+        "D-subclavianA",
+        "D-supMesA",
+        "D-thoracicAorta",
+        "D-tibialA",
+        "D-ulnarA",
+        "D-upperA",
+        "D-vertebralA",
+        "D-skin"
+      ],
+      "desc": "显示原图谱中的动脉树节段。体表轮廓可隐藏，未插值延长分支。",
+      "aliases": [
+        "全身动脉",
+        "动脉树",
+        "arterial tree",
+        "systemic arteries"
+      ],
+      "alphas": {
+        "D-skin": 0.12
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 993114,
+      "bytes": 6752056
+    },
+    {
+      "id": "liver-vessels",
+      "title": "肝门与肝内血管",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-liver",
+        "M-hepaticCommon",
+        "M-hepaticProper",
+        "M-hepaticAR",
+        "M-hepaticAL",
+        "M-portal",
+        "M-portalR",
+        "M-portalL",
+        "M-hepaticVR",
+        "M-hepaticVM",
+        "M-hepaticVL",
+        "M-celiac",
+        "M-cysticA",
+        "M-cysticV",
+        "M-porta",
+        "M-ligaments"
+      ],
+      "desc": "分别查看肝动脉、肝门静脉及肝静脉。可隐藏被膜并单独突出血管。",
+      "aliases": [
+        "精细肝脏",
+        "高清肝脏",
+        "肝脏血管",
+        "肝内血管",
+        "肝门三维",
+        "liver vessels",
+        "portal vein",
+        "hepatic artery",
+        "hepatic vein"
+      ],
+      "alphas": {
+        "M-liver": 0.16
+      },
+      "hidden": [
+        "M-porta",
+        "M-ligaments",
+        "M-cysticA",
+        "M-cysticV"
+      ],
+      "angle": -13,
+      "pitch": 13,
+      "sources": [
+        "liver-male",
+        "blood-vasculature-male"
+      ],
+      "faces": 47926,
+      "bytes": 331660
+    },
+    {
+      "id": "dbcls-brain-arteries",
+      "title": "颅脑动脉分支",
+      "category": "neuro",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-basilar",
+        "D-communicating",
+        "D-cerebralA",
+        "D-carotidInternal",
+        "D-vertebralA",
+        "D-skull"
+      ],
+      "desc": "显示基底动脉、交通动脉与已收录的颅脑分支。不能据此判断个体血管变异。",
+      "aliases": [
+        "脑血管",
+        "精细脑动脉",
+        "基底动脉",
+        "颅脑动脉",
+        "intracranial vessels"
+      ],
+      "alphas": {
+        "D-skull": 0.1
+      },
+      "hidden": [],
+      "angle": 16,
+      "pitch": 48,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 218867,
+      "bytes": 1562819
+    },
+    {
+      "id": "kidney-left",
+      "title": "左肾内部结构",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-capsuleL",
+        "M-cortexL",
+        "M-columnL",
+        "M-pyramidL",
+        "M-papillaL",
+        "M-minorL",
+        "M-majorL",
+        "M-pelvisL",
+        "M-hilumL",
+        "M-renalVL"
+      ],
+      "desc": "从被膜、皮质到肾锥体和肾盏，分层观察左肾。当前男性图谱未纳入侧别待核的肾动脉。",
+      "aliases": [
+        "精细左肾",
+        "高清左肾",
+        "left kidney",
+        "renal pyramid",
+        "renal cortex",
+        "renal calyx",
+        "肾脏内部",
+        "肾盂肾盏"
+      ],
+      "alphas": {
+        "M-capsuleL": 0.11,
+        "M-cortexL": 0.14,
+        "M-columnL": 0.22
+      },
+      "hidden": [
+        "M-hilumL"
+      ],
+      "angle": -24,
+      "pitch": -5,
+      "sources": [
+        "kidney-male-left",
+        "ureter-male-left",
+        "blood-vasculature-male"
+      ],
+      "faces": 102787,
+      "bytes": 723484
+    },
+    {
+      "id": "whole-body",
+      "title": "全身器官定位",
+      "category": "overview",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-skin",
+        "M-seg-L-ant",
+        "M-seg-L-antBas",
+        "M-seg-L-apex",
+        "M-seg-L-infLing",
+        "M-seg-L-latBas",
+        "M-seg-L-medBas",
+        "M-seg-L-post",
+        "M-seg-L-postBas",
+        "M-seg-L-sup",
+        "M-seg-L-supLing",
+        "M-seg-R-ant",
+        "M-seg-R-antBas",
+        "M-seg-R-apex",
+        "M-seg-R-lat",
+        "M-seg-R-latBas",
+        "M-seg-R-med",
+        "M-seg-R-medBas",
+        "M-seg-R-post",
+        "M-seg-R-postBas",
+        "M-seg-R-sup",
+        "M-atriumR",
+        "M-atriumL",
+        "M-ventricleR",
+        "M-ventricleL",
+        "M-liver",
+        "M-spleen",
+        "M-capsuleR",
+        "M-capsuleL",
+        "M-renalVR",
+        "M-renalVL",
+        "M-ascendingAorta",
+        "M-arch",
+        "M-descendingAorta",
+        "M-svc",
+        "M-ivc",
+        "M-bladder",
+        "M-sacrum",
+        "M-coccyx",
+        "M-ilium",
+        "M-pubis",
+        "M-ischium",
+        "M-trachea",
+        "M-mainBronchus",
+        "M-spinal",
+        "M-ureterR",
+        "M-ureterL"
+      ],
+      "desc": "半透明体表内的胸腹部器官、主要血管和骨盆。仅收录部分结构。",
+      "aliases": [
+        "人体",
+        "全身",
+        "全身人体",
+        "器官定位",
+        "躯干",
+        "whole body",
+        "torso",
+        "body organs"
+      ],
+      "alphas": {
+        "M-skin": 0.23,
+        "M-seg-L-ant": 0.48,
+        "M-seg-L-antBas": 0.48,
+        "M-seg-L-apex": 0.48,
+        "M-seg-L-infLing": 0.48,
+        "M-seg-L-latBas": 0.48,
+        "M-seg-L-medBas": 0.48,
+        "M-seg-L-post": 0.48,
+        "M-seg-L-postBas": 0.48,
+        "M-seg-L-sup": 0.48,
+        "M-seg-L-supLing": 0.48,
+        "M-seg-R-ant": 0.48,
+        "M-seg-R-antBas": 0.48,
+        "M-seg-R-apex": 0.48,
+        "M-seg-R-lat": 0.48,
+        "M-seg-R-latBas": 0.48,
+        "M-seg-R-med": 0.48,
+        "M-seg-R-medBas": 0.48,
+        "M-seg-R-post": 0.48,
+        "M-seg-R-postBas": 0.48,
+        "M-seg-R-sup": 0.48,
+        "M-liver": 0.78
+      },
+      "hidden": [],
+      "angle": -9,
+      "pitch": 0,
+      "sources": [
+        "skin-male",
+        "lung-male",
+        "heart-male",
+        "liver-male",
+        "spleen-male",
+        "kidney-male-right",
+        "kidney-male-left",
+        "blood-vasculature-male",
+        "urinary-bladder-male",
+        "pelvis-male",
+        "trachea-male",
+        "main-bronchus-male",
+        "spinal-cord-male",
+        "ureter-male-right",
+        "ureter-male-left"
+      ],
+      "faces": 474269,
+      "bytes": 3359777
+    },
+    {
+      "id": "kidneys",
+      "title": "双肾与肾门血管",
+      "category": "abdomen",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-capsuleR",
+        "F-capsuleL",
+        "F-renalVR",
+        "F-renalVL",
+        "F-renalAR",
+        "F-renalAL",
+        "F-pelvisL",
+        "F-pelvisR"
+      ],
+      "desc": "保留左右肾与肾动静脉的共同图谱坐标。",
+      "aliases": [
+        "双肾",
+        "renal arteries",
+        "renal veins",
+        "kidneys"
+      ],
+      "alphas": {
+        "F-capsuleL": 0.55,
+        "F-capsuleR": 0.55
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "kidney-female-right",
+        "kidney-female-left",
+        "blood-vasculature-female",
+        "ureter-female-left",
+        "ureter-female-right"
+      ],
+      "faces": 40608,
+      "bytes": 276464
+    },
+    {
+      "id": "urinary",
+      "title": "双肾与集合系统",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-capsuleR",
+        "M-capsuleL",
+        "M-renalVR",
+        "M-renalVL",
+        "M-minorL",
+        "M-minorR",
+        "M-majorL",
+        "M-majorR",
+        "M-pelvisL",
+        "M-pelvisR",
+        "M-ureterL",
+        "M-ureterR",
+        "M-bladder",
+        "M-trigone"
+      ],
+      "desc": "双肾、肾盏、肾盂、输尿管和膀胱的整体位置。",
+      "aliases": [
+        "泌尿系统",
+        "集合系统",
+        "urinary system",
+        "ureter",
+        "bladder"
+      ],
+      "alphas": {
+        "M-capsuleL": 0.19,
+        "M-capsuleR": 0.19,
+        "M-bladder": 0.46
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "kidney-male-right",
+        "kidney-male-left",
+        "blood-vasculature-male",
+        "ureter-male-left",
+        "ureter-male-right",
+        "urinary-bladder-male"
+      ],
+      "faces": 91694,
+      "bytes": 628075
+    },
+    {
+      "id": "renal-pelvis",
+      "title": "双侧肾盂参考",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-pelvisRefL",
+        "M-pelvisRefR",
+        "M-capsuleL",
+        "M-capsuleR"
+      ],
+      "desc": "独立肾盂图谱与双肾外形。肾盂标识在源表中存在差异，保留原节点名供复核。",
+      "aliases": [
+        "renal pelvis",
+        "肾盂对照"
+      ],
+      "alphas": {
+        "M-capsuleL": 0.14,
+        "M-capsuleR": 0.14
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "renal-pelvis-male-left",
+        "renal-pelvis-male-right",
+        "kidney-male-left",
+        "kidney-male-right"
+      ],
+      "faces": 27197,
+      "bytes": 186226
+    },
+    {
+      "id": "liver-regions",
+      "title": "肝表面分区",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-rpi",
+        "M-rps",
+        "M-ras",
+        "M-rai",
+        "M-lal",
+        "M-lpl",
+        "M-lsm",
+        "M-lim",
+        "M-caudate",
+        "M-quadrate",
+        "M-ligaments",
+        "M-porta"
+      ],
+      "desc": "按原模型表面区域分别着色，分区为表面片，不能据此量取肝段体积。",
+      "aliases": [
+        "肝段",
+        "肝分区",
+        "liver segments",
+        "hepatic segments"
+      ],
+      "alphas": {},
+      "hidden": [
+        "M-ligaments"
+      ],
+      "angle": 12,
+      "pitch": 18,
+      "sources": [
+        "liver-male"
+      ],
+      "faces": 19801,
+      "bytes": 135401
+    },
+    {
+      "id": "liver-surface",
+      "title": "肝脏面与韧带",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-liver",
+        "M-liverTop",
+        "M-bare",
+        "M-impressions",
+        "M-porta",
+        "M-ligaments",
+        "M-hepaticCommon",
+        "M-portal"
+      ],
+      "desc": "层叠展示肝脏表面标记、肝门和韧带，可转到后下方观察。",
+      "aliases": [
+        "肝裸区",
+        "肝压迹",
+        "肝韧带",
+        "liver surface"
+      ],
+      "alphas": {
+        "M-liver": 0.23
+      },
+      "hidden": [],
+      "angle": 157,
+      "pitch": -28,
+      "sources": [
+        "liver-male",
+        "blood-vasculature-male"
+      ],
+      "faces": 47329,
+      "bytes": 328022
+    },
+    {
+      "id": "portal",
+      "title": "门静脉及主要属支",
+      "category": "vascular",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-portal",
+        "M-portalL",
+        "M-portalR",
+        "M-splenicV",
+        "M-mesSupV",
+        "M-mesInfV",
+        "M-colicV",
+        "M-liver",
+        "M-spleen"
+      ],
+      "desc": "肝门静脉、左右支、脾静脉及肠系膜静脉的图谱关系。",
+      "aliases": [
+        "门脉",
+        "门静脉系统",
+        "portal venous system",
+        "splenic vein"
+      ],
+      "alphas": {
+        "M-liver": 0.14,
+        "M-spleen": 0.14
+      },
+      "hidden": [],
+      "angle": -8,
+      "pitch": 0,
+      "sources": [
+        "blood-vasculature-male",
+        "liver-male",
+        "spleen-male"
+      ],
+      "faces": 82043,
+      "bytes": 556443
+    },
+    {
+      "id": "hepatic-arteries",
+      "title": "腹腔干与肝动脉",
+      "category": "vascular",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-celiac",
+        "M-hepaticCommon",
+        "M-hepaticProper",
+        "M-hepaticAL",
+        "M-hepaticAR",
+        "M-cysticA",
+        "M-splenicA",
+        "M-liver",
+        "M-spleen"
+      ],
+      "desc": "肝动脉和脾动脉分开着色，肝脾仅作背景。",
+      "aliases": [
+        "肝动脉树",
+        "celiac trunk",
+        "liver artery"
+      ],
+      "alphas": {
+        "M-liver": 0.12,
+        "M-spleen": 0.12
+      },
+      "hidden": [],
+      "angle": 9,
+      "pitch": 0,
+      "sources": [
+        "blood-vasculature-male",
+        "liver-male",
+        "spleen-male"
+      ],
+      "faces": 49683,
+      "bytes": 341657
+    },
+    {
+      "id": "pancreas",
+      "title": "胰脾与周围血管",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-pancreas-head",
+        "M-pancreas-neck",
+        "M-pancreas-body",
+        "M-pancreas-tail",
+        "M-pancreas-uncinate",
+        "M-spleen",
+        "M-spleenHilum",
+        "M-splenicA",
+        "M-splenicV",
+        "M-mesSupA",
+        "M-mesSupV",
+        "M-portal",
+        "M-celiac",
+        "M-duodenum"
+      ],
+      "desc": "胰头、颈、体、尾和钩突分别可选，保留邻近血管与十二指肠。",
+      "aliases": [
+        "精细胰腺",
+        "胰脾",
+        "pancreas",
+        "spleen"
+      ],
+      "alphas": {
+        "M-duodenum": 0.42,
+        "M-spleen": 0.72
+      },
+      "hidden": [],
+      "angle": -8,
+      "pitch": 0,
+      "sources": [
+        "pancreas-male",
+        "spleen-male",
+        "blood-vasculature-male",
+        "small-intestine-male"
+      ],
+      "faces": 90505,
+      "bytes": 601887
+    },
+    {
+      "id": "mesenteric",
+      "title": "肠系膜与肠管",
+      "category": "abdomen",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-mesSupA",
+        "M-mesInfA",
+        "M-mesSupV",
+        "M-mesInfV",
+        "M-colicA",
+        "M-colicV",
+        "M-rectalV",
+        "M-ascendingColon",
+        "M-descendingColon",
+        "M-transverseColon",
+        "M-sigmoidColon",
+        "M-rectum",
+        "M-colon",
+        "M-ileum",
+        "M-jejunum",
+        "M-duodenum"
+      ],
+      "desc": "肠系膜和结肠相关血管，配以大肠和小肠参考表面。上游肠道模型仅作大致定位。",
+      "aliases": [
+        "肠系膜血管",
+        "肠管",
+        "mesenteric",
+        "bowel",
+        "colon"
+      ],
+      "alphas": {
+        "M-ascendingColon": 0.19,
+        "M-descendingColon": 0.19,
+        "M-transverseColon": 0.19,
+        "M-sigmoidColon": 0.19,
+        "M-rectum": 0.19,
+        "M-colon": 0.19,
+        "M-ileum": 0.19,
+        "M-jejunum": 0.19,
+        "M-duodenum": 0.19
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "blood-vasculature-male",
+        "large-intestine-male",
+        "small-intestine-male"
+      ],
+      "faces": 131691,
+      "bytes": 888368
+    },
+    {
+      "id": "viscera",
+      "title": "腹部脏器总览",
+      "category": "overview",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-liver",
+        "M-spleen",
+        "M-pancreas-head",
+        "M-pancreas-neck",
+        "M-pancreas-body",
+        "M-pancreas-tail",
+        "M-pancreas-uncinate",
+        "M-capsuleR",
+        "M-capsuleL",
+        "M-renalVR",
+        "M-renalVL",
+        "M-duodenum",
+        "M-ileum",
+        "M-jejunum",
+        "M-ascendingColon",
+        "M-transverseColon",
+        "M-descendingColon",
+        "M-sigmoidColon",
+        "M-colon",
+        "M-rectum",
+        "M-adipose"
+      ],
+      "desc": "上腹部实质器官、肠道和肾门血管。可选局部腹壁脂肪参考区。",
+      "aliases": [
+        "腹部",
+        "腹部人体",
+        "腹部解剖",
+        "abdomen",
+        "abdominal organs"
+      ],
+      "alphas": {
+        "M-liver": 0.72,
+        "M-ileum": 0.53,
+        "M-jejunum": 0.53,
+        "M-duodenum": 0.53
+      },
+      "hidden": [
+        "M-adipose"
+      ],
+      "angle": -9,
+      "pitch": 0,
+      "sources": [
+        "liver-male",
+        "spleen-male",
+        "pancreas-male",
+        "kidney-male-right",
+        "kidney-male-left",
+        "blood-vasculature-male",
+        "small-intestine-male",
+        "large-intestine-male",
+        "adipose-male"
+      ],
+      "faces": 172532,
+      "bytes": 1179526
+    },
+    {
+      "id": "great-vessels",
+      "title": "胸腹大血管",
+      "category": "vascular",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-ascendingAorta",
+        "M-arch",
+        "M-descendingAorta",
+        "M-neckA",
+        "M-neckV",
+        "M-svc",
+        "M-ivc",
+        "M-renalVR",
+        "M-renalVL",
+        "M-celiac",
+        "M-mesSupA",
+        "M-mesInfA",
+        "M-commonIliacV",
+        "M-internalIliacV",
+        "M-rectalV",
+        "M-externalIliacV"
+      ],
+      "desc": "观察主动脉、腔静脉及部分主要分支，未覆盖全身末梢血管。",
+      "aliases": [
+        "主动脉",
+        "下腔静脉",
+        "腔静脉",
+        "全身血管",
+        "aorta",
+        "vena cava",
+        "vasculature"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -22,
+      "pitch": 0,
+      "sources": [
+        "blood-vasculature-male"
+      ],
+      "faces": 103773,
+      "bytes": 709461
+    },
+    {
+      "id": "coronary",
+      "title": "冠状动静脉",
+      "category": "vascular",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-coronaryA",
+        "M-coronaryV",
+        "M-ascendingAorta",
+        "M-atriumL",
+        "M-atriumR",
+        "M-ventricleL",
+        "M-ventricleR"
+      ],
+      "desc": "冠状动脉与心脏静脉在半透明心腔轮廓旁分层显示。",
+      "aliases": [
+        "冠状动脉",
+        "冠状静脉",
+        "coronary vessels"
+      ],
+      "alphas": {
+        "M-atriumL": 0.14,
+        "M-atriumR": 0.14,
+        "M-ventricleL": 0.14,
+        "M-ventricleR": 0.14
+      },
+      "hidden": [],
+      "angle": 25,
+      "pitch": 10,
+      "sources": [
+        "blood-vasculature-male",
+        "heart-male"
+      ],
+      "faces": 167370,
+      "bytes": 1163556
+    },
+    {
+      "id": "valves",
+      "title": "心脏瓣膜与乳头肌",
+      "category": "vascular",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-atriumR",
+        "M-atriumL",
+        "M-ventricleR",
+        "M-ventricleL",
+        "M-septum",
+        "M-mitralValve",
+        "M-tricuspidValve",
+        "M-aorticValve",
+        "M-pulmonaryValve",
+        "M-papillary"
+      ],
+      "desc": "四组瓣膜与乳头肌独立显示，可切换心腔轮廓。",
+      "aliases": [
+        "四瓣膜",
+        "二尖瓣",
+        "三尖瓣",
+        "valves",
+        "papillary muscle"
+      ],
+      "alphas": {
+        "M-atriumL": 0.11,
+        "M-atriumR": 0.11,
+        "M-ventricleL": 0.11,
+        "M-ventricleR": 0.11,
+        "M-septum": 0.11
+      },
+      "hidden": [],
+      "angle": -12,
+      "pitch": 24,
+      "sources": [
+        "heart-male"
+      ],
+      "faces": 162510,
+      "bytes": 1146199
+    },
+    {
+      "id": "lung-segments",
+      "title": "双肺肺段",
+      "category": "chest",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-seg-L-ant",
+        "M-seg-L-antBas",
+        "M-seg-L-apex",
+        "M-seg-L-infLing",
+        "M-seg-L-latBas",
+        "M-seg-L-medBas",
+        "M-seg-L-post",
+        "M-seg-L-postBas",
+        "M-seg-L-sup",
+        "M-seg-L-supLing",
+        "M-seg-R-ant",
+        "M-seg-R-antBas",
+        "M-seg-R-apex",
+        "M-seg-R-lat",
+        "M-seg-R-latBas",
+        "M-seg-R-med",
+        "M-seg-R-medBas",
+        "M-seg-R-post",
+        "M-seg-R-postBas",
+        "M-seg-R-sup",
+        "M-lungHilum",
+        "M-lobarBronchi",
+        "M-mainBronchus",
+        "M-trachea"
+      ],
+      "desc": "按上游肺段表面分区着色，支持逐段显示与气道对照。",
+      "aliases": [
+        "精细肺脏",
+        "肺部分段",
+        "肺叶肺段",
+        "肺段分区",
+        "lung segments",
+        "bronchopulmonary"
+      ],
+      "alphas": {},
+      "hidden": [
+        "M-lungHilum"
+      ],
+      "angle": -16,
+      "pitch": 5,
+      "sources": [
+        "lung-male",
+        "main-bronchus-male",
+        "trachea-male"
+      ],
+      "faces": 185625,
+      "bytes": 1264730
+    },
+    {
+      "id": "airways",
+      "title": "气管与支气管软骨",
+      "category": "chest",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-trachea",
+        "M-trachCartilage",
+        "M-mainBronchus",
+        "M-lobarBronchi",
+        "M-bronchialCartilage"
+      ],
+      "desc": "将气道表面与软骨层拆开观察。",
+      "aliases": [
+        "支气管软骨",
+        "bronchial cartilage",
+        "airway"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": 16,
+      "pitch": 0,
+      "sources": [
+        "trachea-male",
+        "main-bronchus-male",
+        "lung-male"
+      ],
+      "faces": 255330,
+      "bytes": 1840846
+    },
+    {
+      "id": "orbits",
+      "title": "眼部血管与视交叉",
+      "category": "neuro",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-orbitalA",
+        "M-orbitalV",
+        "M-optic"
+      ],
+      "desc": "双侧眼部动静脉与视交叉独立分层，仅显示所列结构。",
+      "aliases": [
+        "眼动脉",
+        "眼静脉",
+        "orbit",
+        "ophthalmic"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -22,
+      "pitch": 22,
+      "sources": [
+        "blood-vasculature-male",
+        "brain-male"
+      ],
+      "faces": 156696,
+      "bytes": 1038413
+    },
+    {
+      "id": "pelvic-veins",
+      "title": "骨盆与髂静脉",
+      "category": "pelvis",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-sacrum",
+        "M-coccyx",
+        "M-ilium",
+        "M-pubis",
+        "M-ischium",
+        "M-commonIliacV",
+        "M-internalIliacV",
+        "M-rectalV",
+        "M-externalIliacV",
+        "M-bladder"
+      ],
+      "desc": "骨盆骨性标志、髂静脉和膀胱的相对位置。",
+      "aliases": [
+        "盆腔静脉",
+        "骨盆",
+        "iliac veins",
+        "pelvic veins"
+      ],
+      "alphas": {
+        "M-sacrum": 0.53,
+        "M-coccyx": 0.53,
+        "M-ilium": 0.53,
+        "M-pubis": 0.53,
+        "M-ischium": 0.53,
+        "M-bladder": 0.19
+      },
+      "hidden": [],
+      "angle": 18,
+      "pitch": 15,
+      "sources": [
+        "pelvis-male",
+        "blood-vasculature-male",
+        "urinary-bladder-male"
+      ],
+      "faces": 85183,
+      "bytes": 585562
+    },
+    {
+      "id": "prostate",
+      "title": "前列腺分区",
+      "category": "pelvis",
+      "frame": "HRA-VHMale",
+      "keys": [
+        "M-prostate",
+        "M-prostate-anterior",
+        "M-prostate-central",
+        "M-prostate-peripheral",
+        "M-prostate-transition",
+        "M-ducts",
+        "M-bladder",
+        "M-trigone"
+      ],
+      "desc": "分别观察前列腺各分区及邻近结构。",
+      "aliases": [
+        "前列腺",
+        "prostate"
+      ],
+      "alphas": {
+        "M-bladder": 0.15,
+        "M-prostate-peripheral": 0.56
+      },
+      "hidden": [],
+      "angle": 27,
+      "pitch": 10,
+      "sources": [
+        "prostate-male",
+        "urinary-bladder-male"
+      ],
+      "faces": 234673,
+      "bytes": 1511387
+    },
+    {
+      "id": "kidney-right-female",
+      "title": "女性右肾与肾门血管",
+      "category": "abdomen",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-capsuleR",
+        "F-cortexR",
+        "F-columnR",
+        "F-pyramidR",
+        "F-papillaR",
+        "F-minorR",
+        "F-majorR",
+        "F-pelvisR",
+        "F-hilumR",
+        "F-renalAR",
+        "F-renalVR"
+      ],
+      "desc": "可独立显示肾动脉、肾静脉、实质与集合系统。全部图层来自同一女性参考坐标。",
+      "aliases": [
+        "女性右肾",
+        "右肾动静脉",
+        "right renal vessels"
+      ],
+      "alphas": {
+        "F-capsuleR": 0.12,
+        "F-cortexR": 0.18,
+        "F-columnR": 0.21
+      },
+      "hidden": [
+        "F-hilumR"
+      ],
+      "angle": 18,
+      "pitch": -5,
+      "sources": [
+        "kidney-female-right",
+        "ureter-female-right",
+        "blood-vasculature-female"
+      ],
+      "faces": 98767,
+      "bytes": 697038
+    },
+    {
+      "id": "kidney-left-female",
+      "title": "女性左肾与肾门血管",
+      "category": "abdomen",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-capsuleL",
+        "F-cortexL",
+        "F-columnL",
+        "F-pyramidL",
+        "F-papillaL",
+        "F-minorL",
+        "F-majorL",
+        "F-pelvisL",
+        "F-hilumL",
+        "F-renalAL",
+        "F-renalVL"
+      ],
+      "desc": "可独立显示肾动脉、肾静脉、实质与集合系统。全部图层来自同一女性参考坐标。",
+      "aliases": [
+        "女性左肾",
+        "左肾动静脉",
+        "left renal vessels"
+      ],
+      "alphas": {
+        "F-capsuleL": 0.12,
+        "F-cortexL": 0.18,
+        "F-columnL": 0.21
+      },
+      "hidden": [
+        "F-hilumL"
+      ],
+      "angle": -18,
+      "pitch": -5,
+      "sources": [
+        "kidney-female-left",
+        "ureter-female-left",
+        "blood-vasculature-female"
+      ],
+      "faces": 103294,
+      "bytes": 727026
+    },
+    {
+      "id": "pelvis-female",
+      "title": "女性盆腔定位",
+      "category": "pelvis",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-sacrum",
+        "F-coccyx",
+        "F-ilium",
+        "F-pubis",
+        "F-ischium",
+        "F-uterus",
+        "F-fundus",
+        "F-cervix",
+        "F-tubeR",
+        "F-tubeL",
+        "F-ovaryR",
+        "F-ovaryL",
+        "F-uterineAL",
+        "F-uterineAR",
+        "F-uterineVL",
+        "F-uterineVR",
+        "F-bladder",
+        "F-trigone",
+        "F-commonIliacV",
+        "F-internalIliacV",
+        "F-rectalV",
+        "F-rectalA"
+      ],
+      "desc": "骨盆轮廓、盆腔器官与相关血管使用同一女性参考坐标。",
+      "aliases": [
+        "女性盆腔",
+        "盆腔器官",
+        "female pelvis"
+      ],
+      "alphas": {
+        "F-sacrum": 0.28,
+        "F-coccyx": 0.28,
+        "F-ilium": 0.28,
+        "F-pubis": 0.28,
+        "F-ischium": 0.28,
+        "F-bladder": 0.23
+      },
+      "hidden": [],
+      "angle": 18,
+      "pitch": 22,
+      "sources": [
+        "pelvis-female",
+        "uterus-female",
+        "fallopian-tube-female-right",
+        "fallopian-tube-female-left",
+        "ovary-female-right",
+        "ovary-female-left",
+        "blood-vasculature-female",
+        "urinary-bladder-female"
+      ],
+      "faces": 213841,
+      "bytes": 1472887
+    },
+    {
+      "id": "body-female",
+      "title": "女性全身器官定位",
+      "category": "overview",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-skin",
+        "F-seg-L-ant",
+        "F-seg-L-antBas",
+        "F-seg-L-apex",
+        "F-seg-L-infLing",
+        "F-seg-L-latBas",
+        "F-seg-L-medBas",
+        "F-seg-L-post",
+        "F-seg-L-postBas",
+        "F-seg-L-sup",
+        "F-seg-L-supLing",
+        "F-seg-R-ant",
+        "F-seg-R-antBas",
+        "F-seg-R-apex",
+        "F-seg-R-lat",
+        "F-seg-R-latBas",
+        "F-seg-R-med",
+        "F-seg-R-medBas",
+        "F-seg-R-post",
+        "F-seg-R-postBas",
+        "F-seg-R-sup",
+        "F-atriumR",
+        "F-atriumL",
+        "F-ventricleR",
+        "F-ventricleL",
+        "F-liver",
+        "F-spleen",
+        "F-capsuleR",
+        "F-capsuleL",
+        "F-renalVR",
+        "F-renalVL",
+        "F-ascendingAorta",
+        "F-arch",
+        "F-descendingAorta",
+        "F-svc",
+        "F-ivc",
+        "F-bladder",
+        "F-sacrum",
+        "F-coccyx",
+        "F-ilium",
+        "F-pubis",
+        "F-ischium",
+        "F-uterus",
+        "F-fundus",
+        "F-cervix",
+        "F-ureterR",
+        "F-ureterL"
+      ],
+      "desc": "女性参考体的体表轮廓和部分主要脏器，保留原有相对坐标。",
+      "aliases": [
+        "女性人体",
+        "女性全身",
+        "female body"
+      ],
+      "alphas": {
+        "F-skin": 0.23,
+        "F-seg-L-ant": 0.48,
+        "F-seg-L-antBas": 0.48,
+        "F-seg-L-apex": 0.48,
+        "F-seg-L-infLing": 0.48,
+        "F-seg-L-latBas": 0.48,
+        "F-seg-L-medBas": 0.48,
+        "F-seg-L-post": 0.48,
+        "F-seg-L-postBas": 0.48,
+        "F-seg-L-sup": 0.48,
+        "F-seg-L-supLing": 0.48,
+        "F-seg-R-ant": 0.48,
+        "F-seg-R-antBas": 0.48,
+        "F-seg-R-apex": 0.48,
+        "F-seg-R-lat": 0.48,
+        "F-seg-R-latBas": 0.48,
+        "F-seg-R-med": 0.48,
+        "F-seg-R-medBas": 0.48,
+        "F-seg-R-post": 0.48,
+        "F-seg-R-postBas": 0.48,
+        "F-seg-R-sup": 0.48,
+        "F-liver": 0.78
+      },
+      "hidden": [],
+      "angle": 12,
+      "pitch": 0,
+      "sources": [
+        "skin-female",
+        "lung-female",
+        "heart-female",
+        "liver-female",
+        "spleen-female",
+        "kidney-female-right",
+        "kidney-female-left",
+        "blood-vasculature-female",
+        "urinary-bladder-female",
+        "pelvis-female",
+        "uterus-female",
+        "ureter-female-right",
+        "ureter-female-left"
+      ],
+      "faces": 448946,
+      "bytes": 3160922
+    },
+    {
+      "id": "urinary-female",
+      "title": "女性泌尿系统",
+      "category": "abdomen",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-capsuleR",
+        "F-capsuleL",
+        "F-renalVR",
+        "F-renalVL",
+        "F-renalAR",
+        "F-renalAL",
+        "F-bladder",
+        "F-trigone",
+        "F-minorL",
+        "F-majorL",
+        "F-pelvisL",
+        "F-minorR",
+        "F-majorR",
+        "F-pelvisR",
+        "F-ureterL",
+        "F-ureterR",
+        "F-cortexL",
+        "F-cortexR",
+        "F-columnL",
+        "F-columnR",
+        "F-pyramidL",
+        "F-pyramidR",
+        "F-papillaL",
+        "F-papillaR",
+        "F-hilumL",
+        "F-hilumR"
+      ],
+      "desc": "双肾、肾实质及集合系统，单独调整可见范围。",
+      "aliases": [
+        "女性双肾",
+        "女性泌尿",
+        "female kidneys"
+      ],
+      "alphas": {
+        "F-capsuleR": 0.11,
+        "F-capsuleL": 0.11,
+        "F-bladder": 0.44,
+        "F-cortexL": 0.15,
+        "F-cortexR": 0.15,
+        "F-columnL": 0.15,
+        "F-columnR": 0.15
+      },
+      "hidden": [
+        "F-hilumR",
+        "F-hilumL"
+      ],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "kidney-female-right",
+        "kidney-female-left",
+        "blood-vasculature-female",
+        "urinary-bladder-female",
+        "ureter-female-left",
+        "ureter-female-right"
+      ],
+      "faces": 271247,
+      "bytes": 1904014
+    },
+    {
+      "id": "heart-female",
+      "title": "女性心腔与冠状血管",
+      "category": "vascular",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-atriumR",
+        "F-atriumL",
+        "F-ventricleR",
+        "F-ventricleL",
+        "F-septum",
+        "F-mitralValve",
+        "F-tricuspidValve",
+        "F-aorticValve",
+        "F-pulmonaryValve",
+        "F-papillary",
+        "F-coronaryA",
+        "F-coronaryV",
+        "F-ascendingAorta",
+        "F-pulmonaryA",
+        "F-pulmonaryV",
+        "F-arch",
+        "F-svc"
+      ],
+      "desc": "原始女性参考体的心腔、瓣膜与心脏血管。",
+      "aliases": [
+        "女性心脏",
+        "female heart"
+      ],
+      "alphas": {
+        "F-atriumL": 0.49,
+        "F-atriumR": 0.49,
+        "F-ventricleR": 0.49,
+        "F-ventricleL": 0.49
+      },
+      "hidden": [],
+      "angle": -20,
+      "pitch": 8,
+      "sources": [
+        "heart-female",
+        "blood-vasculature-female"
+      ],
+      "faces": 169292,
+      "bytes": 1152038
+    },
+    {
+      "id": "liver-female",
+      "title": "女性肝脏与血管",
+      "category": "abdomen",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-liver",
+        "F-hepaticCommon",
+        "F-hepaticProper",
+        "F-hepaticAR",
+        "F-hepaticAL",
+        "F-portal",
+        "F-portalR",
+        "F-portalL",
+        "F-hepaticVR",
+        "F-hepaticVM",
+        "F-hepaticVL",
+        "F-celiac",
+        "F-splenicV",
+        "F-splenicA",
+        "F-spleen",
+        "F-spleenHilum",
+        "F-cysticA",
+        "F-cysticV",
+        "F-ligaments",
+        "F-porta"
+      ],
+      "desc": "女性参考体的肝被膜、肝动脉、肝静脉及肝门静脉。",
+      "aliases": [
+        "女性肝脏",
+        "female liver"
+      ],
+      "alphas": {
+        "F-liver": 0.16,
+        "F-spleen": 0.59
+      },
+      "hidden": [
+        "F-porta",
+        "F-ligaments"
+      ],
+      "angle": 16,
+      "pitch": 12,
+      "sources": [
+        "liver-female",
+        "blood-vasculature-female",
+        "spleen-female"
+      ],
+      "faces": 78012,
+      "bytes": 519774
+    },
+    {
+      "id": "liver-regions-female",
+      "title": "女性肝表面分区",
+      "category": "abdomen",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-rpi",
+        "F-rps",
+        "F-ras",
+        "F-rai",
+        "F-lal",
+        "F-lsm",
+        "F-lim",
+        "F-caudate",
+        "F-quadrate",
+        "F-bare",
+        "F-impressions",
+        "F-liverTop",
+        "F-porta"
+      ],
+      "desc": "沿用女性源文件表面标签，同名区域合并。表面片不等同于肝段实体。",
+      "aliases": [
+        "女性肝分区",
+        "肝脏表面"
+      ],
+      "alphas": {},
+      "hidden": [
+        "F-bare",
+        "F-impressions",
+        "F-liverTop",
+        "F-porta"
+      ],
+      "angle": 23,
+      "pitch": 10,
+      "sources": [
+        "liver-female"
+      ],
+      "faces": 57697,
+      "bytes": 378425
+    },
+    {
+      "id": "lungs-female",
+      "title": "女性肺段与支气管",
+      "category": "chest",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-seg-L-ant",
+        "F-seg-L-antBas",
+        "F-seg-L-apex",
+        "F-seg-L-infLing",
+        "F-seg-L-latBas",
+        "F-seg-L-medBas",
+        "F-seg-L-post",
+        "F-seg-L-postBas",
+        "F-seg-L-sup",
+        "F-seg-L-supLing",
+        "F-seg-R-ant",
+        "F-seg-R-antBas",
+        "F-seg-R-apex",
+        "F-seg-R-lat",
+        "F-seg-R-latBas",
+        "F-seg-R-med",
+        "F-seg-R-medBas",
+        "F-seg-R-post",
+        "F-seg-R-postBas",
+        "F-seg-R-sup",
+        "F-lungHilum",
+        "F-lobarBronchi",
+        "F-bronchialCartilage",
+        "F-pulmonaryA",
+        "F-pulmonaryV"
+      ],
+      "desc": "女性参考体的肺段、气道与肺动静脉。",
+      "aliases": [
+        "女性肺",
+        "female lungs"
+      ],
+      "alphas": {
+        "F-seg-L-ant": 0.32,
+        "F-seg-L-antBas": 0.32,
+        "F-seg-L-apex": 0.32,
+        "F-seg-L-infLing": 0.32,
+        "F-seg-L-latBas": 0.32,
+        "F-seg-L-medBas": 0.32,
+        "F-seg-L-post": 0.32,
+        "F-seg-L-postBas": 0.32,
+        "F-seg-L-sup": 0.32,
+        "F-seg-L-supLing": 0.32,
+        "F-seg-R-ant": 0.32,
+        "F-seg-R-antBas": 0.32,
+        "F-seg-R-apex": 0.32,
+        "F-seg-R-lat": 0.32,
+        "F-seg-R-latBas": 0.32,
+        "F-seg-R-med": 0.32,
+        "F-seg-R-medBas": 0.32,
+        "F-seg-R-post": 0.32,
+        "F-seg-R-postBas": 0.32,
+        "F-seg-R-sup": 0.32
+      },
+      "hidden": [
+        "F-bronchialCartilage",
+        "F-lungHilum"
+      ],
+      "angle": 12,
+      "pitch": 0,
+      "sources": [
+        "lung-female",
+        "blood-vasculature-female"
+      ],
+      "faces": 313181,
+      "bytes": 2180802
+    },
+    {
+      "id": "vessels-female",
+      "title": "女性躯干血管",
+      "category": "vascular",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-ascendingAorta",
+        "F-arch",
+        "F-descendingAorta",
+        "F-neckA",
+        "F-svc",
+        "F-ivc",
+        "F-renalAR",
+        "F-renalAL",
+        "F-renalVR",
+        "F-renalVL",
+        "F-mesSupA",
+        "F-mesSupV",
+        "F-mesInfA",
+        "F-mesInfV",
+        "F-colicA",
+        "F-colicV",
+        "F-commonIliacV",
+        "F-internalIliacV",
+        "F-rectalV",
+        "F-rectalA",
+        "F-uterineAR",
+        "F-uterineAL",
+        "F-uterineVR",
+        "F-uterineVL"
+      ],
+      "desc": "胸腹和盆腔的血管图谱，未建立任意器械通路。",
+      "aliases": [
+        "女性大血管",
+        "female vasculature"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -17,
+      "pitch": 0,
+      "sources": [
+        "blood-vasculature-female"
+      ],
+      "faces": 140232,
+      "bytes": 941567
+    },
+    {
+      "id": "orbits-female",
+      "title": "女性眼部血管",
+      "category": "neuro",
+      "frame": "HRA-VHFemale",
+      "keys": [
+        "F-orbitalA",
+        "F-orbitalV"
+      ],
+      "desc": "按原图谱保留眼部动静脉，未加入眼球或周围组织。",
+      "aliases": [
+        "眼部血管",
+        "female orbital vessels"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": 0,
+      "pitch": 12,
+      "sources": [
+        "blood-vasculature-female"
+      ],
+      "faces": 152993,
+      "bytes": 1010720
+    },
+    {
+      "id": "bp-bronchi",
+      "title": "支气管树 · 源网格",
+      "category": "chest",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA7409",
+        "B-FMA7394"
+      ],
+      "desc": "保留 BodyParts3D 原始分支细节，移除重复或退化面。",
+      "aliases": [
+        "高精支气管",
+        "高清支气管",
+        "bronchial tree",
+        "bronchus"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -8,
+      "pitch": 0,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 129489,
+      "bytes": 855370
+    },
+    {
+      "id": "bp-cardio",
+      "title": "心壁与大血管 · 源网格",
+      "category": "vascular",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA7274",
+        "B-FMA3736",
+        "B-FMA3768",
+        "B-FMA3784",
+        "B-FMA10951",
+        "B-FMA66326",
+        "B-FMA66643"
+      ],
+      "desc": "保留较高面数心壁与胸腹部主要血管。可只看心壁。",
+      "aliases": [
+        "心壁",
+        "高精心脏",
+        "heart wall"
+      ],
+      "alphas": {},
+      "hidden": [
+        "B-FMA66326",
+        "B-FMA66643"
+      ],
+      "angle": -18,
+      "pitch": 0,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 557356,
+      "bytes": 3745729
+    },
+    {
+      "id": "bp-heart",
+      "title": "心壁 · 源网格",
+      "category": "vascular",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA7274"
+      ],
+      "desc": "使用同一 BodyParts3D 心壁源表面，未进行二次减面。",
+      "aliases": [
+        "高清心壁",
+        "心脏表面",
+        "wall of heart"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -14,
+      "pitch": 7,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 330928,
+      "bytes": 2210824
+    },
+    {
+      "id": "bp-lungs",
+      "title": "肺叶与肺血管 · 源网格",
+      "category": "chest",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA7333",
+        "B-FMA7337",
+        "B-FMA7383",
+        "B-FMA7370",
+        "B-FMA7371",
+        "B-FMA7409",
+        "B-FMA7394",
+        "B-FMA66326",
+        "B-FMA66643"
+      ],
+      "desc": "气道、肺动脉、肺静脉和肺叶使用同一图谱的原始位置。",
+      "aliases": [
+        "高清肺部",
+        "肺血管树",
+        "高精度肺",
+        "pulmonary tree"
+      ],
+      "alphas": {
+        "B-FMA7333": 0.15,
+        "B-FMA7337": 0.15,
+        "B-FMA7383": 0.15,
+        "B-FMA7370": 0.15,
+        "B-FMA7371": 0.15
+      },
+      "hidden": [],
+      "angle": 15,
+      "pitch": 0,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 523390,
+      "bytes": 3530113
+    },
+    {
+      "id": "bp-brain",
+      "title": "小脑与大脑白质 · 源网格",
+      "category": "neuro",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA67944",
+        "B-FMA61822"
+      ],
+      "desc": "保留小脑与大脑白质表面细节，未补画缺失结构。",
+      "aliases": [
+        "高清小脑",
+        "小脑与白质",
+        "cerebellum"
+      ],
+      "alphas": {
+        "B-FMA61822": 0.35
+      },
+      "hidden": [],
+      "angle": -37,
+      "pitch": -13,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 415060,
+      "bytes": 2775233
+    },
+    {
+      "id": "bp-abdomen",
+      "title": "膈肌与上腹脏器 · 源网格",
+      "category": "abdomen",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA13295",
+        "B-FMA7197",
+        "B-FMA7196",
+        "B-FMA7202",
+        "B-FMA7198nsn",
+        "B-FMA7204",
+        "B-FMA7205",
+        "B-FMA14752",
+        "B-FMA14753",
+        "B-FMA14335",
+        "B-FMA14336",
+        "B-FMA10951",
+        "B-FMA14771",
+        "B-FMA50737",
+        "B-FMA14773",
+        "B-FMA14749",
+        "B-FMA14331",
+        "B-FMA14332"
+      ],
+      "desc": "膈肌、上腹器官和血管的原图谱关系。高分辨率不等同于个体影像。",
+      "aliases": [
+        "膈肌",
+        "上腹部",
+        "diaphragm",
+        "upper abdomen"
+      ],
+      "alphas": {
+        "B-FMA13295": 0.13,
+        "B-FMA7197": 0.53
+      },
+      "hidden": [],
+      "angle": 18,
+      "pitch": 10,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 311462,
+      "bytes": 2049932
+    },
+    {
+      "id": "bp-pelvis",
+      "title": "腰椎与骨盆 · 源网格",
+      "category": "pelvis",
+      "frame": "BodyParts3D",
+      "keys": [
+        "B-FMA16586",
+        "B-FMA16587",
+        "B-FMA16202",
+        "B-FMA13075",
+        "B-FMA13076"
+      ],
+      "desc": "腰骶部与髋骨，适合观察骨性标志。",
+      "aliases": [
+        "髋骨",
+        "腰椎",
+        "高清骨盆",
+        "骨性标志",
+        "bony pelvis"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -17,
+      "pitch": 8,
+      "sources": [
+        "bodyparts3d"
+      ],
+      "faces": 96310,
+      "bytes": 654560
+    },
+    {
+      "id": "dbcls-hepatic",
+      "title": "肝动脉分支",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-liver",
+        "D-celiac",
+        "D-commonHepatic",
+        "D-properHepatic",
+        "D-hepaticAR",
+        "D-hepaticAL",
+        "D-hepaticARBranches",
+        "D-hepaticALBranches",
+        "D-splenicA",
+        "D-supMesA"
+      ],
+      "desc": "区分肝总动脉、肝固有动脉、左右主干和分支，肝表面可隐藏。",
+      "aliases": [
+        "精细肝动脉",
+        "肝动脉分支",
+        "hepatic arteries",
+        "hepatic arterial branches"
+      ],
+      "alphas": {
+        "D-liver": 0.11
+      },
+      "hidden": [
+        "D-supMesA",
+        "D-splenicA"
+      ],
+      "angle": -12,
+      "pitch": 9,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 141810,
+      "bytes": 984287
+    },
+    {
+      "id": "dbcls-portal",
+      "title": "肝门静脉与肝静脉分支",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-liver",
+        "D-portal",
+        "D-portalR",
+        "D-portalL",
+        "D-portalRBranches",
+        "D-portalLBranches",
+        "D-hepaticVR",
+        "D-hepaticVM",
+        "D-hepaticVL",
+        "D-splenicV",
+        "D-supMesV"
+      ],
+      "desc": "门静脉左右分支与肝静脉属支分层保留。仅反映上游图谱所含的分支。",
+      "aliases": [
+        "门静脉分支",
+        "肝内静脉",
+        "双静脉图谱",
+        "portal branches"
+      ],
+      "alphas": {
+        "D-liver": 0.11
+      },
+      "hidden": [
+        "D-splenicV",
+        "D-supMesV"
+      ],
+      "angle": 15,
+      "pitch": 13,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 187731,
+      "bytes": 1291656
+    },
+    {
+      "id": "dbcls-renal-right",
+      "title": "右肾动静脉及动脉分支",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-rightKidney",
+        "D-renalAR",
+        "D-renalRBranches",
+        "D-renalVR",
+        "D-rightAdrenal"
+      ],
+      "desc": "单独突出右肾动脉与已收录的分支，同时保留肾脏和肾上腺轮廓。",
+      "aliases": [
+        "右肾段动脉",
+        "右肾动脉分支",
+        "right renal arterial tree"
+      ],
+      "alphas": {
+        "D-rightKidney": 0.19
+      },
+      "hidden": [],
+      "angle": 27,
+      "pitch": -7,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 23760,
+      "bytes": 160723
+    },
+    {
+      "id": "dbcls-renal-left",
+      "title": "左肾动静脉及动脉分支",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-leftKidney",
+        "D-renalAL",
+        "D-renalLBranches",
+        "D-renalVL",
+        "D-leftAdrenal"
+      ],
+      "desc": "单独突出左侧肾门及肾动脉分支。",
+      "aliases": [
+        "左肾段动脉",
+        "左肾动脉分支",
+        "left renal arterial tree"
+      ],
+      "alphas": {
+        "D-leftKidney": 0.19
+      },
+      "hidden": [],
+      "angle": -21,
+      "pitch": 5,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 27219,
+      "bytes": 184111
+    },
+    {
+      "id": "dbcls-urinary",
+      "title": "双肾、输尿管与膀胱",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-rightKidney",
+        "D-leftKidney",
+        "D-renalAR",
+        "D-renalAL",
+        "D-renalRBranches",
+        "D-renalLBranches",
+        "D-renalVR",
+        "D-renalVL",
+        "D-leftUreter",
+        "D-rightUreter",
+        "D-bladder",
+        "D-abdominalAorta",
+        "D-ivc"
+      ],
+      "desc": "同一坐标中的双肾、输尿管和膀胱。保留腔静脉与腹主动脉参考层。",
+      "aliases": [
+        "输尿管定位",
+        "泌尿系解剖",
+        "urinary organs"
+      ],
+      "alphas": {
+        "D-rightKidney": 0.35,
+        "D-leftKidney": 0.35
+      },
+      "hidden": [
+        "D-ivc"
+      ],
+      "angle": 7,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 54251,
+      "bytes": 366403
+    },
+    {
+      "id": "dbcls-abdomen",
+      "title": "腹部器官与主要血管",
+      "category": "abdomen",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-liver",
+        "D-spleen",
+        "D-pancreas",
+        "D-gallbladder",
+        "D-leftKidney",
+        "D-rightKidney",
+        "D-celiac",
+        "D-commonHepatic",
+        "D-properHepatic",
+        "D-splenicA",
+        "D-splenicV",
+        "D-infMesA",
+        "D-infMesV",
+        "D-supMesA",
+        "D-supMesV",
+        "D-abdominalAorta",
+        "D-abdominalA",
+        "D-abdominalV",
+        "D-rightAdrenal",
+        "D-leftAdrenal",
+        "D-diaphragm"
+      ],
+      "desc": "腹腔干、肠系膜血管、肝脾和双肾置于同一坐标。腹腔其他细小分支单独成组。",
+      "aliases": [
+        "腹主动脉分支",
+        "腹腔血管",
+        "腹部脏器",
+        "下膈",
+        "visceral arteries"
+      ],
+      "alphas": {
+        "D-liver": 0.19,
+        "D-pancreas": 0.3,
+        "D-spleen": 0.48,
+        "D-diaphragm": 0.12
+      },
+      "hidden": [
+        "D-abdominalV"
+      ],
+      "angle": -9,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 308183,
+      "bytes": 2120329
+    },
+    {
+      "id": "dbcls-veins",
+      "title": "全身静脉树",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-abdominalV",
+        "D-brachiocephalicV",
+        "D-chestV",
+        "D-commonIliacV",
+        "D-coronaryV",
+        "D-externalIliacV",
+        "D-femoralV",
+        "D-hepaticVL",
+        "D-hepaticVM",
+        "D-hepaticVR",
+        "D-infMesV",
+        "D-internalIliacV",
+        "D-ivc",
+        "D-jugularV",
+        "D-lowerV",
+        "D-otherV",
+        "D-pelvicV",
+        "D-poplitealV",
+        "D-portal",
+        "D-portalL",
+        "D-portalLBranches",
+        "D-portalR",
+        "D-portalRBranches",
+        "D-pulmonaryV",
+        "D-renalVL",
+        "D-renalVR",
+        "D-saphenousG",
+        "D-saphenousS",
+        "D-splenicV",
+        "D-subclavianV",
+        "D-supMesV",
+        "D-svc",
+        "D-upperV",
+        "D-skin"
+      ],
+      "desc": "图谱中的体静脉、肺静脉和门静脉系统分层显示。未收录的分支不会自动补全。",
+      "aliases": [
+        "全身静脉",
+        "静脉树",
+        "venous tree",
+        "systemic veins"
+      ],
+      "alphas": {
+        "D-skin": 0.14
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 1011084,
+      "bytes": 6892673
+    },
+    {
+      "id": "dbcls-limb-vessels",
+      "title": "下肢动脉与静脉",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-commonIliacA",
+        "D-internalIliacA",
+        "D-externalIliacA",
+        "D-femoralA",
+        "D-poplitealA",
+        "D-tibialA",
+        "D-lowerA",
+        "D-commonIliacV",
+        "D-internalIliacV",
+        "D-externalIliacV",
+        "D-femoralV",
+        "D-poplitealV",
+        "D-saphenousG",
+        "D-saphenousS",
+        "D-lowerV",
+        "D-femur",
+        "D-tibia",
+        "D-feet",
+        "D-pelvis"
+      ],
+      "desc": "从髂血管到足部的动静脉图谱。可按层单独观察股、腘和胫部血管。",
+      "aliases": [
+        "下肢血管",
+        "下肢动脉",
+        "股动脉",
+        "胫动脉",
+        "lower limb vessels",
+        "femoral artery"
+      ],
+      "alphas": {
+        "D-femur": 0.25,
+        "D-tibia": 0.25,
+        "D-feet": 0.25,
+        "D-pelvis": 0.25
+      },
+      "hidden": [],
+      "angle": 9,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 514384,
+      "bytes": 3461552
+    },
+    {
+      "id": "dbcls-arm",
+      "title": "上肢血管与骨性标志",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-subclavianA",
+        "D-axillaryA",
+        "D-brachialA",
+        "D-radialA",
+        "D-ulnarA",
+        "D-upperA",
+        "D-upperV",
+        "D-subclavianV",
+        "D-shoulder",
+        "D-humerus",
+        "D-forearm",
+        "D-hands"
+      ],
+      "desc": "肩带、上臂、前臂和手的骨骼与上肢血管，保留源数据的相对位置。",
+      "aliases": [
+        "上肢动脉",
+        "上肢静脉",
+        "上肢血管",
+        "桡动脉",
+        "upper limb vessels"
+      ],
+      "alphas": {
+        "D-shoulder": 0.26,
+        "D-humerus": 0.26,
+        "D-forearm": 0.26,
+        "D-hands": 0.26
+      },
+      "hidden": [],
+      "angle": 0,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 364685,
+      "bytes": 2425541
+    },
+    {
+      "id": "dbcls-chest",
+      "title": "胸廓与气道血管",
+      "category": "chest",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-thoracic",
+        "D-shoulder",
+        "D-sternum",
+        "D-ribsR",
+        "D-ribsL",
+        "D-costal",
+        "D-airway",
+        "D-pulmonaryA",
+        "D-pulmonaryV",
+        "D-esophagus",
+        "D-chestA",
+        "D-chestV",
+        "D-diaphragm",
+        "D-thoracicAorta"
+      ],
+      "desc": "以胸廓为定位背景分层展示气道、肺动静脉及食管。",
+      "aliases": [
+        "胸廓",
+        "胸部骨骼",
+        "胸部人体",
+        "thorax",
+        "rib cage"
+      ],
+      "alphas": {
+        "D-thoracic": 0.2,
+        "D-shoulder": 0.2,
+        "D-sternum": 0.2,
+        "D-ribsR": 0.2,
+        "D-ribsL": 0.2,
+        "D-costal": 0.2,
+        "D-diaphragm": 0.21
+      },
+      "hidden": [
+        "D-chestA",
+        "D-chestV"
+      ],
+      "angle": -15,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 556926,
+      "bytes": 3974202
+    },
+    {
+      "id": "dbcls-pulmonary",
+      "title": "支气管与肺动静脉分支",
+      "category": "chest",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-airway",
+        "D-pulmonaryA",
+        "D-pulmonaryV"
+      ],
+      "desc": "气管支气管树、肺动脉和肺静脉按原图谱共同坐标组合。",
+      "aliases": [
+        "支气管和血管",
+        "肺动脉树",
+        "肺静脉树",
+        "pulmonary arteries",
+        "bronchial vessels"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": 18,
+      "pitch": 7,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 134935,
+      "bytes": 945873
+    },
+    {
+      "id": "dbcls-coronary",
+      "title": "冠状动脉与心脏静脉",
+      "category": "vascular",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-coronaryA",
+        "D-coronaryV",
+        "D-aorta"
+      ],
+      "desc": "显示上游收录的冠状动脉分支、心脏静脉和主动脉起始段。",
+      "aliases": [
+        "冠脉树",
+        "冠状动脉分支",
+        "coronary tree"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": -29,
+      "pitch": 14,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 40088,
+      "bytes": 266927
+    },
+    {
+      "id": "dbcls-thoracic-inlet",
+      "title": "胸廓入口与大血管",
+      "category": "chest",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-aorta",
+        "D-brachiocephalicA",
+        "D-brachiocephalicV",
+        "D-svc",
+        "D-subclavianA",
+        "D-subclavianV",
+        "D-carotidA",
+        "D-jugularV",
+        "D-shoulder",
+        "D-sternum",
+        "D-cervical",
+        "D-thoracic"
+      ],
+      "desc": "颈胸交界与主要血管的正位和斜位参考。",
+      "aliases": [
+        "胸廓入口",
+        "锁骨下静脉",
+        "头臂静脉",
+        "thoracic inlet"
+      ],
+      "alphas": {
+        "D-shoulder": 0.32,
+        "D-sternum": 0.32,
+        "D-cervical": 0.32,
+        "D-thoracic": 0.32
+      },
+      "hidden": [],
+      "angle": 17,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 114688,
+      "bytes": 807261
+    },
+    {
+      "id": "dbcls-thorax-wall",
+      "title": "胸壁肌层与胸廓",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-thoracic",
+        "D-shoulder",
+        "D-sternum",
+        "D-ribsR",
+        "D-ribsL",
+        "D-costal",
+        "D-externalM",
+        "D-internalM",
+        "D-innermostM",
+        "D-thoraxM",
+        "D-diaphragm"
+      ],
+      "desc": "肋间肌由外到内分层，显示同一图谱的肋骨与胸骨。",
+      "aliases": [
+        "肋间肌",
+        "胸壁",
+        "胸廓解剖",
+        "intercostal muscles"
+      ],
+      "alphas": {
+        "D-diaphragm": 0.39
+      },
+      "hidden": [
+        "D-internalM",
+        "D-innermostM"
+      ],
+      "angle": 20,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 907243,
+      "bytes": 6437544
+    },
+    {
+      "id": "dbcls-back",
+      "title": "脊柱与背部肌群",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-cervical",
+        "D-thoracic",
+        "D-lumbar",
+        "D-discs",
+        "D-backM",
+        "D-shoulder",
+        "D-pelvis",
+        "D-ribsR",
+        "D-ribsL"
+      ],
+      "desc": "分别观察脊柱各段、椎间盘和背部肌群。",
+      "aliases": [
+        "脊柱",
+        "背部肌肉",
+        "脊椎",
+        "vertebral column",
+        "muscles of back"
+      ],
+      "alphas": {
+        "D-backM": 0.53,
+        "D-ribsR": 0.48,
+        "D-ribsL": 0.48
+      },
+      "hidden": [],
+      "angle": 145,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 637885,
+      "bytes": 4633242
+    },
+    {
+      "id": "dbcls-neck-muscles",
+      "title": "颈部肌群与血管",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-jaw",
+        "D-hyoid",
+        "D-cervical",
+        "D-neckM",
+        "D-superficialNeck",
+        "D-scalene",
+        "D-vertebralA",
+        "D-carotidA",
+        "D-jugularV"
+      ],
+      "desc": "可分别观察颈浅肌、斜角肌、深部相关肌群与颈部血管。",
+      "aliases": [
+        "颈部肌肉",
+        "颈椎",
+        "胸锁乳突肌",
+        "neck muscles"
+      ],
+      "alphas": {
+        "D-superficialNeck": 0.34,
+        "D-neckM": 0.57
+      },
+      "hidden": [],
+      "angle": 31,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 384595,
+      "bytes": 2709605
+    },
+    {
+      "id": "dbcls-head",
+      "title": "头颅与面部骨骼",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-skull",
+        "D-jaw",
+        "D-hyoid",
+        "D-teeth",
+        "D-headM"
+      ],
+      "desc": "面部骨性结构与头部肌群单独控制。",
+      "aliases": [
+        "颅骨",
+        "颅面骨",
+        "头颅",
+        "skull",
+        "cranium"
+      ],
+      "alphas": {
+        "D-headM": 0.19
+      },
+      "hidden": [],
+      "angle": 29,
+      "pitch": -4,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 288606,
+      "bytes": 2088552
+    },
+    {
+      "id": "dbcls-muscles",
+      "title": "四肢与躯干肌群",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-headM",
+        "D-superficialNeck",
+        "D-shoulderM",
+        "D-armM",
+        "D-forearmM",
+        "D-handM",
+        "D-hipM",
+        "D-thighM",
+        "D-legM",
+        "D-footM",
+        "D-abdomenM",
+        "D-thoraxM",
+        "D-externalM"
+      ],
+      "desc": "原图谱中的部分头颈、躯干与四肢肌群。源数据并非完整肌肉系统。",
+      "aliases": [
+        "人体肌肉",
+        "全身肌群",
+        "四肢肌群",
+        "skeletal muscle",
+        "musculature"
+      ],
+      "alphas": {},
+      "hidden": [],
+      "angle": 8,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 1061637,
+      "bytes": 7499629
+    },
+    {
+      "id": "dbcls-legs",
+      "title": "下肢骨骼与肌群",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-pelvis",
+        "D-femur",
+        "D-tibia",
+        "D-feet",
+        "D-hipM",
+        "D-thighM",
+        "D-legM",
+        "D-footM"
+      ],
+      "desc": "分层查看盆带及下肢主要骨骼与肌群。",
+      "aliases": [
+        "下肢肌肉",
+        "腿部肌肉",
+        "leg muscles"
+      ],
+      "alphas": {
+        "D-thighM": 0.66,
+        "D-legM": 0.66,
+        "D-hipM": 0.66
+      },
+      "hidden": [],
+      "angle": -21,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 247512,
+      "bytes": 1728651
+    },
+    {
+      "id": "dbcls-arms",
+      "title": "肩带、上肢骨骼与肌群",
+      "category": "skeleton",
+      "frame": "DBCLS-BP4",
+      "keys": [
+        "D-shoulder",
+        "D-humerus",
+        "D-forearm",
+        "D-hands",
+        "D-shoulderM",
+        "D-armM",
+        "D-forearmM",
+        "D-handM"
+      ],
+      "desc": "肩带、上臂、前臂、手部肌群及其骨性参考。",
+      "aliases": [
+        "上肢肌肉",
+        "肩关节",
+        "arm muscles"
+      ],
+      "alphas": {
+        "D-shoulderM": 0.6,
+        "D-armM": 0.6,
+        "D-forearmM": 0.6
+      },
+      "hidden": [],
+      "angle": 12,
+      "pitch": 0,
+      "sources": [
+        "dbcls-bp4"
+      ],
+      "faces": 361347,
+      "bytes": 2541227
+    }
+  ]
+}

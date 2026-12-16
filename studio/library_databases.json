@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "db-c4kc-kits",
+    "name": "C4KC-KiTS",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/c4kc-kits/",
+    "publisher": "TCIA",
+    "description": "肾脏与肿瘤 CT，复核影像和标注的版本对应关系。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "renal"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "c4kc-kits",
+      "C4KC-KiTS",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-colorectal-mets",
+    "name": "Colorectal Liver Metastases",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/colorectal-liver-metastases/",
+    "publisher": "TCIA",
+    "description": "结直肠癌肝转移术前影像与肝脏结构标注。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "colorectal-mets",
+      "Colorectal Liver Metastases",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-tcga-lihc",
+    "name": "TCGA-LIHC",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/tcga-lihc/",
+    "publisher": "TCIA",
+    "description": "肝细胞癌影像，可按公开研究标识关联癌症研究资料。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "tcga-lihc",
+      "TCGA-LIHC",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-pancreas-ct",
+    "name": "Pancreas-CT",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "publisher": "TCIA",
+    "description": "上腹部 CT 与胰腺标注，用于邻近器官示意。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "pancreas-ct",
+      "Pancreas-CT",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-ct-org",
+    "name": "CT-ORG",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "publisher": "TCIA",
+    "description": "多器官 CT 分割，对照肝、肾、肺与骨结构。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "ct-org",
+      "CT-ORG",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-nsclc-radiomics",
+    "name": "NSCLC-Radiomics",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "publisher": "TCIA",
+    "description": "非小细胞肺癌 CT 与肿瘤轮廓，可研究病灶体积表达。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "nsclc-radiomics",
+      "NSCLC-Radiomics",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-nsclc-genomics",
+    "name": "NSCLC-Radiogenomics",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+    "publisher": "TCIA",
+    "description": "肺癌影像及放射基因组研究数据，核对亚组标签。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "nsclc-genomics",
+      "NSCLC-Radiogenomics",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-lung-pet-ct",
+    "name": "Lung-PET-CT-Dx",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "publisher": "TCIA",
+    "description": "肺部 PET 与 CT 配对影像，适合多模态教学检索。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "lung-pet-ct",
+      "Lung-PET-CT-Dx",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-rider-lung",
+    "name": "RIDER Lung CT",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+    "publisher": "TCIA",
+    "description": "重复胸部扫描数据，用于检查不同扫描下测量的重复性。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "rider-lung",
+      "RIDER Lung CT",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-plethora",
+    "name": "PleThora",
+    "category": "分割数据",
+    "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "publisher": "TCIA",
+    "description": "胸腔积液和胸部解剖标注，需与原始集合关联。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "plethora",
+      "PleThora",
+      "分割数据",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-tcia-catalog",
+    "name": "TCIA Collections",
+    "category": "影像数据库",
+    "url": "https://www.cancerimagingarchive.net/browse-collections/",
+    "publisher": "TCIA",
+    "description": "按器官、模态与访问要求检索原始影像集合。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "tcia-catalog",
+      "TCIA Collections",
+      "影像数据库",
+      "TCIA"
+    ]
+  },
+  {
+    "id": "db-idc",
+    "name": "Imaging Data Commons",
+    "category": "影像数据库",
+    "url": "https://portal.imaging.datacommons.cancer.gov/about/",
+    "publisher": "NCI",
+    "description": "检索公开 DICOM 序列及云端影像派生对象。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "idc",
+      "Imaging Data Commons",
+      "影像数据库",
+      "NCI"
+    ]
+  },
+  {
+    "id": "db-msd-aws",
+    "name": "MSD 数据下载器",
+    "category": "分割数据",
+    "url": "https://github.com/Project-MONAI/MONAI/blob/dev/monai/apps/datasets.py",
+    "publisher": "MONAI",
+    "description": "官方 MONAI 下载器源码，核对各任务文件名、来源和校验信息。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "msd-aws",
+      "MSD 数据下载器",
+      "分割数据",
+      "MONAI"
+    ]
+  },
+  {
+    "id": "db-kits19",
+    "name": "KiTS19",
+    "category": "分割数据",
+    "url": "https://kits19.grand-challenge.org/data/",
+    "publisher": "KiTS 主办团队",
+    "description": "肾与肿瘤分割挑战原始条款，和 TCIA 版本分别核对。",
+    "rights": "挑战官网列出 CC BY-NC-SA。不同发布版本的条款不可互相套用。",
+    "access_status": "非商业限制",
+    "license_type": "CC BY-NC-SA（挑战页）",
+    "scenes": [
+      "renal"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "kits19",
+      "KiTS19",
+      "分割数据",
+      "KiTS 主办团队"
+    ]
+  },
+  {
+    "id": "db-kits23",
+    "name": "KiTS23",
+    "category": "分割数据",
+    "url": "https://kits-challenge.org/kits23/",
+    "publisher": "KiTS 主办团队",
+    "description": "肾实质、肾肿瘤和囊肿分割挑战，区分训练集和测试集。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "renal"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "kits23",
+      "KiTS23",
+      "分割数据",
+      "KiTS 主办团队"
+    ]
+  },
+  {
+    "id": "db-vmr",
+    "name": "Vascular Model Repository · 项目仓库",
+    "category": "血管研究库",
+    "url": "https://github.com/SimVascular/vascularmodel",
+    "publisher": "SimVascular",
+    "description": "血管模型库项目与入口。网站代码和血管项目文件的许可单独核对。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "iliac",
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "vmr",
+      "Vascular Model Repository · 项目仓库",
+      "血管研究库",
+      "SimVascular",
+      "VMR",
+      "Vascular Model Repository"
+    ]
+  },
+  {
+    "id": "db-aneux",
+    "name": "AneuX Morphology",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/6678442",
+    "publisher": "AneuX / Zenodo",
+    "description": "动脉瘤穹隆、血管树及形态研究记录，含上游 Aneurisk 素材。",
+    "rights": "非商业限制，含 Aneurisk 衍生资料。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "非商业限制",
+    "license_type": "非商业限制，含 Aneurisk 衍生资料",
+    "scenes": [
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "aneux",
+      "AneuX Morphology",
+      "血管研究库",
+      "AneuX / Zenodo"
+    ]
+  },
+  {
+    "id": "db-aaa100",
+    "name": "AAA-100",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/10932957",
+    "publisher": "Zenodo",
+    "description": "腹主动脉瘤闭合几何模型，适合表面拓扑对照。",
+    "rights": "cc-by-nc-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "非商业限制",
+    "license_type": "cc-by-nc-4.0",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "aaa100",
+      "AAA-100",
+      "血管研究库",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-aortaseg60",
+    "name": "AortaSeg-60",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/18147026",
+    "publisher": "Zenodo",
+    "description": "主动脉影像与分割，注意不同期相、亚组和坐标系。",
+    "rights": "cc-zero。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-zero",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "aortaseg60",
+      "AortaSeg-60",
+      "血管研究库",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-hipas",
+    "name": "HiPaS",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/14879605",
+    "publisher": "Zenodo",
+    "description": "非增强胸部 CT 肺动脉及静脉标注研究。",
+    "rights": "mit-license。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "mit-license",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "hipas",
+      "HiPaS",
+      "血管研究库",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-imagecas",
+    "name": "ImageCAS-X",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/23562647",
+    "publisher": "Zenodo",
+    "description": "冠脉影像与血管分割研究，器官与髂动脉不同，供算法比较。",
+    "rights": "cc-by-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-by-4.0",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "imagecas",
+      "ImageCAS-X",
+      "血管研究库",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-aortic-valve",
+    "name": "Aortic Valve NC-CT",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/16601454",
+    "publisher": "Zenodo",
+    "description": "非增强 CT 主动脉瓣重建研究数据，用于几何方法比较。",
+    "rights": "cc-by-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-by-4.0",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "aortic-valve",
+      "Aortic Valve NC-CT",
+      "血管研究库",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-lircad",
+    "name": "LIRCAD",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/13897086",
+    "publisher": "Inria / Zenodo",
+    "description": "肝血管子分支解剖命名标注，需另核对原始 IRCAD 数据条款。",
+    "rights": "cc-by-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-by-4.0",
+    "scenes": [
+      "hepatic"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "lircad",
+      "LIRCAD",
+      "血管研究库",
+      "Inria / Zenodo"
+    ]
+  },
+  {
+    "id": "db-hva-ct",
+    "name": "HVA-CT",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/19850108",
+    "publisher": "Salvi 等 / Zenodo",
+    "description": "门静脉和肝静脉独立标注及自动肝脏掩膜，可按 MSD 编号关联。",
+    "rights": "cc-by-sa-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "已纳入两组",
+    "license_type": "cc-by-sa-4.0",
+    "scenes": [
+      "hepatic"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "hva-ct",
+      "HVA-CT",
+      "血管研究库",
+      "Salvi 等 / Zenodo",
+      "HVA-369",
+      "HVA-445",
+      "肝脏"
+    ]
+  },
+  {
+    "id": "db-costa",
+    "name": "COSTA",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/11025761",
+    "publisher": "Zenodo",
+    "description": "多中心 TOF-MRA 脑血管分割数据入口。",
+    "rights": "Zenodo 标为 restricted，需获准访问。元数据列出的 MIT 许可不代表允许直接获取文件。",
+    "access_status": "需申请",
+    "license_type": "mit-license",
+    "scenes": [
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "costa",
+      "COSTA",
+      "血管研究库",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-topcow-data",
+    "name": "TopCoW 训练资料",
+    "category": "血管研究库",
+    "url": "https://zenodo.org/records/15692630",
+    "publisher": "TopCoW / Zenodo",
+    "description": "Willis 环血管拓扑及外部测试集，访问以记录授权为准。",
+    "rights": "按数据来源分别核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按数据来源分别核实",
+    "scenes": [
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "topcow-data",
+      "TopCoW 训练资料",
+      "血管研究库",
+      "TopCoW / Zenodo"
+    ]
+  },
+  {
+    "id": "db-total-ct",
+    "name": "TotalSegmentator CT 数据",
+    "category": "分割数据",
+    "url": "https://zenodo.org/records/6802614",
+    "publisher": "TotalSegmentator / Zenodo",
+    "description": "多解剖结构 CT 标注，公开数据和软件权重许可分开。",
+    "rights": "cc-by-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-by-4.0",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "total-ct",
+      "TotalSegmentator CT 数据",
+      "分割数据",
+      "TotalSegmentator / Zenodo"
+    ]
+  },
+  {
+    "id": "db-amos",
+    "name": "AMOS 多器官基准",
+    "category": "分割数据",
+    "url": "https://zenodo.org/records/7155725",
+    "publisher": "AMOS / Zenodo",
+    "description": "腹部 CT 与 MRI 多器官标注，用于跨模态结构匹配。",
+    "rights": "cc-by-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-by-4.0",
+    "scenes": [
+      "hepatic",
+      "renal"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "amos",
+      "AMOS 多器官基准",
+      "分割数据",
+      "AMOS / Zenodo"
+    ]
+  },
+  {
+    "id": "db-merged-organs",
+    "name": "Merged Multi-Organ CT",
+    "category": "分割数据",
+    "url": "https://zenodo.org/records/11617422",
+    "publisher": "Zenodo",
+    "description": "腹部多器官统一分割集合，需追溯组成数据的条款。",
+    "rights": "cc-by-4.0。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "cc-by-4.0",
+    "scenes": [
+      "hepatic",
+      "renal"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "merged-organs",
+      "Merged Multi-Organ CT",
+      "分割数据",
+      "Zenodo"
+    ]
+  },
+  {
+    "id": "db-chaos",
+    "name": "CHAOS",
+    "category": "分割数据",
+    "url": "https://chaos.grand-challenge.org/Data/",
+    "publisher": "CHAOS / Grand Challenge",
+    "description": "腹部 CT 和 MRI 器官分割挑战，区分模态与标注对象。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "chaos",
+      "CHAOS",
+      "分割数据",
+      "CHAOS / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-luna",
+    "name": "LUNA16",
+    "category": "分割数据",
+    "url": "https://luna16.grand-challenge.org/Data/",
+    "publisher": "LUNA16 / Grand Challenge",
+    "description": "肺结节检测研究，基于 LIDC-IDRI，不能重复计作独立队列。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "luna",
+      "LUNA16",
+      "分割数据",
+      "LUNA16 / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-vessel12",
+    "name": "VESSEL12",
+    "category": "血管研究库",
+    "url": "https://vessel12.grand-challenge.org/Details/",
+    "publisher": "VESSEL12 / Grand Challenge",
+    "description": "肺血管分割评价数据，核对挑战规则与标签覆盖范围。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "vessel12",
+      "VESSEL12",
+      "血管研究库",
+      "VESSEL12 / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-aortaseg24",
+    "name": "AortaSeg24",
+    "category": "血管研究库",
+    "url": "https://aortaseg24.grand-challenge.org/dataset/",
+    "publisher": "AortaSeg / Grand Challenge",
+    "description": "CTA 主动脉分支和分区分割任务。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "aortaseg24",
+      "AortaSeg24",
+      "血管研究库",
+      "AortaSeg / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-topcow23",
+    "name": "TopCoW 2023",
+    "category": "血管研究库",
+    "url": "https://topcow23.grand-challenge.org/data/",
+    "publisher": "TopCoW / Grand Challenge",
+    "description": "脑动脉环 CTA、MRA 分割与拓扑评测说明。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "topcow23",
+      "TopCoW 2023",
+      "血管研究库",
+      "TopCoW / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-asoca",
+    "name": "ASOCA",
+    "category": "血管研究库",
+    "url": "https://asoca.grand-challenge.org/Home/",
+    "publisher": "ASOCA / Grand Challenge",
+    "description": "冠状动脉自动分割挑战，用于血管树处理方法的借鉴。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "asoca",
+      "ASOCA",
+      "血管研究库",
+      "ASOCA / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-arcade",
+    "name": "ARCADE 2023",
+    "category": "血管研究库",
+    "url": "https://arcade.grand-challenge.org/tasks/",
+    "publisher": "ARCADE / Grand Challenge",
+    "description": "冠脉造影的血管结构和狭窄识别挑战。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "iliac"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "arcade",
+      "ARCADE 2023",
+      "血管研究库",
+      "ARCADE / Grand Challenge"
+    ]
+  },
+  {
+    "id": "db-openneuro",
+    "name": "OpenNeuro",
+    "category": "影像数据库",
+    "url": "https://openneuro.org/",
+    "publisher": "OpenNeuro",
+    "description": "按神经影像模态和 BIDS 结构查找公开研究集。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "openneuro",
+      "OpenNeuro",
+      "影像数据库",
+      "OpenNeuro"
+    ]
+  },
+  {
+    "id": "db-mimic-pe",
+    "name": "MIMIC-IV-Ext-PE",
+    "category": "影像数据库",
+    "url": "https://physionet.org/content/mimic-iv-ext-pe/1.0.0/",
+    "publisher": "PhysioNet",
+    "description": "肺动脉 CT 造影报告关联标签，需按条款获准，非三维网格。",
+    "rights": "受控访问，须满足数据使用要求。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "需申请",
+    "license_type": "受控访问，须满足数据使用要求",
+    "scenes": [
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "mimic-pe",
+      "MIMIC-IV-Ext-PE",
+      "影像数据库",
+      "PhysioNet"
+    ]
+  },
+  {
+    "id": "db-radlex",
+    "name": "RadLex",
+    "category": "标准与术语",
+    "url": "https://www.rsna.org/practice-tools/data-tools-and-standards/radlex-radiology-lexicon",
+    "publisher": "RSNA",
+    "description": "统一影像知识库的解剖、影像表现和术语命名。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "radlex",
+      "RadLex",
+      "标准与术语",
+      "RSNA"
+    ]
+  },
+  {
+    "id": "db-gudid",
+    "name": "AccessGUDID",
+    "category": "器械注册",
+    "url": "https://accessgudid.nlm.nih.gov/download",
+    "publisher": "NLM / FDA",
+    "description": "查找医疗器械的公开标识信息和批量数据文件。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "gudid",
+      "AccessGUDID",
+      "器械注册",
+      "NLM / FDA"
+    ]
+  },
+  {
+    "id": "db-gudid-api",
+    "name": "GUDID Lookup API",
+    "category": "器械注册",
+    "url": "https://accessgudid.nlm.nih.gov/resources/developers/v3/device_lookup_api",
+    "publisher": "NLM / FDA",
+    "description": "根据器械标识查询注册信息，登记信息不提供器械几何。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "gudid-api",
+      "GUDID Lookup API",
+      "器械注册",
+      "NLM / FDA"
+    ]
+  },
+  {
+    "id": "db-pubmed",
+    "name": "PubMed",
+    "category": "文献与试验",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "publisher": "NCBI",
+    "description": "检索术式、影像与器械研究题录，不默认拥有全文转载权。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "pubmed",
+      "PubMed",
+      "文献与试验",
+      "NCBI"
+    ]
+  },
+  {
+    "id": "db-trials",
+    "name": "ClinicalTrials.gov",
+    "category": "文献与试验",
+    "url": "https://clinicaltrials.gov/",
+    "publisher": "NLM",
+    "description": "检索临床试验登记与结果，区别研究计划和已发布结局。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "trials",
+      "ClinicalTrials.gov",
+      "文献与试验",
+      "NLM"
+    ]
+  },
+  {
+    "id": "db-icd",
+    "name": "ICD",
+    "category": "标准与术语",
+    "url": "https://icd.who.int/",
+    "publisher": "WHO",
+    "description": "按版本核对疾病分类术语，不把疾病编码当作具体部位标注。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "icd",
+      "ICD",
+      "标准与术语",
+      "WHO"
+    ]
+  },
+  {
+    "id": "db-mesh-terms",
+    "name": "MeSH Browser",
+    "category": "标准与术语",
+    "url": "https://meshb.nlm.nih.gov/",
+    "publisher": "NLM",
+    "description": "用主题词映射术式、导管和器官的英文检索词。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "mesh-terms",
+      "MeSH Browser",
+      "标准与术语",
+      "NLM"
+    ]
+  },
+  {
+    "id": "db-ebi-ols",
+    "name": "Ontology Lookup Service",
+    "category": "标准与术语",
+    "url": "https://www.ebi.ac.uk/ols4/",
+    "publisher": "EMBL-EBI",
+    "description": "对照公开本体标识与解剖同义词，按本体原许可使用。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "ebi-ols",
+      "Ontology Lookup Service",
+      "标准与术语",
+      "EMBL-EBI"
+    ]
+  },
+  {
+    "id": "db-bioportal",
+    "name": "BioPortal",
+    "category": "标准与术语",
+    "url": "https://data.bioontology.org/documentation",
+    "publisher": "Stanford NCBO",
+    "description": "查找 FMA 等医学本体与跨词表映射；部分服务需注册。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "bioportal",
+      "BioPortal",
+      "标准与术语",
+      "Stanford NCBO"
+    ]
+  },
+  {
+    "id": "db-openfda",
+    "name": "openFDA Device UDI",
+    "category": "器械注册",
+    "url": "https://open.fda.gov/apis/device/udi/",
+    "publisher": "FDA",
+    "description": "查询美国器械 UDI 数据字段，不能替代器械说明书。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "openfda",
+      "openFDA Device UDI",
+      "器械注册",
+      "FDA"
+    ]
+  },
+  {
+    "id": "db-dicom-part16",
+    "name": "DICOM PS3.16",
+    "category": "标准与术语",
+    "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part16/PS3.16.html",
+    "publisher": "DICOM Standards Committee",
+    "description": "结构化报告、分割和医学术语上下文组。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "dicom-part16",
+      "DICOM PS3.16",
+      "标准与术语",
+      "DICOM Standards Committee"
+    ]
+  },
+  {
+    "id": "db-dicom-part18",
+    "name": "DICOM PS3.18",
+    "category": "标准与术语",
+    "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part18/PS3.18.html",
+    "publisher": "DICOM Standards Committee",
+    "description": "DICOMweb 的查询和实例获取接口规范。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "dicom-part18",
+      "DICOM PS3.18",
+      "标准与术语",
+      "DICOM Standards Committee"
+    ]
+  },
+  {
+    "id": "db-dicom-part3",
+    "name": "DICOM PS3.3",
+    "category": "标准与术语",
+    "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/PS3.3.html",
+    "publisher": "DICOM Standards Committee",
+    "description": "核对图像、分割与空间参考信息对象定义。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "dicom-part3",
+      "DICOM PS3.3",
+      "标准与术语",
+      "DICOM Standards Committee"
+    ]
+  },
+  {
+    "id": "db-pydicom-data",
+    "name": "pydicom-data",
+    "category": "影像数据库",
+    "url": "https://github.com/pydicom/pydicom-data",
+    "publisher": "pydicom",
+    "description": "用于文件格式测试的 DICOM 样例，按条目核对来源。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "pydicom-data",
+      "pydicom-data",
+      "影像数据库",
+      "pydicom"
+    ]
+  },
+  {
+    "id": "db-nci-thesaurus",
+    "name": "NCI Thesaurus",
+    "category": "标准与术语",
+    "url": "https://ncit.nci.nih.gov/ncitbrowser/",
+    "publisher": "NCI",
+    "description": "规范肿瘤和组织概念名称，辅助索引术式资料。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "目录入口",
+    "license_type": "按记录核实",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "nci-thesaurus",
+      "NCI Thesaurus",
+      "标准与术语",
+      "NCI"
+    ]
+  },
+  {
+    "id": "db-brats",
+    "name": "BraTS",
+    "category": "影像数据库",
+    "url": "https://www.synapse.org/Synapse:syn53708126/wiki/626320",
+    "publisher": "University of Pennsylvania",
+    "description": "脑肿瘤影像分割挑战，不能用作动脉瘤标注。",
+    "rights": "按记录核实。访问页面不代表已取得训练或再分发权限。",
+    "access_status": "需申请",
+    "license_type": "按记录核实",
+    "scenes": [
+      "cerebral"
+    ],
+    "checked": "2026-12-15",
+    "tags": [
+      "brats",
+      "BraTS",
+      "影像数据库",
+      "University of Pennsylvania"
+    ]
+  }
+]

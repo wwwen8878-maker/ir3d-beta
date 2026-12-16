@@ -1,0 +1,13 @@
+.beta-feedback{width:min(430px,95vw);max-height:92dvh;padding:23px;border:1px solid #dce9e5;border-radius:16px;background:#fff;box-shadow:0 18px 76px #11312b30;color:#1b3935}
+.beta-feedback::backdrop{background:#1e393654;backdrop-filter:blur(5px)}
+.beta-feedback header,.beta-feedback footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.beta-feedback h2{margin:0;font-size:20px}.beta-feedback p{font-size:13px;line-height:1.7;color:#506c65;margin:10px 0 16px}
+.beta-feedback label{display:grid;gap:7px;font-size:13px;font-weight:600;margin-bottom:16px}
+.beta-feedback select,.beta-feedback textarea{font:400 14px/1.6 "Microsoft YaHei",sans-serif;width:100%;padding:9px;border:1px solid #ccded8;border-radius:8px;background:#fbfdfc;color:#233f38;resize:vertical}
+#betaClose{font-size:20px;width:34px;height:34px;background:#f2f7f6}
+#betaResult{font-size:12px;color:#196857}
+#betaCopy{padding:10px 17px;flex:none}
+#betaCanvas,#betaHome{font-size:12px;line-height:1.5;color:#056c60;background:#e8f5f1;border:1px solid #d2e9e2;border-radius:8px;white-space:nowrap;padding:6px 10px}
+#betaCanvas{margin-left:6px}#betaHome{order:5;margin-left:4px;vertical-align:middle;background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+#startNote{line-height:1.7;height:auto;min-height:20px}
+@media(max-width:650px){#betaCanvas{padding:5px 6px;margin-left:0;font-size:11px}#betaHome{margin:0 0 0 6px}#startNote{font-size:11px;padding:0;text-align:center}.case-example{gap:4px}.bar-main #reviewState{display:none}}

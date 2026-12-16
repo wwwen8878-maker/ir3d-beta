@@ -1,0 +1,234 @@
+{
+  "hepatic": {
+    "title": "肝肿瘤供血与动脉栓塞",
+    "summary": "观察肝脏、病灶、供血分支与栓塞物的空间关系。",
+    "focus": "以局部分支和病灶为中心，比较器械与供血显示。",
+    "limits": "这是通用解剖示意。颗粒、颜色和流动均被放大或简化，未模拟药物、血流动力学或疗效。TAE 与 TACE 不等同。",
+    "sources": [
+      "hepatic-msk",
+      "hepatic-tace",
+      "hepatic-cruk"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "识别供血关系",
+        "body": "半透明肝脏内保留病灶，突出与病灶相连的动脉分支。",
+        "sources": [
+          "hepatic-msk",
+          "hepatic-cruk"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察导管与分支",
+        "body": "导管轮廓沿简化的动脉走向出现，尖端与目标分支的关系更清楚。",
+        "sources": [
+          "hepatic-msk"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察栓塞物分布",
+        "body": "目标分支附近出现放大的颗粒符号，用于表达栓塞物的局部输送。",
+        "sources": [
+          "hepatic-cruk",
+          "hepatic-tace"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "对照病灶与颗粒",
+        "body": "放大的颗粒标记与病灶同时保留。图中未计算血流，也没有预测栓塞效果。",
+        "sources": [
+          "hepatic-msk",
+          "hepatic-cruk"
+        ]
+      }
+    ]
+  },
+  "renal": {
+    "title": "肾脏分支与局部动脉栓塞",
+    "summary": "观察肾脏、局部目标和肾动脉分支的对应关系。",
+    "focus": "区分主干、目标分支与其邻近的肾脏区域。",
+    "limits": "模型没有患者特异性血管变异，也未量化灌注和肾功能。仅示意局部分支，不能推断实际栓塞范围。",
+    "sources": [
+      "renal-leeds",
+      "renal-cruk"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "识别肾脏与目标",
+        "body": "半透明肾脏显示局部目标和相邻的动脉分支。",
+        "sources": [
+          "renal-leeds"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察导管位置",
+        "body": "导管与肾动脉走向共同显示，突出尖端和目标分支的空间关系。",
+        "sources": [
+          "renal-leeds"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "突出局部分支",
+        "body": "栓塞标记集中显示在目标分支，主干与其他分支保持可辨。",
+        "sources": [
+          "renal-leeds",
+          "renal-cruk"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "对照局部与主干",
+        "body": "目标分支附近保留颗粒标记，可对照主干与其他分支。图中未测量肾功能。",
+        "sources": [
+          "renal-leeds",
+          "renal-cruk"
+        ]
+      }
+    ]
+  },
+  "iliac": {
+    "title": "髂动脉狭窄、球囊与支架",
+    "summary": "比较狭窄管腔、球囊形态与留置支架的空间关系。",
+    "focus": "比较血管分叉、局部标记和器械位置。",
+    "limits": "形变经过简化，未计算血管壁力学、斑块性质或真实血流。球囊与支架并非每例同时使用，场景不提供器械选择建议。",
+    "sources": [
+      "iliac-plymouth",
+      "angioplasty-rsna"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "辨认狭窄标记",
+        "body": "橙色结构标出局部狭窄位置。血管壁和真实残余管腔没有按比例重建。",
+        "sources": [
+          "angioplasty-rsna",
+          "iliac-plymouth"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "辨认导管轨迹",
+        "body": "对照导管的推进方向、血管分叉和标记出的狭窄段。",
+        "sources": [
+          "angioplasty-rsna"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察球囊展开",
+        "body": "半透明球囊在狭窄标记处展开。下一阶段可对照支架轮廓。",
+        "sources": [
+          "angioplasty-rsna",
+          "iliac-plymouth"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "区分留置与撤出",
+        "body": "球囊轮廓缩小或消失，网状支架保留在血管内，显示支撑管腔的概念。",
+        "sources": [
+          "angioplasty-rsna"
+        ]
+      }
+    ]
+  },
+  "cerebral": {
+    "title": "脑动脉瘤与瘤内弹簧圈",
+    "summary": "辨认载瘤动脉、瘤颈、瘤腔及弹簧圈的位置。",
+    "focus": "观察圈体在瘤腔内聚集，并保持载瘤动脉可辨。",
+    "limits": "弹簧圈几何和数量经过简化，未模拟血栓、壁应力或复发风险。动画不证明完全闭塞，也不表示具体器械适用性。",
+    "sources": [
+      "cerebral-rsna",
+      "cerebral-aans"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "辨认瘤腔与动脉",
+        "body": "局部囊状膨出连接载瘤动脉，连接处作为瘤颈显示。",
+        "sources": [
+          "cerebral-aans"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察微导管关系",
+        "body": "微导管轮廓接近瘤腔，载瘤动脉与瘤内空间仍分别可见。",
+        "sources": [
+          "cerebral-rsna"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "观察瘤内圈体",
+        "body": "卷曲线条逐渐聚集在瘤腔内，用于表达弹簧圈填塞的空间概念。",
+        "sources": [
+          "cerebral-rsna",
+          "cerebral-aans"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "区分瘤腔与载瘤动脉",
+        "body": "弹簧圈位于示意瘤腔内，载瘤动脉保留可见。图中不显示实际闭塞程度。",
+        "sources": [
+          "cerebral-rsna"
+        ]
+      }
+    ]
+  },
+  "lung": {
+    "title": "肺结节与热消融范围",
+    "summary": "观察肺内目标、针状探针与概念性消融区域。",
+    "focus": "比较结节轮廓和探针周围区域的覆盖关系。",
+    "limits": "结节并非都适合消融。彩色区域没有温度、时间或组织学真值，不能据此判断消融完整性或制定穿刺路径。",
+    "sources": [
+      "lung-rsna",
+      "lung-cruk",
+      "lung-msk"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "辨认肺内目标",
+        "body": "半透明肺组织内显示结节轮廓，保留周边结构作为定位参照。",
+        "sources": [
+          "lung-rsna"
+        ]
+      },
+      {
+        "t": 0.35,
+        "title": "观察探针与目标",
+        "body": "针状探针与结节共同显示，突出探针端部和病灶之间的关系。",
+        "sources": [
+          "lung-rsna",
+          "lung-cruk"
+        ]
+      },
+      {
+        "t": 0.7,
+        "title": "显示概念性作用区域",
+        "body": "探针端部周围出现半透明区域，仅用于表示局部热作用范围。",
+        "sources": [
+          "lung-rsna",
+          "lung-cruk"
+        ]
+      },
+      {
+        "t": 1,
+        "title": "比较覆盖关系",
+        "body": "结节轮廓与周围半透明区域同时保留，便于观察覆盖关系，不表示病灶即时消失。",
+        "sources": [
+          "lung-rsna"
+        ]
+      }
+    ]
+  }
+}

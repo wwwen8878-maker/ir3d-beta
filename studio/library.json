@@ -1,0 +1,732 @@
+[
+  {
+    "id": "bodyparts3d",
+    "name": "BodyParts3D 开放解剖模型",
+    "category": "三维素材",
+    "url": "https://dbarchive.biosciencedbc.jp/update_histories/180",
+    "rights": "官方当前下载数据为 CC BY 4.0，保留署名和版本，部分旧 OBJ 头部许可尚未更新。",
+    "description": "官方图谱授权更新公告。模型库另采用有独立版本与署名要求的 STL 镜像。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "解剖",
+      "artery",
+      "mesh"
+    ],
+    "publisher": "日本生命科学数据库中心",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "nih3d",
+    "name": "NIH 3D 科学模型库",
+    "category": "三维素材",
+    "url": "https://3d.nih.gov/",
+    "rights": "逐条许可不同，需核对具体模型页，当前仅保存入口。",
+    "description": "检索解剖与科学模型，每个模型的来源、质量和许可需分别检查。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "三维模型",
+      "anatomy",
+      "STL"
+    ],
+    "publisher": "美国国立卫生研究院",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "zanatomy",
+    "name": "Z-Anatomy 开放人体图谱",
+    "category": "三维素材",
+    "url": "https://www.z-anatomy.com/",
+    "rights": "主体为 CC BY-SA 4.0，具体组件可能另有条款，导入前逐文件核对。",
+    "description": "按解剖结构组织的三维图谱，可作为器官和血管资产候选来源。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "解剖",
+      "atlas",
+      "Blender"
+    ],
+    "publisher": "Z-Anatomy 项目",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "nihbioart",
+    "name": "NIH BioArt 医学视觉素材",
+    "category": "医学插图",
+    "url": "https://bioart.niaid.nih.gov/",
+    "rights": "逐项查看公有领域或 CC BY 等许可，当前仅保存链接。",
+    "description": "专业医学插画和矢量图标，可为原创场景提供图例素材候选。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "医学插图",
+      "vector",
+      "图例"
+    ],
+    "publisher": "美国国立卫生研究院 NIAID",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "slicer",
+    "name": "3D Slicer 医学建模平台",
+    "category": "建模工具",
+    "url": "https://slicer.org/",
+    "rights": "软件为 BSD 风格许可，扩展及示例数据许可需另查。",
+    "description": "医学影像读取、分割、配准和三维显示的工具入口。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "DICOM",
+      "segmentation",
+      "三维重建"
+    ],
+    "publisher": "3D Slicer 社区",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "slicerheart",
+    "name": "SlicerHeart 心脏与器械建模",
+    "category": "建模工具",
+    "url": "https://github.com/SlicerHeart/SlicerHeart",
+    "rights": "代码为 BSD-3-Clause，附带模型、依赖和示例需独立核对。",
+    "description": "开放心脏影像分析、虚拟器械和介入可视化工具，作为通用能力参考。",
+    "scenes": [
+      "iliac",
+      "cerebral"
+    ],
+    "tags": [
+      "器械",
+      "device",
+      "心血管"
+    ],
+    "publisher": "SlicerHeart 社区",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "virtualcathlab",
+    "name": "Virtual Cath Lab 虚拟导管室",
+    "category": "介入模拟",
+    "url": "https://github.com/SlicerHeart/SlicerHeart/blob/master/Docs/VirtualCathLab.md",
+    "rights": "遵循上游代码许可，模型与数据权利单独核对，当前未导入。",
+    "description": "模拟 C 臂、检查床、患者、器械与造影显示，用于理解投影视图关系。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral"
+    ],
+    "tags": [
+      "导管室",
+      "fluoroscopy",
+      "C-arm"
+    ],
+    "publisher": "SlicerHeart 社区",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "vmtk",
+    "name": "VMTK 血管建模工具包",
+    "category": "建模工具",
+    "url": "https://vmtk.github.io/",
+    "rights": "发行版为 BSD 风格许可，可选网格依赖需另核许可。",
+    "description": "支持血管中心线、表面处理和几何分析，可接入可控血管建模。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral"
+    ],
+    "tags": [
+      "血管",
+      "centerline",
+      "拓扑"
+    ],
+    "publisher": "VMTK 社区及 Orobix",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "dicomprivacy",
+    "name": "DICOM 安全与去标识化标准",
+    "category": "技术规范",
+    "url": "https://dicom.nema.org/medical/dicom/current/output/pdf/part15.pdf",
+    "rights": "官方标准链接，复制与再发布遵循发布方条款。",
+    "description": "病例导入与去标识化的技术依据，去除标签后仍需检查图像内文字等风险。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "DICOM",
+      "隐私",
+      "去标识化"
+    ],
+    "publisher": "DICOM 标准委员会及 NEMA",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "openstax",
+    "name": "OpenStax 解剖与生理教材",
+    "category": "解剖知识",
+    "url": "https://openstax.org/books/anatomy-and-physiology/pages/preface",
+    "rights": "此链接版本标注 CC BY 4.0，不将该许可推广到其他版本。",
+    "description": "基础解剖与生理术语来源，使用时保留版本和署名。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "解剖",
+      "physiology",
+      "术语"
+    ],
+    "publisher": "莱斯大学 OpenStax",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cirsecurriculum",
+    "name": "CIRSE 医学生介入课程",
+    "category": "介入知识",
+    "url": "https://www.cirse.org/wp-content/uploads/2024/09/cirse_IRcurriculum_medical_students_2024_web.pdf",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "介入影像、栓塞、血管治疗与消融基础概念的学会课程。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "介入",
+      "curriculum",
+      "术式"
+    ],
+    "publisher": "欧洲心血管与介入放射学会 CIRSE",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cirsepatient",
+    "name": "CIRSE 介入患者资料汇编",
+    "category": "介入知识",
+    "url": "https://www.cirse.org/wp-content/uploads/2026/03/cirse_PIB_gesamt_print2.pdf",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "覆盖多类介入术式的患者解释，可核对原创三维脚本的术语。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "宣教",
+      "embolisation",
+      "解释"
+    ],
+    "publisher": "欧洲心血管与介入放射学会 CIRSE",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hepatic-msk",
+    "name": "肝动脉栓塞说明",
+    "category": "术式知识",
+    "url": "https://www.mskcc.org/cancer-care/patient-education/about-your-hepatic-embolization",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "说明经动脉将栓塞物送至肝肿瘤供血区域的概念。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "肝",
+      "hepatic embolization",
+      "导管"
+    ],
+    "publisher": "纪念斯隆凯特琳癌症中心",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hepatic-tace",
+    "name": "经动脉化疗栓塞原理",
+    "category": "术式知识",
+    "url": "https://www.radiologyinfo.org/en/info/chemoembol",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "解释 TACE 的药物与栓塞两部分，支持与单纯栓塞保持概念区分。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "肝",
+      "TACE",
+      "TAE",
+      "供血"
+    ],
+    "publisher": "美国放射学会 RSNA 及美国放射学院 ACR",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hepatic-cruk",
+    "name": "肝癌栓塞的不同类型",
+    "category": "术式知识",
+    "url": "https://www.cancerresearchuk.org/about-cancer/liver-cancer/treatment/embolisation",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "区分 TAE 与 TACE，提供肿瘤供血、导管与栓塞物的基础解释。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "肝",
+      "TAE",
+      "TACE",
+      "栓塞"
+    ],
+    "publisher": "英国癌症研究基金会",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hepatic-acs",
+    "name": "肝癌栓塞治疗概念",
+    "category": "术式知识",
+    "url": "https://www.cancer.org/cancer/types/liver-cancer/treating/embolization-therapy.html",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "解释动脉供血与不同栓塞方式，供教学内容交叉核对。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "肝",
+      "embolization",
+      "供血动脉"
+    ],
+    "publisher": "美国癌症协会",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "renal-leeds",
+    "name": "肾动脉栓塞说明",
+    "category": "术式知识",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/renal-embolisation/",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "解释肾动脉分支、导管与栓塞区域，可支持肾脏场景的局部供血示意。",
+    "scenes": [
+      "renal"
+    ],
+    "tags": [
+      "肾",
+      "renal embolisation",
+      "分支"
+    ],
+    "publisher": "利兹教学医院 NHS 信托",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "renal-cruk",
+    "name": "肾癌动脉栓塞概念",
+    "category": "术式知识",
+    "url": "https://www.cancerresearchuk.org/about-cancer/kidney-cancer/treatment/renal-artery-embolisation",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "以患者语言说明阻断肾肿瘤血供的概念，限知识参考。",
+    "scenes": [
+      "renal"
+    ],
+    "tags": [
+      "肾",
+      "renal artery",
+      "栓塞"
+    ],
+    "publisher": "英国癌症研究基金会",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "iliac-plymouth",
+    "name": "髂动脉成形与支架说明",
+    "category": "术式知识",
+    "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-iliac-angioplastystent-insertion-7920/",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "针对髂动脉的球囊与支架患者资料，支持狭窄及支撑结构解释。",
+    "scenes": [
+      "iliac"
+    ],
+    "tags": [
+      "髂动脉",
+      "iliac",
+      "angioplasty",
+      "stent"
+    ],
+    "publisher": "普利茅斯大学医院 NHS 信托",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "angioplasty-rsna",
+    "name": "血管成形与支架基础",
+    "category": "术式知识",
+    "url": "https://www.radiologyinfo.org/en/info/angioplasty",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "解释球囊扩张狭窄血管以及支架留置支撑管腔的区别。",
+    "scenes": [
+      "iliac"
+    ],
+    "tags": [
+      "球囊",
+      "支架",
+      "lumen",
+      "狭窄"
+    ],
+    "publisher": "美国放射学会 RSNA 及美国放射学院 ACR",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cerebral-rsna",
+    "name": "脑动脉瘤栓塞说明",
+    "category": "术式知识",
+    "url": "https://www.radiologyinfo.org/en/info/dc-embol",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "解释导管、弹簧圈与动脉瘤腔的关系，支持瘤内填塞示意。",
+    "scenes": [
+      "cerebral"
+    ],
+    "tags": [
+      "脑动脉瘤",
+      "coil",
+      "aneurysm"
+    ],
+    "publisher": "美国放射学会 RSNA 及美国放射学院 ACR",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "cerebral-aans",
+    "name": "脑动脉瘤基础与治疗概念",
+    "category": "术式知识",
+    "url": "https://www.aans.org/patients/conditions-treatments/cerebral-aneurysm/",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "介绍动脉瘤与血管内弹簧圈，帮助区分瘤腔、瘤颈和载瘤动脉。",
+    "scenes": [
+      "cerebral"
+    ],
+    "tags": [
+      "脑",
+      "aneurysm",
+      "载瘤动脉"
+    ],
+    "publisher": "美国神经外科医师协会 AANS",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "lung-rsna",
+    "name": "影像引导肿瘤热消融",
+    "category": "术式知识",
+    "url": "https://www.radiologyinfo.org/en/info/thermal-ablation-therapy",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "介绍肺等部位的针状探针和消融区域，区分热消融与冷冻消融。",
+    "scenes": [
+      "lung"
+    ],
+    "tags": [
+      "肺",
+      "thermal ablation",
+      "RFA",
+      "MWA"
+    ],
+    "publisher": "美国放射学会 RSNA 及美国放射学院 ACR",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "lung-cruk",
+    "name": "肺癌热消融基础",
+    "category": "术式知识",
+    "url": "https://www.cancerresearchuk.org/about-cancer/lung-cancer/treatment/thermal-ablation",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "解释使用针状探针与热能作用于肺部病灶的概念。",
+    "scenes": [
+      "lung"
+    ],
+    "tags": [
+      "肺结节",
+      "热消融",
+      "probe"
+    ],
+    "publisher": "英国癌症研究基金会",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "lung-msk",
+    "name": "肺癌治疗中的介入影像",
+    "category": "术式知识",
+    "url": "https://www.mskcc.org/cancer-conditions/lung-cancer/treatment",
+    "rights": "外部知识链接，当前未复制原图或全文，转载另核授权。",
+    "description": "介绍肺肿瘤的局部消融概念，供基础讲解交叉核对。",
+    "scenes": [
+      "lung"
+    ],
+    "tags": [
+      "肺",
+      "ablation",
+      "介入影像"
+    ],
+    "publisher": "纪念斯隆凯特琳癌症中心",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "hcc-tace-data",
+    "name": "肝癌栓塞前后公开影像索引",
+    "category": "公开病例索引",
+    "url": "https://www.cancerimagingarchive.net/collection/hcc-tace-seg/",
+    "rights": "CT 与分割条目标注 CC BY 4.0，须署名和引用数据集，当前未下载。",
+    "description": "公开肝癌 CT 与分割入口，可用于解剖研究，不能直接验证本场景疗效。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "肝",
+      "CT",
+      "公开病例",
+      "HCC-TACE-Seg"
+    ],
+    "publisher": "美国癌症影像档案库 TCIA",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "kidney-kits",
+    "name": "肾脏与肾肿瘤公开影像索引",
+    "category": "公开病例索引",
+    "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=64684840",
+    "rights": "该官方条目标注 CC BY 3.0，下载时重核版本并引用数据集，当前未下载。",
+    "description": "肾脏与肾肿瘤 CT 和分割来源，缺乏动脉栓塞过程标注。",
+    "scenes": [
+      "renal"
+    ],
+    "tags": [
+      "肾",
+      "KiTS19",
+      "CT",
+      "分割"
+    ],
+    "publisher": "美国癌症影像档案库 TCIA",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "lung-lidc",
+    "name": "肺结节公开影像与标注索引",
+    "category": "公开病例索引",
+    "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "rights": "图像及相关标注条目标注 CC BY 3.0，逐项核对并引用，当前未下载。",
+    "description": "肺结节 CT 和多阅片者标注入口，不包含热消融范围真值。",
+    "scenes": [
+      "lung"
+    ],
+    "tags": [
+      "肺结节",
+      "LIDC-IDRI",
+      "CT",
+      "标注"
+    ],
+    "publisher": "美国癌症影像档案库 TCIA",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "intra-models",
+    "name": "IntrA 颅内动脉瘤模型索引",
+    "category": "公开三维病例",
+    "url": "https://github.com/intra3d2019/IntrA",
+    "rights": "公开访问与明确再分发授权不同，页面未见完整许可，当前仅索引，不复制模型。",
+    "description": "来源于 MRA 的颅内血管与动脉瘤表面模型入口，原始 MRA 未公开。",
+    "scenes": [
+      "cerebral"
+    ],
+    "tags": [
+      "脑",
+      "IntrA",
+      "aneurysm",
+      "mesh"
+    ],
+    "publisher": "东京大学等 IntrA 研究团队",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "ircadb",
+    "name": "IRCAD 肝脏解剖公开数据索引",
+    "category": "公开病例索引",
+    "url": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+    "rights": "CC BY-NC-ND 4.0，不将修改后的素材作为可分发资产，当前仅外链。",
+    "description": "腹部 CT 和分割模型的研究参考，派生和发布前需处理许可限制。",
+    "scenes": [
+      "hepatic",
+      "renal"
+    ],
+    "tags": [
+      "肝",
+      "腹部",
+      "CT",
+      "分割"
+    ],
+    "publisher": "法国 IRCAD 微创外科研究院",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "axium-coil",
+    "name": "颅内可解脱弹簧圈结构参考",
+    "category": "器械资料",
+    "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/neurovascular/detachable-coils/axium-prime-frame-coil.html",
+    "rights": "厂商官方链接，仅作器械结构参考，未取得图像或模型再分发授权。",
+    "description": "官方颅内动脉瘤弹簧圈资料，辅助区分圈体、输送结构与应用范围。",
+    "scenes": [
+      "cerebral"
+    ],
+    "tags": [
+      "弹簧圈",
+      "coil",
+      "detachable"
+    ],
+    "publisher": "美敦力",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "iliac-stent-device",
+    "name": "髂动脉球囊扩张支架资料",
+    "category": "器械资料",
+    "url": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/stents/vascular-stents/express-ld-iliac-and-biliary-premounted-stent-system/fp00000366.html",
+    "rights": "厂商官方链接，仅作器械结构参考，未取得图像或模型再分发授权。",
+    "description": "髂动脉预装支架官方资料，用于理解网状支撑结构，不导入商标或产品图。",
+    "scenes": [
+      "iliac"
+    ],
+    "tags": [
+      "髂动脉",
+      "支架",
+      "balloon-expandable"
+    ],
+    "publisher": "波士顿科学",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "peripheral-coil-device",
+    "name": "外周栓塞弹簧圈资料",
+    "category": "器械资料",
+    "url": "https://www.cookmedical.com/products/0eb93e9b-2820-4c3d-82d8-8ffe23d7dec8/",
+    "rights": "厂商官方链接，仅作器械结构参考，未取得图像或模型再分发授权。",
+    "description": "外周动静脉栓塞器械结构参考，与颅内器械适用范围分别记录。",
+    "scenes": [
+      "hepatic",
+      "renal"
+    ],
+    "tags": [
+      "外周血管",
+      "coil",
+      "embolization"
+    ],
+    "publisher": "库克医疗",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "bp3d-mirror",
+    "name": "BodyParts3D · STL 镜像",
+    "category": "三维素材",
+    "url": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D",
+    "publisher": "DBCLS / Kevin M. Moerman",
+    "rights": "该版本的衍生网格沿用 CC BY-SA 2.1 JP，保留原作者、修改说明与许可。",
+    "description": "已收录 71 个部件，可按同一图谱的坐标组合查看。",
+    "scenes": [
+      "hepatic",
+      "renal",
+      "iliac",
+      "cerebral",
+      "lung"
+    ],
+    "tags": [
+      "图谱",
+      "已收录",
+      "FMA",
+      "STL"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "zenodo-4506612",
+    "name": "颅内血管流动实验体模 · 4506612",
+    "category": "公开三维病例",
+    "url": "https://doi.org/10.5281/zenodo.4506612",
+    "publisher": "Zenodo · Pravdivtseva 等",
+    "rights": "CC BY 4.0。保留作者署名、DOI、许可和改动说明。",
+    "description": "已收录 3 个研究体模。实验接口可能保留，不可作患者影像重建解释。",
+    "scenes": [
+      "cerebral"
+    ],
+    "tags": [
+      "体模",
+      "已收录",
+      "动脉瘤",
+      "STL"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "zenodo-4423031",
+    "name": "颅内血管流动实验体模 · 4423031",
+    "category": "公开三维病例",
+    "url": "https://doi.org/10.5281/zenodo.4423031",
+    "publisher": "Zenodo · Pravdivtseva 等",
+    "rights": "CC BY 4.0。保留作者署名、DOI、许可和改动说明。",
+    "description": "已收录 3 个研究体模。实验接口可能保留，不可作患者影像重建解释。",
+    "scenes": [
+      "cerebral"
+    ],
+    "tags": [
+      "体模",
+      "已收录",
+      "动脉瘤",
+      "STL"
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "msd-task08",
+    "name": "MSD 肝血管与肿瘤分割 · Task08",
+    "category": "公开三维病例",
+    "url": "https://doi.org/10.1038/s41467-022-30695-9",
+    "publisher": "MSKCC · Medical Segmentation Decathlon",
+    "rights": "本次读取的 Task08 1.1 标签与派生表面采用 CC BY-SA 4.0，保留署名、变更和相同许可。链接为数据论文。",
+    "description": "已收录 206、218、369、445 四组配对标注，原标签没有区分动静脉。",
+    "scenes": [
+      "hepatic"
+    ],
+    "tags": [
+      "肝脏",
+      "分割",
+      "MSD",
+      "hepaticvessel",
+      "已收录"
+    ],
+    "checked": "2026-12-15"
+  }
+]

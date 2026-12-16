@@ -1,0 +1,1940 @@
+{
+ "checked": "2026-12-15",
+ "queries": {
+  "hepatic": {
+   "total": 379,
+   "selected": 24,
+   "query": "((\"hepatic artery\" OR \"liver tumor\") AND (embolization OR chemoembolization) AND (3D OR segmentation OR \"cone-beam\")) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "renal": {
+   "total": 1236,
+   "selected": 24,
+   "query": "((\"renal artery\" OR \"renal angiomyolipoma\") AND embolization AND (\"three-dimensional\" OR segmentation OR imaging)) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "iliac": {
+   "total": 721,
+   "selected": 24,
+   "query": "((\"iliac artery\" OR \"iliac vein\") AND (stent OR angioplasty) AND (\"three-dimensional\" OR visualization OR segmentation)) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "cerebral": {
+   "total": 706,
+   "selected": 24,
+   "query": "((\"intracranial aneurysm\" OR \"cerebral aneurysm\") AND (coiling OR embolization) AND (simulation OR \"3D printing\" OR \"three-dimensional\")) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "lung": {
+   "total": 619,
+   "selected": 24,
+   "query": "((\"lung tumor\" OR \"pulmonary nodule\") AND (ablation OR biopsy) AND (\"3D\" OR segmentation OR simulation)) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "education": {
+   "total": 407,
+   "selected": 24,
+   "query": "((\"interventional radiology\" OR \"endovascular\") AND (\"patient education\" OR \"informed consent\" OR \"patient understanding\") AND (animation OR \"3D\" OR visualization)) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "venous": {
+   "total": 415,
+   "selected": 24,
+   "query": "((\"transjugular intrahepatic portosystemic shunt\" OR \"portal vein embolization\") AND (\"3D\" OR segmentation OR simulation OR \"three-dimensional\")) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  },
+  "devices": {
+   "total": 1255,
+   "selected": 24,
+   "query": "((\"interventional radiology\" OR \"endovascular\") AND (simulator OR \"3D printing\" OR \"virtual reality\") AND (catheter OR guidewire OR stent)) NOT (Retracted Publication[pt] OR Retraction of Publication[pt]) AND (\"2000/01/01\"[dp] : \"2026/12/15\"[dp])"
+  }
+ },
+ "records": [
+  {
+   "pmid": "16105920",
+   "title": "The effect of catheter-directed CT angiography on yttrium-90 radioembolization treatment of hepatocellular carcinoma.",
+   "journal": "J Vasc Interv Radiol",
+   "date": "2005 Aug",
+   "doi": "10.1097/01.RVI.0000177063.92678.21",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "30020636",
+   "title": "Hepatocellular Adenoma.",
+   "journal": "",
+   "date": "2024 Jan",
+   "doi": "",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "20301424",
+   "title": "Polycystic Kidney Disease, Autosomal Dominant.",
+   "journal": "",
+   "date": "1993",
+   "doi": "",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "31788648",
+   "title": "Fifty-year history of biliary surgery.",
+   "journal": "Ann Gastroenterol Surg",
+   "date": "2019 Nov",
+   "doi": "10.1002/ags3.12289",
+   "topics": [
+    "hepatic",
+    "venous"
+   ]
+  },
+  {
+   "pmid": "30136934",
+   "title": "Intra-Arterial Image Guidance With Optical Frequency Domain Reflectometry Shape Sensing.",
+   "journal": "IEEE Trans Med Imaging",
+   "date": "2019 Feb",
+   "doi": "10.1109/TMI.2018.2866494",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "26500185",
+   "title": "An optimized procedure for stained bloodless anatomic hepatectomy in canines.",
+   "journal": "J Surg Res",
+   "date": "2016 Feb",
+   "doi": "10.1016/j.jss.2015.09.022",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "30367084",
+   "title": "Realization of real-time X-ray stereoscopic vision during interventional procedures.",
+   "journal": "Sci Rep",
+   "date": "2018 Oct 26",
+   "doi": "10.1038/s41598-018-34153-9",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "30526930",
+   "title": "Cytoreduction for colorectal metastases: liver, lung, peritoneum, lymph nodes, bone, brain. When does it palliate, prolong survival, and potentially cure?",
+   "journal": "Curr Probl Surg",
+   "date": "2018 Sep",
+   "doi": "10.1067/j.cpsurg.2018.08.004",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "24332243",
+   "title": "Outpatient single-session yttrium-90 glass microsphere radioembolization.",
+   "journal": "J Vasc Interv Radiol",
+   "date": "2014 Feb",
+   "doi": "10.1016/j.jvir.2013.11.005",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "31200042",
+   "title": "Hybrid Surgery for Multiple Visceral Artery Aneurysms: A Case Report.",
+   "journal": "Ann Vasc Surg",
+   "date": "2019 Oct",
+   "doi": "10.1016/j.avsg.2019.03.010",
+   "topics": [
+    "hepatic",
+    "renal"
+   ]
+  },
+  {
+   "pmid": "29085193",
+   "title": "Evaluation of the relationship between hepatocellular carcinoma location and transarterial chemoembolization efficacy.",
+   "journal": "World J Gastroenterol",
+   "date": "2017 Sep 21",
+   "doi": "10.3748/wjg.v23.i35.6437",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "29511867",
+   "title": "Endovascular Treatment of Congenital Arterioportal Fistulas.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2018 Jul",
+   "doi": "10.1007/s00270-018-1924-1",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "30947350",
+   "title": "Extensive Embolization of Splanchnic Artery Aneurysms due to Segmental Arterial Mediolysis.",
+   "journal": "Rofo",
+   "date": "2019 Nov",
+   "doi": "10.1055/a-0855-4198",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "26406612",
+   "title": "Balloon-occluded arterial stump pressure before balloon-occluded transarterial chemoembolization.",
+   "journal": "Minim Invasive Ther Allied Technol",
+   "date": "2016",
+   "doi": "10.3109/13645706.2015.1086381",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "36378282",
+   "title": "Transcatheter arterial embolization for subcapsular hematoma of the liver.",
+   "journal": "Abdom Radiol (NY)",
+   "date": "2023 Feb",
+   "doi": "10.1007/s00261-022-03732-w",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "10925454",
+   "title": "Hepatic chemoembolization: clinical and experimental correlation.",
+   "journal": "Acta Gastroenterol Belg",
+   "date": "2000 Apr-Jun",
+   "doi": "",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "21786092",
+   "title": "Efficacy of cone-beam computed tomography during transcatheter arterial chemoembolization for hepatocellular carcinoma.",
+   "journal": "Jpn J Radiol",
+   "date": "2011 Jul",
+   "doi": "10.1007/s11604-011-0568-8",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "29344714",
+   "title": "Angiographic Anatomy and Relevance of 3 and 9 O'clock Arteries During Radioembolization.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2018 Jun",
+   "doi": "10.1007/s00270-017-1873-0",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "29765485",
+   "title": "Spontaneous hemoperitoneum resulting from segmental arterial mediolysis.",
+   "journal": "Radiol Case Rep",
+   "date": "2018 Jun",
+   "doi": "10.1016/j.radcr.2017.11.019",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "32601676",
+   "title": "Multiscale Computational Fluid Dynamics Modeling for Personalized Liver Cancer Radioembolization Dosimetry.",
+   "journal": "J Biomech Eng",
+   "date": "2021 Jan 1",
+   "doi": "10.1115/1.4047656",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "26984556",
+   "title": "Vessel-based registration of an optical shape sensing catheter for MR navigation.",
+   "journal": "Int J Comput Assist Radiol Surg",
+   "date": "2016 Jun",
+   "doi": "10.1007/s11548-016-1366-7",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "28122484",
+   "title": "Anatomic Peculiarities of Pig and Human Liver.",
+   "journal": "Exp Clin Transplant",
+   "date": "2017 Feb",
+   "doi": "",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "28044954",
+   "title": "Haemobilia - A Rare Cause of Upper Gastro-Intestinal Bleeding.",
+   "journal": "Chirurgia (Bucur)",
+   "date": "2016 Nov-Dec",
+   "doi": "10.21614/chirurgia.111.6.509",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "25625493",
+   "title": "Preoperative segmental embolization of the proper hepatic artery prior to pylorus-preserving pancreaticoduodenectomy: A case report.",
+   "journal": "Int J Surg Case Rep",
+   "date": "2015",
+   "doi": "10.1016/j.ijscr.2015.01.029",
+   "topics": [
+    "hepatic"
+   ]
+  },
+  {
+   "pmid": "32460466",
+   "title": "Spontaneous rupture of kidney during pregnancy.",
+   "journal": "J Biol Regul Homeost Agents",
+   "date": "2020 Mar-Apr",
+   "doi": "10.23812/20-84-L-34",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "31159685",
+   "title": "Arteriovenous Fistula-A Rare Complication of IVC Filter Retrieval.",
+   "journal": "Vasc Endovascular Surg",
+   "date": "2019 Aug",
+   "doi": "10.1177/1538574419849998",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "28062422",
+   "title": "Spontaneous rupture of renal angiomyolipoma during pregnancy.",
+   "journal": "BMJ Case Rep",
+   "date": "2017 Jan 6",
+   "doi": "10.1136/bcr-2016-217284",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "34862021",
+   "title": "Haemorrhagic renal angiomyolipoma embolization.",
+   "journal": "J Med Vasc",
+   "date": "2021 Oct-Dec",
+   "doi": "10.1016/j.jdmv.2021.10.002",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "31794248",
+   "title": "Renal artery embolization for iatrogenic renal vascular injuries management: 5 years' experience.",
+   "journal": "Br J Radiol",
+   "date": "2020 Feb 1",
+   "doi": "10.1259/bjr.20190256",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "24363127",
+   "title": "Renal artery aneurysms.",
+   "journal": "Curr Urol Rep",
+   "date": "2014 Jan",
+   "doi": "10.1007/s11934-013-0376-z",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "34644649",
+   "title": "Successful Prophylactic Embolization of a Renal Artery Aneurysm During Pregnancy.",
+   "journal": "Ann Vasc Surg",
+   "date": "2022 Feb",
+   "doi": "10.1016/j.avsg.2021.07.030",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "21934278",
+   "title": "Traumatic rupture of horseshoe kidney.",
+   "journal": "Urol Int",
+   "date": "2012",
+   "doi": "10.1159/000330800",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "30575138",
+   "title": "Angiographic management of percutaneous renal procedure-related bleeding: A single-center experience.",
+   "journal": "Int J Urol",
+   "date": "2019 Mar",
+   "doi": "10.1111/iju.13891",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "25450752",
+   "title": "[Treatment of pseudoaneurysm following partial nephrectomy].",
+   "journal": "Prog Urol",
+   "date": "2015 Jan",
+   "doi": "10.1016/j.purol.2014.09.042",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "33733687",
+   "title": "Radiologic and clinical results of transarterial ethanol embolization for renal angiomyolipoma.",
+   "journal": "Eur Radiol",
+   "date": "2021 Sep",
+   "doi": "10.1007/s00330-021-07831-y",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "31773930",
+   "title": "Renal artery embolisation: indications and utilisation at Tygerberg Hospital.",
+   "journal": "S Afr J Surg",
+   "date": "2019 Dec",
+   "doi": "",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "25686776",
+   "title": "Clinical efficacy of transcatheter embolization of visceral artery pseudoaneurysms using N-butyl cyanoacrylate (NBCA).",
+   "journal": "Diagn Interv Imaging",
+   "date": "2015 Jun",
+   "doi": "10.1016/j.diii.2015.01.003",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "28838606",
+   "title": "[Vascular renal abnormalities].",
+   "journal": "Rev Med Interne",
+   "date": "2018 Dec",
+   "doi": "10.1016/j.revmed.2017.07.003",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "41343268",
+   "title": "The use of angioembolization in urological emergencies.",
+   "journal": "Rozhl Chir",
+   "date": "2025",
+   "doi": "10.48095/ccrvch2025446",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "25665938",
+   "title": "Finite element analysis of uncommonly large renal arteriovenous malformation--adjacent renal cyst complex.",
+   "journal": "Comput Biol Med",
+   "date": "2015 Apr",
+   "doi": "10.1016/j.compbiomed.2015.01.016",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "34111371",
+   "title": "Endovascular interventions in management of renal artery aneurysm.",
+   "journal": "Br J Radiol",
+   "date": "2021 Aug 1",
+   "doi": "10.1259/bjr.20201151",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "37218283",
+   "title": "Shape memory polymer technology in peripheral vascular embolization.",
+   "journal": "Vascular",
+   "date": "2024 Oct",
+   "doi": "10.1177/17085381231177851",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "32713489",
+   "title": "A Woman With Right Flank Pain.",
+   "journal": "Ann Emerg Med",
+   "date": "2020 Aug",
+   "doi": "10.1016/j.annemergmed.2020.01.027",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "33476964",
+   "title": "iRESCUE - Interventional embolization of Renal artEries after SurgiCal or traUmatic injury with hEmorrhage.",
+   "journal": "Eur J Radiol",
+   "date": "2021 Mar",
+   "doi": "10.1016/j.ejrad.2021.109540",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "25536394",
+   "title": "Renal artery embolization-indications, technical approaches and outcomes.",
+   "journal": "Nat Rev Nephrol",
+   "date": "2015 May",
+   "doi": "10.1038/nrneph.2014.231",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "24504542",
+   "title": "Renal angiomyolipoma: a radiological classification and update on recent developments in diagnosis and management.",
+   "journal": "Abdom Imaging",
+   "date": "2014 Jun",
+   "doi": "10.1007/s00261-014-0083-3",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "27468838",
+   "title": "Renal Angiomyolipoma: Mid- to Long-Term Results Following Embolization with Onyx.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2016 Dec",
+   "doi": "10.1007/s00270-016-1432-0",
+   "topics": [
+    "renal"
+   ]
+  },
+  {
+   "pmid": "38525891",
+   "title": "The TOPOS study.",
+   "journal": "Vasa",
+   "date": "2024 May",
+   "doi": "10.1024/0301-1526/a001118",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "31195302",
+   "title": "Tissue-engineered transcatheter vein valve.",
+   "journal": "Biomaterials",
+   "date": "2019 Sep",
+   "doi": "10.1016/j.biomaterials.2019.119229",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "30826434",
+   "title": "One-Year Results of Iliocaval Stenting.",
+   "journal": "Ann Vasc Surg",
+   "date": "2019 Aug",
+   "doi": "10.1016/j.avsg.2018.12.082",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "33140697",
+   "title": "Endovascular therapy of arterioureteral fistulas.",
+   "journal": "Vasa",
+   "date": "2021 Apr",
+   "doi": "10.1024/0301-1526/a000922",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "31394241",
+   "title": "Diagnosis and Treatment of Nonthrombotic Right Iliac Vein Compression Syndrome.",
+   "journal": "Ann Vasc Surg",
+   "date": "2019 Nov",
+   "doi": "10.1016/j.avsg.2019.05.033",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "33574137",
+   "title": "A novel rabbit thromboembolic occlusion model.",
+   "journal": "J Neurointerv Surg",
+   "date": "2021 Nov",
+   "doi": "10.1136/neurintsurg-2020-017073",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "34076554",
+   "title": "Hemodynamic Comparison of Stent-Grafts for the Treatment of Aortoiliac Occlusive Disease.",
+   "journal": "J Endovasc Ther",
+   "date": "2021 Aug",
+   "doi": "10.1177/15266028211016431",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "30771830",
+   "title": "Caliber-targeted reinterventional overdilation of iliac vein Wallstents.",
+   "journal": "J Vasc Surg Venous Lymphat Disord",
+   "date": "2019 Mar",
+   "doi": "10.1016/j.jvsv.2018.06.015",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "28714359",
+   "title": "Optimal sizing of iliac vein stents.",
+   "journal": "Phlebology",
+   "date": "2018 Aug",
+   "doi": "10.1177/0268355517718763",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "30442577",
+   "title": "Characteristics and outcomes of stent occlusion after iliocaval stenting.",
+   "journal": "J Vasc Surg Venous Lymphat Disord",
+   "date": "2019 Jan",
+   "doi": "10.1016/j.jvsv.2018.07.013",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "27099509",
+   "title": "Endovascular revascularization for aortoiliac atherosclerotic disease.",
+   "journal": "Vasc Health Risk Manag",
+   "date": "2016",
+   "doi": "10.2147/VHRM.S98721",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "16954917",
+   "title": "Preoperative MDCT evaluation of the artery of Adamkiewicz and its origin.",
+   "journal": "J Comput Assist Tomogr",
+   "date": "2006 Sep-Oct",
+   "doi": "10.1097/01.rct.0000228150.35410.45",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "12694998",
+   "title": "Shear stress, vascular remodeling and neointimal formation.",
+   "journal": "J Biomech",
+   "date": "2003 May",
+   "doi": "10.1016/s0021-9290(02)00446-3",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "18852366",
+   "title": "Real-time catheter molecular sensing of inflammation in proteolytically active atherosclerosis.",
+   "journal": "Circulation",
+   "date": "2008 Oct 28",
+   "doi": "10.1161/CIRCULATIONAHA.108.785881",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "31455138",
+   "title": "Impact of Insertion Technique and Iliac Artery Anatomy on Fenestrated Endovascular Aneurysm Repair.",
+   "journal": "J Endovasc Ther",
+   "date": "2019 Dec",
+   "doi": "10.1177/1526602819872499",
+   "topics": [
+    "iliac",
+    "devices"
+   ]
+  },
+  {
+   "pmid": "31833414",
+   "title": "Pivotal Study of Endovenous Stent Placement for Symptomatic Iliofemoral Venous Obstruction.",
+   "journal": "Circ Cardiovasc Interv",
+   "date": "2019 Dec",
+   "doi": "10.1161/CIRCINTERVENTIONS.119.008268",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "23512690",
+   "title": "Our early experience with iliofemoral vein stenting in patients with post-thrombotic syndrome.",
+   "journal": "Phlebology",
+   "date": "2014 Jun",
+   "doi": "10.1177/0268355513477641",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "31075456",
+   "title": "External Iliac Artery to Tibial Arteries Vein Graft for Inaccessible Femoral Artery.",
+   "journal": "Ann Vasc Surg",
+   "date": "2019 Oct",
+   "doi": "10.1016/j.avsg.2019.02.029",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "34994218",
+   "title": "Endovenous Iliocaval Revascularization for Transplant Kidney Salvage.",
+   "journal": "J Endovasc Ther",
+   "date": "2022 Dec",
+   "doi": "10.1177/15266028211068765",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "17250906",
+   "title": "Location of femoral artery puncture site and the risk of postcatheterization pseudoaneurysm formation.",
+   "journal": "Int J Cardiol",
+   "date": "2007 Aug 21",
+   "doi": "10.1016/j.ijcard.2006.09.018",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "27765483",
+   "title": "Endovascular treatment of TransAtlantic Inter-Society Consensus D aortoiliac occlusive disease using unibody bifurcated endografts.",
+   "journal": "J Vasc Surg",
+   "date": "2017 Feb",
+   "doi": "10.1016/j.jvs.2016.08.084",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "34020107",
+   "title": "A clinical guide to deep venous stenting for chronic iliofemoral venous obstruction.",
+   "journal": "J Vasc Surg Venous Lymphat Disord",
+   "date": "2022 Jan",
+   "doi": "10.1016/j.jvsv.2020.12.087",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "28594813",
+   "title": "[Open thrombectomy in acute iliofemoral venous thrombosis].",
+   "journal": "Angiol Sosud Khir",
+   "date": "2017",
+   "doi": "",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "30362442",
+   "title": "[Aneurysmal Degeneration of a Bioprosthesis].",
+   "journal": "Kardiologiia",
+   "date": "2018 Jun",
+   "doi": "",
+   "topics": [
+    "iliac"
+   ]
+  },
+  {
+   "pmid": "16943405",
+   "title": "Cerebral aneurysms.",
+   "journal": "N Engl J Med",
+   "date": "2006 Aug 31",
+   "doi": "10.1056/NEJMra052760",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "33762468",
+   "title": "[Computational Fluid Dynamics(CFD)].",
+   "journal": "No Shinkei Geka",
+   "date": "2021 Mar",
+   "doi": "10.11477/mf.1436204409",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "38514115",
+   "title": "[Simulation for Endovascular Treatment].",
+   "journal": "No Shinkei Geka",
+   "date": "2024 Mar",
+   "doi": "10.11477/mf.1436204910",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "31108073",
+   "title": "Intimal Hyperplasia After Aneurysm Treatment by Flow Diversion.",
+   "journal": "World Neurosurg",
+   "date": "2019 Feb",
+   "doi": "10.1016/j.wneu.2018.10.107",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "38011880",
+   "title": "[Initial Treatment of Subarachnoid Hemorrhage].",
+   "journal": "No Shinkei Geka",
+   "date": "2023 Nov",
+   "doi": "10.11477/mf.1436204852",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "31096981",
+   "title": "Hemodynamic impacts of flow diverter devices on the ophthalmic artery.",
+   "journal": "J Transl Med",
+   "date": "2019 May 16",
+   "doi": "10.1186/s12967-019-1913-4",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "26593324",
+   "title": "Hemodynamic Characterization of Geometric Cerebral Aneurysm Templates Treated With Embolic Coils.",
+   "journal": "J Biomech Eng",
+   "date": "2016 Feb",
+   "doi": "10.1115/1.4032046",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "31197026",
+   "title": "Endosaccular flow disruption: where are we now?",
+   "journal": "J Neurointerv Surg",
+   "date": "2019 Oct",
+   "doi": "10.1136/neurintsurg-2018-014623",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "20533231",
+   "title": "[Aneurysmal subarachonid haemorrhage].",
+   "journal": "Praxis (Bern 1994)",
+   "date": "2010 Jun 9",
+   "doi": "10.1024/1661-8157/a000160",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "28814528",
+   "title": "Physician training protocol within the WEB Intrasaccular Therapy (WEB-IT) study.",
+   "journal": "J Neurointerv Surg",
+   "date": "2018 May",
+   "doi": "10.1136/neurintsurg-2017-013310",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "31401724",
+   "title": "Feasibility and midterm outcomes of endovascular embolization for true posterior communicating artery aneurysms.",
+   "journal": "Neuroradiology",
+   "date": "2019 Oct",
+   "doi": "10.1007/s00234-019-02277-y",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "19557402",
+   "title": "Endovascular treatment for pediatric intracranial aneurysms.",
+   "journal": "Neuroradiology",
+   "date": "2009 Nov",
+   "doi": "10.1007/s00234-009-0553-4",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "30922200",
+   "title": "Pre-procedural simulation for precision stent-assisted coiling of cerebral aneurysm.",
+   "journal": "Interv Neuroradiol",
+   "date": "2019 Aug",
+   "doi": "10.1177/1591019919831923",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "21300004",
+   "title": "X-configuration stent-assisted coiling.",
+   "journal": "World Neurosurg",
+   "date": "2010 Jul",
+   "doi": "10.1016/j.wneu.2010.02.004",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "27341046",
+   "title": "Stent deployment protocol for optimized real-time visualization during endovascular neurosurgery.",
+   "journal": "J Neurosurg",
+   "date": "2017 May",
+   "doi": "10.3171/2016.4.JNS16194",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "28918386",
+   "title": "Evaluation of previously embolized intracranial aneurysms: inter-and intra-rater reliability among neurosurgeons and interventional neuroradiologists.",
+   "journal": "J Neurointerv Surg",
+   "date": "2018 May",
+   "doi": "10.1136/neurintsurg-2017-013231",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "30341728",
+   "title": "A New Method for Simulating Embolic Coils as Heterogeneous Porous Media.",
+   "journal": "Cardiovasc Eng Technol",
+   "date": "2019 Mar",
+   "doi": "10.1007/s13239-018-00383-1",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "20805644",
+   "title": "Benefits of clipping surgery based on three-dimensional computed tomography angiography.",
+   "journal": "Neurol Med Chir (Tokyo)",
+   "date": "2010",
+   "doi": "10.2176/nmc.50.630",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "29281095",
+   "title": "Proximal and Distal Occlusion of Complex Cerebral Aneurysms-Implications of Flow Modeling by Fluid-Structure Interaction Analysis.",
+   "journal": "Oper Neurosurg",
+   "date": "2018 Aug 1",
+   "doi": "10.1093/ons/opx236",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "27625377",
+   "title": "Blood Flow Into Basilar Tip Aneurysms: A Predictor for Recanalization After Coil Embolization.",
+   "journal": "Stroke",
+   "date": "2016 Oct",
+   "doi": "10.1161/STROKEAHA.116.013555",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "29259122",
+   "title": "Hemodynamics and coil distribution with changing coil stiffness and length in intracranial aneurysms.",
+   "journal": "J Neurointerv Surg",
+   "date": "2018 Aug",
+   "doi": "10.1136/neurintsurg-2017-013457",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "31076839",
+   "title": "Accuracy of Length of Virtual Stents in Treatment of Intracranial Wide-Necked Aneurysms.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2019 Aug",
+   "doi": "10.1007/s00270-019-02230-9",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "32179191",
+   "title": "Woven Endobridge (WEB) Device as a Retreatment Strategy After Unsuccessful Surgical Clipping.",
+   "journal": "World Neurosurg",
+   "date": "2020 Jul",
+   "doi": "10.1016/j.wneu.2020.02.101",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "28744729",
+   "title": "Low-angled microcatheter approach for coil embolization of the anterior choroidal artery aneurysm.",
+   "journal": "Neuroradiology",
+   "date": "2017 Oct",
+   "doi": "10.1007/s00234-017-1879-y",
+   "topics": [
+    "cerebral"
+   ]
+  },
+  {
+   "pmid": "36350524",
+   "title": "Artificial intelligence in lung cancer: current applications and perspectives.",
+   "journal": "Jpn J Radiol",
+   "date": "2023 Mar",
+   "doi": "10.1007/s11604-022-01359-x",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "36513593",
+   "title": "Artificial intelligence: A critical review of applications for lung nodule and lung cancer.",
+   "journal": "Diagn Interv Imaging",
+   "date": "2023 Jan",
+   "doi": "10.1016/j.diii.2022.11.007",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "40593169",
+   "title": "Aggressiveness-guided nodule management for lung cancer screening in Europe-justification for follow-up intervals and definition of growth.",
+   "journal": "Eur Radiol",
+   "date": "2026 Jan",
+   "doi": "10.1007/s00330-025-11647-5",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30734507",
+   "title": "Application of indocyanine green fluorescence for precision sublobar resection.",
+   "journal": "Thorac Cancer",
+   "date": "2019 Apr",
+   "doi": "10.1111/1759-7714.12972",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "32597052",
+   "title": "Video-assisted thoracoscopic apicoposterior segmentectomy.",
+   "journal": "Multimed Man Cardiothorac Surg",
+   "date": "2020 Jun 25",
+   "doi": "10.1510/mmcts.2020.037",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30390378",
+   "title": "Three-dimensional navigation-guided thoracoscopic combined subsegmentectomy for intersegmental pulmonary nodules.",
+   "journal": "Thorac Cancer",
+   "date": "2019 Jan",
+   "doi": "10.1111/1759-7714.12897",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30245385",
+   "title": "Bioinstructive microparticles for self-assembly of mesenchymal stem Cell-3D tumor spheroids.",
+   "journal": "Biomaterials",
+   "date": "2018 Dec",
+   "doi": "10.1016/j.biomaterials.2018.09.007",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "34386517",
+   "title": "Editorial: The Hybrid Operating Room in Modern Thoracic Surgery.",
+   "journal": "Front Surg",
+   "date": "2021",
+   "doi": "10.3389/fsurg.2021.725897",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "27717235",
+   "title": "Exogenous lipoid pneumonia induced by nasal decongestant.",
+   "journal": "Clin Respir J",
+   "date": "2018 Feb",
+   "doi": "10.1111/crj.12557",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30048418",
+   "title": "Bronchoscopically Delivered Thermal Vapor Ablation of Human Lung Lesions.",
+   "journal": "J Bronchology Interv Pulmonol",
+   "date": "2019 Apr",
+   "doi": "10.1097/LBR.0000000000000535",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30575046",
+   "title": "Pulmonary nodule segmentation with CT sample synthesis using adversarial networks.",
+   "journal": "Med Phys",
+   "date": "2019 Mar",
+   "doi": "10.1002/mp.13349",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "41698810",
+   "title": "Shape-sensing robotic-assisted bronchoscopy with integrated mobile cone-beam CT for small nodules: results from the prospective multicentre CONFIRM study.",
+   "journal": "Thorax",
+   "date": "2026 Feb 16",
+   "doi": "10.1136/thorax-2025-223272",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "31119180",
+   "title": "A Novel Computer-Aided Diagnosis Scheme on Small Annotated Set: G2C-CAD.",
+   "journal": "Biomed Res Int",
+   "date": "2019",
+   "doi": "10.1155/2019/6425963",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30998808",
+   "title": "Use of Crowd Innovation to Develop an Artificial Intelligence-Based Solution for Radiation Therapy Targeting.",
+   "journal": "JAMA Oncol",
+   "date": "2019 May 1",
+   "doi": "10.1001/jamaoncol.2019.0159",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "22000588",
+   "title": "Imaging parenchymal lung diseases with confocal endomicroscopy.",
+   "journal": "Respir Med",
+   "date": "2012 Jan",
+   "doi": "10.1016/j.rmed.2011.09.009",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "29429921",
+   "title": "Comparison of lung tumor motion measured using a model-based 4DCT technique and a commercial protocol.",
+   "journal": "Pract Radiat Oncol",
+   "date": "2018 May-Jun",
+   "doi": "10.1016/j.prro.2017.11.003",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "20646851",
+   "title": "Temporal lung tumor volume changes in small-cell lung cancer patients undergoing chemoradiotherapy.",
+   "journal": "Int J Radiat Oncol Biol Phys",
+   "date": "2011 May 1",
+   "doi": "10.1016/j.ijrobp.2010.01.056",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "30807551",
+   "title": "Formylated honokiol analogs showed antitumor activity against lung carcinoma.",
+   "journal": "Anticancer Drugs",
+   "date": "2019 Sep",
+   "doi": "10.1097/CAD.0000000000000771",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "38816086",
+   "title": "Imaging of Solid Pulmonary Nodules.",
+   "journal": "Clin Chest Med",
+   "date": "2024 Jun",
+   "doi": "10.1016/j.ccm.2023.08.013",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "32689829",
+   "title": "Lung microwave ablation - an in vivo swine tumor model experiment to evaluate ablation zones.",
+   "journal": "Int J Hyperthermia",
+   "date": "2020",
+   "doi": "10.1080/02656736.2020.1787530",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "28422152",
+   "title": "Towards automatic pulmonary nodule management in lung cancer screening with deep learning.",
+   "journal": "Sci Rep",
+   "date": "2017 Apr 19",
+   "doi": "10.1038/srep46479",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "31141794",
+   "title": "Classification of benign and malignant lung nodules from CT images based on hybrid features.",
+   "journal": "Phys Med Biol",
+   "date": "2019 Jun 20",
+   "doi": "10.1088/1361-6560/ab2544",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "29903641",
+   "title": "Detection of Pulmonary Nodule Growth with Chest Tomosynthesis: A Human Observer Study Using Simulated Nodules.",
+   "journal": "Acad Radiol",
+   "date": "2019 Apr",
+   "doi": "10.1016/j.acra.2018.05.004",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "28493110",
+   "title": "BEM-based simulation of lung respiratory deformation for CT-guided biopsy.",
+   "journal": "Int J Comput Assist Radiol Surg",
+   "date": "2017 Sep",
+   "doi": "10.1007/s11548-017-1603-8",
+   "topics": [
+    "lung"
+   ]
+  },
+  {
+   "pmid": "37632337",
+   "title": "Stroke risk management in carotid atherosclerotic disease: a clinical consensus statement of the ESC Council on Stroke and the ESC Working Group on Aorta and Peripheral Vascular Diseases.",
+   "journal": "Cardiovasc Res",
+   "date": "2025 Apr 15",
+   "doi": "10.1093/cvr/cvad135",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "31035952",
+   "title": "Is MRCP necessary to diagnose pancreas divisum?",
+   "journal": "BMC Med Imaging",
+   "date": "2019 Apr 29",
+   "doi": "10.1186/s12880-019-0329-1",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "26527424",
+   "title": "Feasibility and accuracy of fusion imaging during thoracic endovascular aortic repair.",
+   "journal": "J Vasc Surg",
+   "date": "2016 Feb",
+   "doi": "10.1016/j.jvs.2015.08.089",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "24495267",
+   "title": "In vivo 35Cl MR imaging in humans: a feasibility study.",
+   "journal": "Radiology",
+   "date": "2014 May",
+   "doi": "10.1148/radiol.13131725",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "32281618",
+   "title": "Left A2 Fusiform Aneurysm: 2-Dimensional Operative Video.",
+   "journal": "Oper Neurosurg",
+   "date": "2020 Aug 1",
+   "doi": "10.1093/ons/opaa079",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "32699662",
+   "title": "Treatment of Bilateral Giant Fusiform Petrocavernous Aneurysms.",
+   "journal": "Cureus",
+   "date": "2020 Jun 17",
+   "doi": "10.7759/cureus.8662",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "29566644",
+   "title": "The characteristics of ctDNA reveal the high complexity in matching the corresponding tumor tissues.",
+   "journal": "BMC Cancer",
+   "date": "2018 Mar 23",
+   "doi": "10.1186/s12885-018-4199-7",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "28361325",
+   "title": "Intravascular endoscopy improvement through narrow-band imaging.",
+   "journal": "Int J Comput Assist Radiol Surg",
+   "date": "2017 Nov",
+   "doi": "10.1007/s11548-017-1579-4",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "31371628",
+   "title": "Prognostic roles of the transcriptional expression of exportins in hepatocellular carcinoma.",
+   "journal": "Biosci Rep",
+   "date": "2019 Aug 30",
+   "doi": "10.1042/BSR20190827",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "29222229",
+   "title": "Visual Aids for Patient, Family, and Physician Decision Making About Endovascular Thrombectomy for Acute Ischemic Stroke.",
+   "journal": "Stroke",
+   "date": "2018 Jan",
+   "doi": "10.1161/STROKEAHA.117.018715",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "36411311",
+   "title": "Dark-field chest X-ray imaging for the assessment of COVID-19-pneumonia.",
+   "journal": "Commun Med (Lond)",
+   "date": "2022 Nov 21",
+   "doi": "10.1038/s43856-022-00215-3",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "40473965",
+   "title": "Clinical Outcomes of Shoulder Artery Embolization for Adhesive Capsulitis.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2025 Dec",
+   "doi": "10.1007/s00270-025-04078-8",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "35973521",
+   "title": "Clip Reconstruction of Recurrent, Previously Coiled MCA Aneurysm with M2-M2 Side-Side Reimplantation.",
+   "journal": "World Neurosurg",
+   "date": "2022 Nov",
+   "doi": "10.1016/j.wneu.2022.08.031",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "30353378",
+   "title": "Safety and results of image-guided vertebroplasty with elastomeric polymer material (elastoplasty).",
+   "journal": "Eur Radiol Exp",
+   "date": "2018 Oct 24",
+   "doi": "10.1186/s41747-018-0062-5",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "24495263",
+   "title": "Accurate diagnosis of small cerebral aneurysms ≤5 mm in diameter with 3.0-T MR angiography.",
+   "journal": "Radiology",
+   "date": "2014 May",
+   "doi": "10.1148/radiol.14122770",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "33585550",
+   "title": "Accessing 3D Printed Vascular Phantoms for Procedural Simulation.",
+   "journal": "Front Surg",
+   "date": "2020",
+   "doi": "10.3389/fsurg.2020.626212",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "28401265",
+   "title": "Dynamic contrast-enhanced MR imaging in osteoid osteoma: relationships with clinical and CT characteristics.",
+   "journal": "Skeletal Radiol",
+   "date": "2017 Jul",
+   "doi": "10.1007/s00256-017-2645-2",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "39511064",
+   "title": "Radiofrequency ablation guided by real-time cardiovascular magnetic resonance.",
+   "journal": "Radiol Med",
+   "date": "2024 Dec",
+   "doi": "10.1007/s11547-024-01911-x",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "39920304",
+   "title": "Visual rating of brain atrophy in structural MRI: Is its time over?",
+   "journal": "Eur Radiol",
+   "date": "2025 Jul",
+   "doi": "10.1007/s00330-025-11424-4",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "29122221",
+   "title": "Qualitative and quantitative contrast-enhanced ultrasonography for the characterisation of non-palpable testicular tumours.",
+   "journal": "Clin Radiol",
+   "date": "2018 Mar",
+   "doi": "10.1016/j.crad.2017.10.007",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "37316194",
+   "title": "SuperDyna: Unlocking the Potential of Post-Treatment Device Evaluation.",
+   "journal": "J Neurointerv Surg",
+   "date": "2024 Apr 23",
+   "doi": "10.1136/jnis-2023-020357",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "41286233",
+   "title": "Hemodynamic characteristics and drug deposition in cerebral aneurysm sac.",
+   "journal": "Sci Rep",
+   "date": "2025 Nov 24",
+   "doi": "10.1038/s41598-025-25588-y",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "40889268",
+   "title": "Robotic Assisted Laparoscopic Splenic Artery Aneurysm Resection.",
+   "journal": "J Vis Exp",
+   "date": "2025 Aug 12",
+   "doi": "10.3791/68044",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "23259507",
+   "title": "Substantial and reversible brain gray matter reduction but no acute brain lesions in ultramarathon runners: experience from the TransEurope-FootRace Project.",
+   "journal": "BMC Med",
+   "date": "2012 Dec 21",
+   "doi": "10.1186/1741-7015-10-170",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "pmid": "36174643",
+   "title": "Endoscopic diagnosis and management of esophagogastric variceal hemorrhage: European Society of Gastrointestinal Endoscopy (ESGE) Guideline.",
+   "journal": "Endoscopy",
+   "date": "2022 Nov",
+   "doi": "10.1055/a-1939-4887",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "35264880",
+   "title": "Situs Inversus Totalis: A Clinical Review.",
+   "journal": "Int J Gen Med",
+   "date": "2022",
+   "doi": "10.2147/IJGM.S295444",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "38992008",
+   "title": "Cell atlas of the regenerating human liver after portal vein embolization.",
+   "journal": "Nat Commun",
+   "date": "2024 Jul 11",
+   "doi": "10.1038/s41467-024-49236-7",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "24388431",
+   "title": "Liver segmentation: practical tips.",
+   "journal": "Diagn Interv Imaging",
+   "date": "2014 Nov",
+   "doi": "10.1016/j.diii.2013.11.004",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "37189559",
+   "title": "Interventional Treatment of Budd-Chiari Syndrome.",
+   "journal": "Diagnostics (Basel)",
+   "date": "2023 Apr 18",
+   "doi": "10.3390/diagnostics13081458",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "23362094",
+   "title": "Interventional oncologic approaches to liver metastases.",
+   "journal": "Radiology",
+   "date": "2013 Feb",
+   "doi": "10.1148/radiol.12112544",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "28229077",
+   "title": "Surgical Therapy of Cholangiocarcinoma.",
+   "journal": "Visc Med",
+   "date": "2016 Dec",
+   "doi": "10.1159/000452921",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "32258975",
+   "title": "The history of liver surgery: Achievements over the past 50 years.",
+   "journal": "Ann Gastroenterol Surg",
+   "date": "2020 Mar",
+   "doi": "10.1002/ags3.12322",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "33261744",
+   "title": "Feasibility of Augmented Reality-Guided Transjugular Intrahepatic Portosystemic Shunt.",
+   "journal": "J Vasc Interv Radiol",
+   "date": "2020 Dec",
+   "doi": "10.1016/j.jvir.2020.07.025",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "23095626",
+   "title": "Tumor progression after preoperative portal vein embolization.",
+   "journal": "Ann Surg",
+   "date": "2012 Nov",
+   "doi": "10.1097/SLA.0b013e3182733f09",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "28477870",
+   "title": "[Portal vein embolization: Present and future].",
+   "journal": "Bull Cancer",
+   "date": "2017 May",
+   "doi": "10.1016/j.bulcan.2017.03.009",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "28758175",
+   "title": "Next generation sequencing of progressive colorectal liver metastases after portal vein embolization.",
+   "journal": "Clin Exp Metastasis",
+   "date": "2017 Jun",
+   "doi": "10.1007/s10585-017-9855-9",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "15062650",
+   "title": "Preoperative assessment of liver function.",
+   "journal": "Surg Clin North Am",
+   "date": "2004 Apr",
+   "doi": "10.1016/S0039-6109(03)00224-X",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "27587208",
+   "title": "[Terminal branches portal vein embolization for planed hepatectomy].",
+   "journal": "Zhonghua Wai Ke Za Zhi",
+   "date": "2016 Sep 1",
+   "doi": "10.3760/cma.j.issn.0529-5815.2016.09.004",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "29344518",
+   "title": "Current Modalities for the Assessment of Future Remnant Liver Function.",
+   "journal": "Visc Med",
+   "date": "2017 Dec",
+   "doi": "10.1159/000480385",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "31642696",
+   "title": "Portal Vein Embolization: Radiological Findings Predicting Future Liver Remnant Hypertrophy.",
+   "journal": "AJR Am J Roentgenol",
+   "date": "2020 Mar",
+   "doi": "10.2214/AJR.19.21440",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "26734630",
+   "title": "Laparoscopic right hepatectomy for hepatocellular carcinoma in cirrhotic patient.",
+   "journal": "Hepatobiliary Surg Nutr",
+   "date": "2015 Dec",
+   "doi": "10.3978/j.issn.2304-3881.2015.07.01",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "20678021",
+   "title": "Portal vein embolization: rationale, outcomes, controversies and future directions.",
+   "journal": "Expert Rev Gastroenterol Hepatol",
+   "date": "2010 Aug",
+   "doi": "10.1586/egh.10.41",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "35387395",
+   "title": "Subjective Difficulty Scale in Liver Transplantation: A Prospective Observational Study.",
+   "journal": "Transpl Int",
+   "date": "2022",
+   "doi": "10.3389/ti.2022.10308",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "28494530",
+   "title": "Radioembolization for the treatment of hepatocellular carcinoma.",
+   "journal": "Clin Mol Hepatol",
+   "date": "2017 Jun",
+   "doi": "10.3350/cmh.2017.0004",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "20058007",
+   "title": "Preoperative portal vein embolization tailored to prepare the liver for complex resections: initial experience.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2010 Oct",
+   "doi": "10.1007/s00270-009-9785-2",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "28567528",
+   "title": "Portal vein embolization in extended liver resection.",
+   "journal": "Langenbecks Arch Surg",
+   "date": "2017 Aug",
+   "doi": "10.1007/s00423-017-1591-8",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "30126801",
+   "title": "Liver hypertrophy: Underlying mechanisms and promoting procedures before major hepatectomy.",
+   "journal": "J Visc Surg",
+   "date": "2018 Oct",
+   "doi": "10.1016/j.jviscsurg.2018.03.005",
+   "topics": [
+    "venous"
+   ]
+  },
+  {
+   "pmid": "17225971",
+   "title": "Porcine transfer study: virtual reality simulator training compared with porcine training in endovascular novices.",
+   "journal": "Cardiovasc Intervent Radiol",
+   "date": "2007 May-Jun",
+   "doi": "10.1007/s00270-006-0161-1",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "27727400",
+   "title": "Hemodynamics of Flow Diverters.",
+   "journal": "J Biomech Eng",
+   "date": "2017 Feb 1",
+   "doi": "10.1115/1.4034932",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "29744599",
+   "title": "Endovascular Baroreflex Amplification for Resistant Hypertension.",
+   "journal": "Curr Hypertens Rep",
+   "date": "2018 May 9",
+   "doi": "10.1007/s11906-018-0840-8",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "34507349",
+   "title": "Stability of alteplase for ultrasound-facilitated catheter-directed thrombolysis.",
+   "journal": "Blood Adv",
+   "date": "2021 Dec 14",
+   "doi": "10.1182/bloodadvances.2021005001",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "28289497",
+   "title": "Interventional Therapy for Pulmonary Embolism.",
+   "journal": "Methodist Debakey Cardiovasc J",
+   "date": "2016 Oct-Dec",
+   "doi": "10.14797/mdcj-12-4-219",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "21240863",
+   "title": "Simulation training for vascular access interventions.",
+   "journal": "J Vasc Access",
+   "date": "2010 Jul-Sep",
+   "doi": "10.5301/jva.2010.5826",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "35854187",
+   "title": "Validation and Verification of High-Fidelity Simulations of Thoracic Stent-Graft Implantation.",
+   "journal": "Ann Biomed Eng",
+   "date": "2022 Dec",
+   "doi": "10.1007/s10439-022-03014-y",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "27432751",
+   "title": "Drug deposition in coronary arteries with overlapping drug-eluting stents.",
+   "journal": "J Control Release",
+   "date": "2016 Sep 28",
+   "doi": "10.1016/j.jconrel.2016.07.023",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "34077817",
+   "title": "Fast virtual coiling algorithm for intracranial aneurysms using pre-shape path planning.",
+   "journal": "Comput Biol Med",
+   "date": "2021 Jul",
+   "doi": "10.1016/j.compbiomed.2021.104496",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "30834463",
+   "title": "Patient-specific in silico endovascular repair of abdominal aortic aneurysms: application and validation.",
+   "journal": "Biomech Model Mechanobiol",
+   "date": "2019 Aug",
+   "doi": "10.1007/s10237-019-01125-5",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "35237938",
+   "title": "Characterization of Surgical Tools for Specific Endovascular Navigation.",
+   "journal": "Cardiovasc Eng Technol",
+   "date": "2022 Oct",
+   "doi": "10.1007/s13239-022-00612-8",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "30381156",
+   "title": "Towards optimal flow diverter porosity for the treatment of intracranial aneurysm.",
+   "journal": "J Biomech",
+   "date": "2019 Jan 3",
+   "doi": "10.1016/j.jbiomech.2018.10.002",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "27565883",
+   "title": "Management of Ureteroenteric Stricture: Predictive Modeling to Compare Cost.",
+   "journal": "J Endourol",
+   "date": "2016 Nov",
+   "doi": "10.1089/end.2016.0416",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "32394221",
+   "title": "Efficiently Simulating an Endograft Deployment: A Methodology for Detailed CFD Analyses.",
+   "journal": "Ann Biomed Eng",
+   "date": "2020 Oct",
+   "doi": "10.1007/s10439-020-02519-8",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "31982161",
+   "title": "Future directions for personalized computer simulations in endovascular aneurysms repair.",
+   "journal": "Int J Cardiol",
+   "date": "2020 Apr 1",
+   "doi": "10.1016/j.ijcard.2020.01.034",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "32423542",
+   "title": "Prediction of post-stenting biomechanics in coarcted aortas: A pilot finite element study.",
+   "journal": "J Biomech",
+   "date": "2020 May 22",
+   "doi": "10.1016/j.jbiomech.2020.109796",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "34702537",
+   "title": "Pioneering personalised design of femoropopliteal nitinol stents.",
+   "journal": "Mater Sci Eng C Mater Biol Appl",
+   "date": "2021 Nov",
+   "doi": "10.1016/j.msec.2021.112462",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "25392150",
+   "title": "Cognitive Task Analysis: Bringing Olympic Athlete Style Training to Surgical Education.",
+   "journal": "Surg Innov",
+   "date": "2015 Aug",
+   "doi": "10.1177/1553350614556364",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "24911807",
+   "title": "An approach to EVAR simulation using patient specific modeling.",
+   "journal": "Ann Vasc Surg",
+   "date": "2014 Oct",
+   "doi": "10.1016/j.avsg.2014.05.007",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "25652458",
+   "title": "Enhancing physiologic simulations using supervised learning on coarse mesh solutions.",
+   "journal": "J R Soc Interface",
+   "date": "2015 Mar 6",
+   "doi": "10.1098/rsif.2014.1073",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "21142321",
+   "title": "Determination of coefficient of friction for self-expanding stent-grafts.",
+   "journal": "J Biomech Eng",
+   "date": "2010 Dec",
+   "doi": "10.1115/1.4002798",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "26406006",
+   "title": "Hemodynamics investigation for a giant aneurysm treated by a flow diverter implantation.",
+   "journal": "Biomed Mater Eng",
+   "date": "2015",
+   "doi": "10.3233/BME-151309",
+   "topics": [
+    "devices"
+   ]
+  },
+  {
+   "pmid": "26416549",
+   "title": "Enhancement of Mechanical Properties and Testing of Nitinol Stents in Cerebral Aneurysm Simulation Models.",
+   "journal": "Artif Organs",
+   "date": "2015 Dec",
+   "doi": "10.1111/aor.12564",
+   "topics": [
+    "devices"
+   ]
+  }
+ ]
+}

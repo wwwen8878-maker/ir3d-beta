@@ -1,0 +1,11 @@
+[
+ {"id":"splenic","title":"脾脏与脾动静脉","kind":"atlas","parts":["FMA7196","FMA14773","FMA14331"],"translucent":["FMA7196"]},
+ {"id":"renal","title":"右肾与肾门血管","kind":"atlas","parts":["FMA7204","FMA14752","FMA14335"],"translucent":["FMA7204"]},
+ {"id":"carotid","title":"颈部动静脉","kind":"atlas","parts":["FMA3941","FMA4058","FMA4754","FMA4762"]},
+ {"id":"celiac","title":"腹腔干与主要分支","kind":"atlas","parts":["FMA50737","FMA14773","FMA14771","FMA14768"]},
+ {"id":"vascular","title":"血管形态对照","kind":"board","models":["kit:vessel-dissection","kit:thrombus","kit:arterial-stenosis"]},
+ {"id":"lesions","title":"实性与囊性形态","kind":"board","models":["kit:solid-lesion","kit:cyst"]},
+ {"id":"catheters","title":"导管外观对照","kind":"board","models":["device:dev-microcatheter","kit:pigtail-drain","kit:dialysis-catheter"]},
+ {"id":"embolic","title":"栓塞材料展示","kind":"board","models":["device:dev-coil","device:dev-microspheres","kit:vascular-plug"]},
+ {"id":"ablation","title":"消融器械外观","kind":"board","models":["device:dev-ablation","kit:microwave-probe","kit:cryo-probe"]}
+]

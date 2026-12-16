@@ -1,0 +1,478 @@
+{
+  "format": "IR3D-2",
+  "appVersion": "0.6.0-preview.1",
+  "projectId": "2e3128fb-36b3-478f-86ef-a254c343392d",
+  "version": 2,
+  "approved": false,
+  "state": {
+    "model": "design:custom",
+    "organ": true,
+    "artery": true,
+    "lesion": true,
+    "catheter": true,
+    "device": true,
+    "labels": true,
+    "light": true,
+    "opacity": 1,
+    "size": 1,
+    "caliber": 1,
+    "variant": 0,
+    "angle": 0,
+    "pitch": 0,
+    "zoom": 1,
+    "x": 0,
+    "y": 0,
+    "t": 1,
+    "duration": 12,
+    "clip": false,
+    "plane": "Z",
+    "cut": 0,
+    "flip": false,
+    "hidden": [],
+    "notes": [],
+    "colors": {},
+    "alphas": {},
+    "objects": [],
+    "layoutText": null,
+    "poses": {},
+    "program": {
+      "nodes": [
+        {
+          "type": "ring",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.1,
+          "length": 0.34,
+          "color": "#08CFCD",
+          "opacity": 1
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.46,
+          "color": "#FF8A20",
+          "opacity": 1
+        },
+        {
+          "type": "tube",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.16,
+          "color": "#287BFF",
+          "opacity": 0.5,
+          "points": [
+            [
+              -3.6,
+              0.05,
+              -0.82
+            ],
+            [
+              -3.24,
+              0.35,
+              -0.81
+            ],
+            [
+              -2.88,
+              0.63,
+              -0.8
+            ],
+            [
+              -2.52,
+              0.85,
+              -0.78
+            ],
+            [
+              -2.16,
+              0.99,
+              -0.75
+            ],
+            [
+              -1.8,
+              1.04,
+              -0.7
+            ],
+            [
+              -1.44,
+              0.99,
+              -0.62
+            ],
+            [
+              -1.08,
+              0.84,
+              -0.51
+            ],
+            [
+              -0.72,
+              0.61,
+              -0.37
+            ],
+            [
+              -0.36,
+              0.32,
+              -0.2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.36,
+              -0.32,
+              0.2
+            ],
+            [
+              0.72,
+              -0.61,
+              0.37
+            ],
+            [
+              1.08,
+              -0.84,
+              0.51
+            ],
+            [
+              1.44,
+              -0.99,
+              0.62
+            ],
+            [
+              1.8,
+              -1.04,
+              0.7
+            ],
+            [
+              2.16,
+              -0.99,
+              0.75
+            ],
+            [
+              2.52,
+              -0.85,
+              0.78
+            ],
+            [
+              2.88,
+              -0.63,
+              0.8
+            ],
+            [
+              3.24,
+              -0.35,
+              0.81
+            ],
+            [
+              3.6,
+              -0.05,
+              0.82
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "time": "2026-12-15T15:01:04.866Z",
+      "version": 1,
+      "label": "载入初始示意",
+      "actor": "system",
+      "detail": "",
+      "steps": [],
+      "patch": {
+        "model": "proc:hepatic",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 0.42,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": null
+      },
+      "model": "proc:hepatic",
+      "approved": false,
+      "previous": "",
+      "hash": "6ff76fb4b80e08bd01cc2a1df85fbfb9cc2e5e8d48060e2cb20a87a3152aea68"
+    },
+    {
+      "time": "2026-12-15T15:01:35.918Z",
+      "version": 2,
+      "label": "GPT-6.3 Astra 工具执行",
+      "actor": "xmapi",
+      "detail": "gpt-6.3-astra · XMAPI",
+      "steps": [
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 1 轮 · 分析指令"
+        },
+        {
+          "agent": "检索模型",
+          "detail": "找到 0 个候选模型"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 2 轮 · 读取工具结果"
+        },
+        {
+          "agent": "跨库检索",
+          "detail": "匹配 1 项素材或资源"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 3 轮 · 读取工具结果"
+        },
+        {
+          "agent": "生成参数化几何",
+          "detail": "生成 3 个几何元素的教学模型"
+        },
+        {
+          "agent": "GPT-6.3 Astra",
+          "detail": "第 4 轮 · 读取工具结果"
+        },
+        {
+          "agent": "本地校验",
+          "detail": "模型、图层及参数范围通过，等待画布应用。"
+        }
+      ],
+      "patch": {
+        "model": "design:custom",
+        "organ": true,
+        "artery": true,
+        "lesion": true,
+        "catheter": true,
+        "device": true,
+        "labels": true,
+        "light": true,
+        "opacity": 1,
+        "size": 1,
+        "caliber": 1,
+        "variant": 0,
+        "angle": 0,
+        "pitch": 0,
+        "zoom": 1,
+        "x": 0,
+        "y": 0,
+        "t": 1,
+        "duration": 12,
+        "clip": false,
+        "plane": "Z",
+        "cut": 0,
+        "flip": false,
+        "hidden": [],
+        "notes": [],
+        "colors": {},
+        "alphas": {},
+        "objects": [],
+        "layoutText": null,
+        "poses": {},
+        "program": {
+          "nodes": [
+            {
+              "type": "ring",
+              "at": [
+                0,
+                0,
+                0
+              ],
+              "radius": 2.1,
+              "length": 0.34,
+              "color": "#08CFCD",
+              "opacity": 1
+            },
+            {
+              "type": "sphere",
+              "at": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.46,
+              "color": "#FF8A20",
+              "opacity": 1
+            },
+            {
+              "type": "tube",
+              "at": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.16,
+              "color": "#287BFF",
+              "opacity": 0.5,
+              "points": [
+                [
+                  -3.6,
+                  0.05,
+                  -0.82
+                ],
+                [
+                  -3.24,
+                  0.35,
+                  -0.81
+                ],
+                [
+                  -2.88,
+                  0.63,
+                  -0.8
+                ],
+                [
+                  -2.52,
+                  0.85,
+                  -0.78
+                ],
+                [
+                  -2.16,
+                  0.99,
+                  -0.75
+                ],
+                [
+                  -1.8,
+                  1.04,
+                  -0.7
+                ],
+                [
+                  -1.44,
+                  0.99,
+                  -0.62
+                ],
+                [
+                  -1.08,
+                  0.84,
+                  -0.51
+                ],
+                [
+                  -0.72,
+                  0.61,
+                  -0.37
+                ],
+                [
+                  -0.36,
+                  0.32,
+                  -0.2
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0.36,
+                  -0.32,
+                  0.2
+                ],
+                [
+                  0.72,
+                  -0.61,
+                  0.37
+                ],
+                [
+                  1.08,
+                  -0.84,
+                  0.51
+                ],
+                [
+                  1.44,
+                  -0.99,
+                  0.62
+                ],
+                [
+                  1.8,
+                  -1.04,
+                  0.7
+                ],
+                [
+                  2.16,
+                  -0.99,
+                  0.75
+                ],
+                [
+                  2.52,
+                  -0.85,
+                  0.78
+                ],
+                [
+                  2.88,
+                  -0.63,
+                  0.8
+                ],
+                [
+                  3.24,
+                  -0.35,
+                  0.81
+                ],
+                [
+                  3.6,
+                  -0.05,
+                  0.82
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "model": "design:custom",
+      "approved": false,
+      "previous": "6ff76fb4b80e08bd01cc2a1df85fbfb9cc2e5e8d48060e2cb20a87a3152aea68",
+      "hash": "d2ea348147e5942471f4e50cea40636a42a7fd1c01c80470f5fd92cf761614b5"
+    }
+  ],
+  "provenance": {
+    "title": "原创几何示意",
+    "type": "原创教学几何",
+    "notice": "不对应真实器官、尺寸、器械规格或治疗关系。",
+    "credit": "Intervention3D · 原创参数化教学示意",
+    "license": "",
+    "source": "",
+    "revision": "components-1",
+    "changes": "Independent educational display meshes, not spatially registered.",
+    "parts": [],
+    "components": [
+      {
+        "id": "design:custom",
+        "name": "原创几何示意",
+        "source": "Intervention3D",
+        "limits": "不对应真实器官、尺寸、器械规格或治疗关系。"
+      }
+    ],
+    "schematic": [
+      "原创几何示意"
+    ],
+    "refs": [],
+    "insets": []
+  },
+  "checksum": "3d1bdd6c619582364e943a8184112011b0f6ce225aea0a8329eeccadb6f0a4df"
+}

@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="stylesheet" href="./studio/beta.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8faf9">
+  <link rel="icon" href="./studio/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./studio/studio.css">
+  <link rel="stylesheet" href="./studio/author.css">
+  <link rel="stylesheet" data-plate-editor href="./studio/plate-editor.css">
+  <link rel="modulepreload" href="./studio/studio.js">
+  
+  <link rel="modulepreload" href="./three.module.js">
+  <script defer src="./studio/start.js"></script>
+  <link rel="stylesheet" href="./studio/discover.css">
+  <link rel="stylesheet" href="./studio/assembly.css">
+  <link rel="stylesheet" href="./studio/study.css">
+  <link rel="stylesheet" href="./studio/reference.css">
+  <title>Intervention3D 0.10 公测 · 介入医学绘图工作台</title>
+</head>
+<body class="at-start">
+<section id="start" aria-label="创作首页">
+ <aside class="start-nav">
+   <div class="wordmark"><img width="32" height="32" alt="" src="./studio/mark.svg"><strong>Intervention<span>3D</span></strong><small class="lab-channel">Beta</small></div>
+   <button id="newFigure" data-icon="plus" class="primary">新建插图</button>
+   <div class="start-links">
+    <button id="referenceHome" data-icon="cube">精细解剖</button>
+    <button id="workflowsHome" data-icon="panels">工作流</button>
+    <button id="asmHome" data-icon="layers">素材拼装</button>
+    <button id="myShelf" data-icon="cube">我的素材</button>
+    <button id="fromLibrary" data-icon="layers">素材库</button>
+    <button id="fromReferences" data-icon="book">参考资源</button>
+    <button id="fromFile" data-icon="upload">导入工程或配方</button>
+   </div>
+   <div class="recent-head"><span>最近编辑</span><i data-i="clock"></i></div>
+   <div id="recents"></div>
+   <div class="spacer"></div>
+   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.10</b><small id="storeInfo">仅保存在当前标签页</small></div></div>
+ </aside>
+ <main class="start-main">
+  <div class="mobile-brand"><img width="26" height="26" alt="" src="./studio/mark.svg"><b>Intervention<span>3D</span></b><div class="spacer"></div><button id="mobileShelf">我的素材</button><button id="mobileFile" data-icon="upload">导入</button></div>
+  <div class="start-inner">
+   <div class="intro">
+    <h1>今天想画<span>什么？</span></h1>
+    <p>选择解剖和器械，拼装一张可编辑的医学插图。</p>
+   </div>
+   <form id="launch">
+    <textarea id="brief" aria-label="描述想画的介入示意图" rows="2" maxlength="1000" placeholder="试试“打开肝内血管与胆道”，或者输入 @ 查找素材…"></textarea>
+    <div class="launch-tools">
+     <button id="findAssets" type="button" aria-label="查找素材和专业资源" title="查找资源 · @" data-icon="search"><span>素材与工具</span></button>
+     <label class="launch-mode"><i data-i="star"></i><select id="startEngine" aria-label="选择助手" disabled><option value="local">助手加载中</option></select></label>
+     <span class="tiny-rule"></span>
+     <label><i data-i="panels"></i><select id="layout" aria-label="成图布局"><option value="">自动布局</option><option value="single">单张插图</option><option value="pair">双图对照</option><option value="sequence">四步分镜</option></select></label>
+     <div class="spacer"></div>
+     <button id="launchBtn" type="submit" class="primary" disabled>开始创作<i data-i="arrow"></i></button>
+    </div>
+   </form>
+   <div class="start-note" id="startNote" role="status">正在载入图谱与绘图工具，首次打开请稍候…</div>
+   <div class="assembly-entry"><button id="referenceQuick" data-icon="cube">精细解剖</button><button id="asmOpen" data-icon="layers">素材拼装</button><button id="studyHome" data-icon="panels">主图与特写</button><button id="workflowQuick" data-icon="book">工作流</button></div>
+   <div class="case-example"><button type="button" id="betaHome">试用反馈</button><span>试试组合绘图</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
+   <button id="resume" hidden><i data-i="clock"></i><span></span><i data-i="arrow"></i></button>
+   <div class="template-head">
+    <h2>从模板开始</h2>
+    <div role="group" aria-label="模板分类" id="categories">
+     <button data-category="proc" aria-pressed="true">精选</button><button data-category="examples" aria-pressed="false">Agent 实例</button><button data-category="device" aria-pressed="false">器械</button><button data-category="atlas" aria-pressed="false">解剖</button>
+    </div>
+    <div class="spacer"></div>
+    <button id="seeAll">全部素材<i data-i="arrow"></i></button>
+   </div>
+   <div id="starters"><button class="starter" data-template="proc:hepatic"><span class="starter-art"><img alt="" src="./studio/art/proc-hepatic.webp"></span><span class="starter-copy"><strong>肝动脉栓塞</strong><i data-i="arrow"></i></span></button>
+<button class="starter" data-template="proc:cerebral"><span class="starter-art"><img alt="" src="./studio/art/proc-cerebral.webp"></span><span class="starter-copy"><strong>脑动脉瘤弹簧圈</strong><i data-i="arrow"></i></span></button>
+<button class="starter" data-template="proc:lung"><span class="starter-art"><img alt="" src="./studio/art/proc-lung.webp"></span><span class="starter-copy"><strong>肺结节热消融</strong><i data-i="arrow"></i></span></button>
+<button class="starter" data-template="proc:renal"><span class="starter-art"><img alt="" src="./studio/art/proc-renal.webp"></span><span class="starter-copy"><strong>肾动脉栓塞</strong><i data-i="arrow"></i></span></button>
+<button class="starter" data-template="proc:iliac"><span class="starter-art"><img alt="" src="./studio/art/proc-iliac.webp"></span><span class="starter-copy"><strong>髂动脉球囊与支架</strong><i data-i="arrow"></i></span></button>
+<button class="starter" data-template="seg:seg6"><span class="starter-art"><img alt="" src="./studio/art/seg-seg6.webp"></span><span class="starter-copy"><strong>门静脉与肝静脉 · 445</strong><i data-i="arrow"></i></span></button></div>
+   <footer class="start-credit">通用教学示意 · 非个体影像　<span>图谱改编自 BodyParts3D © DBCLS · CC BY-SA 2.1 JP　静脉改编自 Salvi 等 HVA-CT · CC BY-SA 4.0</span></footer>
+  </div>
+ </main>
+</section>
+<header class="bar">
+  <button id="startLink" title="返回创作首页" aria-label="返回创作首页" class="wordmark"><img width="32" height="32" alt="" src="./studio/mark.svg"><strong>Intervention<span>3D</span></strong></button>
+  <div class="bar-main">
+    <button id="browse" class="link-button" data-icon="library">素材库</button>
+    <span class="divider"></span>
+    <button id="scenePicker" class="plain"><span id="sceneName">介入三维工作台</span><i data-i="down"></i></button>
+    <button type="button" id="betaCanvas">反馈</button><span id="reviewState" class="review-state">草稿</span>
+    <div class="spacer"></div>
+    <div class="undo-group">
+      <button class="icon" id="undo" data-icon="undo" aria-label="撤销" title="撤销 Ctrl+Z" disabled></button>
+      <button class="icon" id="redo" data-icon="redo" aria-label="重做" title="重做 Ctrl+Shift+Z" disabled></button>
+    </div>
+    <button id="open" title="载入工程、拼装配方或本地网格" class="link-button" data-icon="file">载入</button>
+    <input type="file" id="file" accept=".json,.ir3d,.stl,.obj" multiple hidden>
+    <button id="plate" class="primary" data-icon="panels">排版出图</button>
+    <button id="export" class="secondary" data-icon="export" aria-controls="exportMenu" aria-expanded="false">导出<i data-i="down"></i></button>
+    <div id="exportMenu" class="popover" hidden>
+      <strong>导出当前场景</strong>
+      <button id="saveShelf" data-icon="layers">存入我的素材</button>
+      <button id="exportPlate" data-icon="panels">插图排版 <small>PNG / SVG</small></button>
+      <button data-action="project" data-icon="file">可编辑工程 <small>JSON</small></button>
+      <button data-action="recipe" data-icon="layers" hidden>拼装配方 <small>JSON</small></button>
+      <button data-action="glb" data-icon="cube">当前帧模型 <small>GLB</small></button>
+      <button data-action="stl" data-icon="cube">三角网格 <small>STL</small></button>
+      <button data-action="obj" data-icon="layers">分组网格 <small>OBJ</small></button>
+      <button data-action="audit" data-icon="check">几何质检 <small>JSON</small></button>
+      <button data-action="png" data-icon="image">高清示意图 <small>PNG</small></button>
+      <button data-action="figure" data-icon="panels">四帧分镜 <small>PNG</small></button>
+      <button data-action="movie" data-icon="video">录制动画 <small id="movieType">视频</small></button>
+      <button data-action="html" data-icon="globe">离线交互页 <small>HTML</small></button>
+      <button data-action="notes" data-icon="note">图注与来源 <small>TXT</small></button>
+      <p id="exportStatus">导出保留来源与审核状态。</p>
+    </div>
+  </div>
+</header>
+<main id="desk">
+  <aside class="left">
+    <div class="left-nav" role="tablist" aria-label="工作区">
+      <button role="tab" data-side="chat" aria-selected="true" data-icon="chat">助手</button>
+      <button role="tab" data-side="models" aria-selected="false" data-icon="library">素材</button>
+      <button role="tab" data-side="references" aria-selected="false" data-icon="book">资源</button>
+    </div>
+    <section id="chat" class="left-body">
+      <div class="chat-head"><b>绘图对话</b><button class="icon" id="newChat" title="清空对话" aria-label="清空对话" data-icon="newchat"></button></div>
+      <div id="transcript" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
+      <div id="prompts"></div>
+      <form id="composer">
+        <textarea id="prompt" maxlength="1000" rows="3" aria-label="描述场景" placeholder="告诉助手要改哪里，或描述一张新图…"></textarea>
+        <div class="compose-tools">
+          <button id="pickAsset" type="button" title="引用素材与工具" aria-label="引用素材与工具">@</button>
+          <span class="mode"><i data-i="bolt"></i><select aria-label="编辑引擎" id="engine"><option value="local" selected>浏览器本地指令</option></select></span>
+          <div class="spacer"></div>
+          <button class="primary icon" id="send" aria-label="发送" data-icon="up" type="submit" disabled></button>
+        </div>
+      </form>
+      <small class="privacy" id="privacy">本地解析 · 请勿输入个人或患者信息</small>
+    </section>
+    <section id="models" class="left-body" hidden>
+      <div class="search"><i data-i="search"></i><input type="search" id="modelSearch" autocomplete="off" placeholder="查找模型、器械或解剖结构" aria-label="搜索模型"></div>
+      <div class="filters" id="modelFilters"></div>
+      <div class="model-actions"><button id="assemble" data-icon="layers">组合图谱</button><button id="importMeshes" data-icon="file">导入网格</button></div>
+      <small class="asset-help">点名称替换主模型，用 ＋ 或拖到画布插入配图。</small>
+      <button id="studyEdit" data-icon="panels">主图与独立特写</button>
+      <button id="asmEdit" data-icon="layers">拼装或替换当前部件</button>
+      <div class="model-actions"><button id="boardPicker" data-icon="panels">三维对照</button><button id="designEdit" data-icon="cube">几何建模</button></div>
+      <div id="modelList" class="library-list"></div>
+    </section>
+    <section id="references" class="left-body" hidden>
+      <div class="search"><i data-i="search"></i><input id="refSearch" type="search" placeholder="搜工具、术式、PMID、数据集" aria-label="搜索资料"></div>
+      <div class="filters" id="refFilters"></div>
+      <div id="refList" class="library-list"></div>
+    </section>
+  </aside>
+  <section id="viewer" class="viewer" aria-label="三维编辑和播放">
+    <div class="drawbar" role="toolbar" aria-label="插图工具">
+     <button data-tool="select" data-icon="pointer" aria-pressed="true" title="选择图形，拖动画布旋转 3D 模型 · V">选择</button>
+     <button data-tool="text" data-icon="text" aria-pressed="false" title="在画布上点击添加文字 · T">文字</button>
+     <button data-tool="arrow" data-icon="drawArrow" aria-pressed="false" title="在画布上拖动绘制箭头 · A">箭头</button>
+     <button data-tool="ellipse" data-icon="circle" aria-pressed="false" title="拖动圈出需要强调的区域 · O">圈注</button>
+     <span class="tiny-rule"></span>
+     <button id="insertArt" data-icon="image" title="添加可移动的透明配图">配图</button>
+     <button id="pin" data-icon="pin" aria-label="添加标注" title="添加随模型旋转的位置标注" aria-pressed="false">锚点</button>
+    </div>
+    <div id="stage" class="stage">
+      <div class="stage-head">
+        <button class="stage-btn" id="hideLeft" aria-label="折叠助手" title="展开或隐藏助手" data-icon="left"></button>
+        <div class="viewport-id"><span id="kind">术式示意</span><b id="sceneCode"></b></div>
+        <div class="spacer"></div>
+        <button class="stage-btn" id="hideRight" data-icon="right" aria-label="折叠属性" title="展开或隐藏属性"></button>
+      </div>
+      <div class="view-tools" role="toolbar" aria-label="视图工具">
+        <button class="stage-btn" id="home" data-icon="fit" aria-label="复位视角" title="复位视角 · F"></button>
+        <button class="stage-btn" id="labels" data-icon="tag" aria-label="解剖标签" title="显示或隐藏标签 · L" aria-pressed="true"></button>
+
+        <button class="stage-btn" id="clip" data-icon="slice" aria-label="剖切" title="剖切模型" aria-pressed="false"></button>
+        <button class="stage-btn" id="sun" data-icon="sun" aria-label="切换背景" title="深色或浅色画布"></button>
+        <span></span>
+        <button class="stage-btn" id="full" data-icon="full" aria-label="全屏" title="全屏"></button>
+      </div>
+      <div id="paper">
+      <div id="viewport" tabindex="0" aria-label="三维画布，用方向键旋转，加减号缩放"></div>
+      <canvas id="callouts" aria-hidden="true"></canvas>
+      <div id="drawing"></div>
+      </div>
+      <div id="editBar" hidden>
+       <button id="objectText" data-icon="text" title="编辑文字">编辑</button>
+       <input id="objectColor" type="color" aria-label="图形颜色" title="图形颜色">
+       <button id="shrinkObject" data-icon="minus" aria-label="减小字号或线宽"></button>
+       <button id="growObject" data-icon="plus" aria-label="增大字号或线宽"></button>
+       <button id="frontObject" data-icon="layers" aria-label="将图形置顶" title="将图形置顶"></button>
+       <button id="copyObject" data-icon="copy" aria-label="复制图形"></button>
+       <button id="deleteObject" data-icon="trash" aria-label="删除图形"></button>
+       <button id="clearObject" data-icon="x" aria-label="取消选择"></button>
+      </div>
+      <div class="axis-box"><canvas id="axis" width="152" height="152" aria-hidden="true"></canvas><select id="direction" aria-label="标准视角"><option value="front">正视</option><option value="back">后视</option><option value="left">左视</option><option value="right">右视</option><option value="top">俯视</option><option value="free">自由</option></select></div>
+      <div class="fineprint"><span id="disclaimer">通用示意，非诊疗依据</span></div>
+      <div class="zoom"><button id="minus" data-icon="minus" aria-label="缩小"></button><button id="scale" title="恢复 100% 缩放">100%</button><button id="plus" data-icon="plus" aria-label="放大"></button></div>
+      <div class="clip-tools" id="clipControls" hidden>
+        <select id="plane" aria-label="剖切轴"><option>X</option><option>Y</option><option selected>Z</option></select>
+        <input id="cut" type="range" min="-3" max="3" step=".01" value="0" aria-label="剖切深度">
+        <button id="flip" class="stage-btn" aria-label="反转切面" data-icon="flip"></button>
+        <button id="unclip" class="stage-btn" aria-label="退出剖切" data-icon="x"></button>
+      </div>
+      <div class="center-message" id="loading">正在读取三维模型…</div>
+      <div id="toast" role="status" hidden></div>
+    </div>
+    <div class="playbar">
+      <button class="play" id="play" data-icon="play" aria-label="播放"></button>
+      <div class="timecode"><b id="time">00:00</b><span id="total"> / 00:12</span></div>
+      <div class="track"><input type="range" min="0" max="10000" step="1" value="10000" id="seek" aria-label="进度"><div id="ticks"></div></div>
+      <select id="speed" aria-label="倍速"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+      <button class="icon" id="loop" data-icon="loop" aria-label="循环播放" title="循环" aria-pressed="false"></button>
+    </div>
+    <div id="chapters"></div>
+  </section>
+  <aside class="right">
+    <div class="right-nav" role="tablist" aria-label="场景设置">
+      <button role="tab" data-tab="inspector" aria-selected="true">图层</button>
+      <button role="tab" data-tab="story" aria-selected="false">讲解</button>
+      <button role="tab" data-tab="audit" aria-selected="false">记录</button>
+    </div>
+    <div class="right-body" id="inspector">
+      <section class="block" id="objectPanel" hidden><div class="row"><h2>平面标注与配图</h2><small id="objectCount"></small></div><div id="objectList"></div></section>
+      <section class="block">
+        <div class="row"><h2>三维图层</h2><button id="showAll" class="text-btn">全部显示</button></div>
+        <div id="refLayerModes" hidden></div>
+        <div id="layers"></div>
+      </section>
+      <section class="block" id="props"><h2>模型参数</h2><div id="sliders"></div></section>
+      <section class="block" id="selection"></section>
+      <section class="block" id="annotations" hidden></section>
+    </div>
+    <div class="right-body" id="story" hidden></div>
+    <div class="right-body" id="audit" hidden></div>
+    <footer class="review"><div><span id="revision">v1</span><small id="autosave">本机草稿</small></div><button id="approve" data-icon="check">确认版本</button></footer>
+  </aside>
+  <nav class="mobile" aria-label="工作区切换"><button data-view="left" data-icon="chat">助手与素材</button><button data-view="main" data-icon="cube" aria-pressed="true">三维视图</button><button data-view="right" data-icon="tune">场景设置</button></nav>
+</main>
+<dialog id="textDialog"><form method="dialog"><h2>编辑画布文字</h2><p>文字固定在画面上。要随模型旋转，请使用锚点。</p><input id="figureText" maxlength="60" aria-label="画布文字" autocomplete="off" required><div class="row"><button value="cancel" formnovalidate>取消</button><button class="primary" value="save">完成</button></div></form></dialog>
+<dialog id="workflowBrowser" aria-labelledby="workflowTitle">
+ <header class="work-head"><div><h2 id="workflowTitle">工作流</h2><small id="workCount"></small></div><label id="workSearchBox"><i data-i="search"></i><input id="workSearch" type="search" autocomplete="off" aria-label="搜索配方、分镜或素材" placeholder="搜索配方、分镜或素材"></label><button id="workBack" hidden class="text-btn">返回列表</button><button id="workClose" class="icon" data-icon="x" aria-label="关闭工作流"></button></header>
+ <div id="workTabs" role="group" aria-label="工作流分类"></div><div id="workCards"></div>
+ <footer><span id="workFoot">打开后先预览，应用前保留原工程。</span><button id="workCapabilities" class="text-btn">查看可用工具</button></footer>
+</dialog>
+<dialog id="studyEditor" aria-labelledby="studyTitle">
+ <header class="work-head"><div><h2 id="studyTitle">主图与特写</h2><small>解剖主图采用标准坐标，右侧特写独立缩放。</small></div><button class="icon" id="studyClose" data-icon="x" aria-label="关闭主图与特写"></button></header>
+ <div id="studyPresets"></div>
+ <div class="study-body">
+  <section class="study-library">
+   <div class="study-tabs"><button data-study-tab="detail">特写组件</button><button data-study-tab="main">解剖部件</button><button id="studyClearPick" class="text-btn">取消替换</button></div>
+   <div class="asm-search"><i data-i="search"></i><input id="studyFilter" type="search" placeholder="输入名称、缩写或编号" aria-label="检索主图与特写素材"></div>
+   <small id="studyHint"></small><div id="studyAssets"></div>
+  </section>
+  <section class="study-stage">
+   <div id="studyPreview"><div class="study-legend">拖动主图旋转 · 拖动特写移位</div><button id="studyFront" data-icon="fit">复位视角</button></div>
+   <div class="study-selection-title"><b>当前组合</b><small id="studyTotal"></small><span class="spacer"></span><small>滑杆调整比例或不透明度</small></div>
+   <div id="studySelected"></div>
+  </section>
+ </div>
+ <footer><div id="studyStatus" role="status"></div><div><input type="file" id="studyFile" accept=".json" hidden><button id="studySave">存为预设</button><button id="studyImport">导入配方</button><button id="studyExport">保存配方</button><button id="studyApply" class="primary" disabled>应用到画布</button></div></footer>
+</dialog>
+<dialog id="assembly" aria-labelledby="asmTitle">
+ <header><div><h2 id="asmTitle">素材拼装台</h2><small>预览不会改动当前工程。应用后可整步撤销。</small></div><button id="asmClose" class="icon" aria-label="关闭拼装台" data-icon="x"></button></header>
+ <div class="asm-modes"><button data-mode="atlas">解剖图谱</button><button data-mode="board">器械与病理对照</button><div class="spacer"></div><button id="asmRestore">还原当前组合</button></div>
+ <div id="asmPresets"></div>
+ <div id="asmExtensions" hidden></div><small id="asmExternal" hidden role="status"></small>
+ <div class="asm-body">
+  <section class="asm-library"><div class="asm-search"><i data-i="search"></i><input id="asmQuery" aria-label="搜索可拼装素材" type="search" placeholder="搜索结构、器械或编号"></div><div id="asmPick"></div></section>
+  <section class="asm-paper"><div id="asmView" class="empty"><span class="asm-angle">拖动旋转 · 仅预览三维层</span><button id="asmReset" title="恢复初始视角" data-icon="rotate">复位</button></div><div class="asm-sub"><b>已选部件</b><small id="asmCount"></small><div class="spacer"></div><small id="asmHint"></small></div><div id="asmSlots"></div></section>
+ </div>
+ <footer><div id="asmStatus" role="status"></div><div class="asm-buttons"><input hidden type="file" accept=".json" id="asmFile"><button id="asmPin">存为预设</button><button id="asmImport">导入配方</button><button id="asmExport">保存配方</button><button id="asmApply" class="primary" disabled>应用到画布</button></div></footer>
+</dialog>
+<dialog id="asmNameDialog"><form method="dialog"><h2>保存素材预设</h2><p>记录所选素材及组合参数。完整画布请导出工程。预设保存在当前浏览器，可通过保存配方分享。</p><input id="asmName" required maxlength="36" placeholder="为这组素材命名" aria-label="预设名称"><div class="row"><button value="cancel" formnovalidate>取消</button><button id="asmNameSave" value="save" class="primary">保存</button></div></form></dialog>
+<dialog id="myAssets"><div class="row"><h2>我的素材 <small id="personalCount"></small></h2><button class="icon" id="personalClose" data-icon="x" aria-label="关闭个人素材"></button></div><p id="personalInfo"></p><div class="row"><input id="personalName" maxlength="64" aria-label="素材名称"><button class="primary" id="personalSave">保存当前场景</button></div><div id="personalItems"></div></dialog>
+<dialog id="discovery" aria-labelledby="catalogHeading">
+ <header><div><h2 id="catalogHeading">素材与工具</h2><small id="catalogTotals"></small></div><button id="globalClose" aria-label="关闭资源搜索" class="icon" data-icon="x"></button></header>
+ <div class="discovery-search"><i data-i="search"></i><input id="globalSearch" maxlength="120" type="search" aria-label="跨库检索" placeholder="输入术式、器械、解剖结构或工具名"></div>
+ <div id="globalExamples"></div><div id="globalKinds"></div><div id="globalStatus" role="status"></div>
+ <div id="assetFacts" hidden></div><div id="globalResults"></div><div id="boardTray" hidden></div>
+</dialog>
+<dialog id="designDialog"><h2>几何建模</h2><p>用球、椭球、曲线管、圆环、圆柱和方体组成原创示意。可从对话生成后继续编辑。仅接受几何数据，不执行脚本。</p><textarea id="designCode" aria-label="几何描述" rows="14" spellcheck="false" maxlength="18000"></textarea><p id="designError" role="alert"></p><div class="row"><button id="designCancel">返回</button><button id="designApply" class="primary">应用到三维画布</button></div></dialog>
+<dialog id="artDialog"><div class="row"><h2>插入配图</h2><button id="closeArt" class="icon" data-icon="x" aria-label="关闭配图库"></button></div><p>配图可以拖动和缩放，独立于三维视角。选择素材即可放入当前画布。</p><input id="artSearch" type="search" placeholder="搜索器械、术式或解剖结构" aria-label="搜索配图"><div id="artTabs"><button data-arts="all">全部</button><button data-arts="medical">医学插画</button><button data-arts="icons">医学图标</button><button data-arts="models">模型配图</button></div><div id="artList"></div></dialog>
+<dialog id="mixDialog"><form method="dialog"><h2>组合标准解剖图谱</h2><p>部件采用同一套空间坐标。勾选后可以在图层里逐个调整颜色和透明度。</p><input id="mixSearch" type="search" placeholder="输入部件名或 FMA 编号" aria-label="查找图谱部件"><div id="mixParts"></div><div class="row"><button value="cancel">取消</button><button class="primary" id="buildMix" value="build">组合</button></div></form></dialog>
+<dialog id="importDialog"><form method="dialog"><h2>导入本地教学网格</h2><p>请选择有使用权、无患者身份信息的 STL 或 OBJ。一次最多 8 个文件、20 MiB、35 万个三角面。采用 Y 轴向上，同批部件保持相对位置。</p><p>文件仅在浏览器内解析。刷新后需重新导入，离开前可导出 GLB 或离线交互页。</p><p id="notebookLink" hidden></p><div class="row"><button value="cancel">取消</button><button class="primary" value="choose">选择文件</button></div></form></dialog>
+<input id="meshes" type="file" accept=".stl,.obj" multiple hidden>
+<dialog id="pinDialog"><form method="dialog"><h2>添加位置标注</h2><p>标注会保存在工程中，并随模型旋转。请勿填写个人信息。</p><input id="noteText" required maxlength="28" autocomplete="off" placeholder="输入简短名称"><div class="row"><button value="cancel" formnovalidate>取消</button><button class="primary" value="save">添加标注</button></div></form></dialog>
+<dialog id="reviewDialog"><form method="dialog"><h2>确认示意版本</h2><p id="reviewInfo"></p><label>审核备注（选填）<textarea id="reviewNote" rows="3" maxlength="250" placeholder="记录需要说明的简化或限制"></textarea></label><div class="row"><button value="cancel">返回</button><button class="primary" value="save">确认本版</button></div></form></dialog>
+<dialog id="renderDialog"><h2>正在录制动画</h2><p>请保持当前页面在前台，完成后将自动下载。</p><progress value="0" max="1" id="renderProgress"></progress><div class="row"><button id="cancelRender">停止录制</button></div></dialog>
+<script type="module" src="./studio/studio.js"></script>
+</body></html>

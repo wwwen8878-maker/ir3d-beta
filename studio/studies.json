@@ -1,0 +1,8 @@
+[
+ {"id":"hepatic-detail","title":"肝脏与栓塞材料","kind":"study","parts":["FMA7197","FMA14771","FMA50737"],"alphas":{"FMA7197":0.42},"models":["device:dev-microcatheter","device:dev-microspheres"]},
+ {"id":"renal-detail","title":"肾门血管与导管","kind":"study","parts":["FMA7204","FMA14752","FMA14335"],"alphas":{"FMA7204":0.48},"models":["device:dev-microcatheter","device:dev-coil"]},
+ {"id":"splenic-detail","title":"脾脏与器械特写","kind":"study","parts":["FMA7196","FMA14773","FMA14331"],"alphas":{"FMA7196":0.48},"models":["kit:vascular-plug","device:dev-coil"]},
+ {"id":"lung-detail","title":"肺叶与消融器械","kind":"study","parts":["FMA7333","FMA7383","FMA7337","FMA7370","FMA7371","FMA7394","FMA7409"],"alphas":{"FMA7333":0.34,"FMA7383":0.34,"FMA7337":0.34,"FMA7370":0.34,"FMA7371":0.34},"models":["device:dev-ablation","kit:microwave-probe","kit:cryo-probe"]},
+ {"id":"iliac-detail","title":"髂动脉与支架","kind":"study","parts":["FMA14765","FMA14766","FMA18806","FMA18807","FMA18809","FMA18810"],"models":["device:dev-balloon","device:dev-stent"]},
+ {"id":"cervical-detail","title":"颈部血管与通路组件","kind":"study","parts":["FMA3941","FMA4058","FMA4754","FMA4762"],"models":["kit:access-port","kit:dialysis-catheter"]}
+]
