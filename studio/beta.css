@@ -11,3 +11,9 @@
 #betaCanvas{margin-left:6px}#betaHome{order:5;margin-left:4px;vertical-align:middle;background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:3px}
 #startNote{line-height:1.7;height:auto;min-height:20px}
 @media(max-width:650px){#betaCanvas{padding:5px 6px;margin-left:0;font-size:11px}#betaHome{margin:0 0 0 6px}#startNote{font-size:11px;padding:0;text-align:center}.case-example{gap:4px}.bar-main #reviewState{display:none}}
+.invite-dialog input{border:1px solid #c6dcd6;border-radius:8px;font:15px/1.6 monospace;min-width:0;width:100%;padding:10px;color:#163831}
+#inviteClose{font-size:22px;color:#356459;padding:5px 9px}
+#inviteSubmit{padding:10px 16px;white-space:nowrap;flex:none}
+#inviteNotice{font-size:12px;color:#526c66}
+.invite-dialog p{line-height:1.7}
+#engine option[value="xmapi"],#startEngine option[value="xmapi"]{color:#066d5d}

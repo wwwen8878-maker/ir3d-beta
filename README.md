@@ -11,3 +11,5 @@ Use synthetic teaching material only. Keep the original attributions when sharin
 - [Three.js license](THREE-LICENSE.txt) and [mp4-muxer license](studio/vendor/mp4-muxer-LICENSE.txt).
 
 No additional license is granted for original code or illustrations.
+
+Local editing is the default. Invited users may select GPT-6.3 Astra. The invitation gateway receives the prompt and allowlisted display parameters. Do not enter any patient information.
