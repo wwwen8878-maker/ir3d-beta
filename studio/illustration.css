@@ -5,6 +5,11 @@
  .plate-paper-host{container-type:size}
  .plate-paper-host .plate-paper{width:min(100cqw,calc(100cqh * 3200/2160));height:auto}
 }
+.family-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0 12px}
+.family-tools button,.family-tools select{padding:6px 8px;border-radius:6px;background:#e9f5f2;color:#12685e;font-size:12px;border:1px solid #cee5e1}
+.family-tools small{width:100%;line-height:1.6;color:#536a76}
+.family-tools label{display:flex;align-items:center;gap:5px;font-size:12px}
+.family-tools input{accent-color:#087d72}
 .start-nav{min-width:0;padding-inline:14px;overflow-x:hidden;scrollbar-width:thin}
 .start-nav .wordmark{width:100%;gap:6px;padding-inline:2px;white-space:nowrap}
 .start-nav .wordmark strong{font-size:clamp(15px,1.27vw,19px);letter-spacing:-.55px}
