@@ -1,0 +1,87 @@
+/* Layout shared by the hosted Lab and the desktop client. */
+.recent-head #clearDrafts{font-size:11px;padding:3px 4px;color:#536b71}
+.recent-head #clearDrafts:hover{color:#ad3e32;background:#fff3ef}
+@media(min-width:621px){
+ .plate-paper-host{container-type:size}
+ .plate-paper-host .plate-paper{width:min(100cqw,calc(100cqh * 3200/2160));height:auto}
+}
+.start-nav{min-width:0;padding-inline:14px;overflow-x:hidden;scrollbar-width:thin}
+.start-nav .wordmark{width:100%;gap:6px;padding-inline:2px;white-space:nowrap}
+.start-nav .wordmark strong{font-size:clamp(15px,1.27vw,19px);letter-spacing:-.55px}
+.start-nav .wordmark img{width:clamp(24px,2.15vw,32px);height:auto}
+.start-nav .wordmark .lab-channel{display:inline-flex;flex:none;font-size:10px;padding:2px 4px}
+.start-links,#recents,.recent-item,.place>div{min-width:0;max-width:100%}
+.start-links,#recents{grid-template-columns:minmax(0,1fr)}
+#recents{overflow-x:hidden}
+#recents .hint,.intro p,.start-note,.privacy,.fineprint,#refList p,#refList a,.reference,.hint,#story p,.message p{line-break:strict;text-wrap:pretty;word-break:normal}
+#refList .reference a{display:block;overflow-wrap:break-word;text-wrap:balance}
+#refList .reference a svg{display:inline-block;vertical-align:middle;margin-left:4px;width:12px;height:12px}
+#refList .reference p{overflow-wrap:break-word;text-wrap:pretty}
+#refList .reference h3{line-height:1.55;text-wrap:balance}
+#refList .ver{overflow-wrap:anywhere}
+#composer .compose-tools{gap:6px}
+#composer .mode{min-width:0;max-width:calc(100% - 80px)}
+#composer .mode select,#launch .launch-mode select{width:auto;field-sizing:content;max-width:100%;min-width:0;padding-right:2px}
+#composer .mode select{font-size:12px}
+#composer #send,#composer #pickAsset{flex-shrink:0}
+#composer #pickAsset{padding-inline:5px}
+#composer .privacy,.privacy{padding-inline:8px;text-wrap:balance}
+#inspector,#story,#audit{scroll-padding:12px 0 30px;padding-bottom:18px;overscroll-behavior:contain;scrollbar-gutter:stable}
+#inspector>.block,#story>.block,#audit>.block{flex:0 0 auto;min-width:0;padding-inline:14px}
+#inspector #layers{scroll-padding:6px 0 12px;padding-bottom:6px}
+#inspector:has(#refLayerModes:not([hidden])) #layers{max-height:min(33dvh,335px)}
+#refLayerModes .ref-modes{display:flex;gap:3px;flex-wrap:nowrap;margin:7px 0 10px}
+#refLayerModes .ref-modes button{padding:5px 4px;min-width:0;flex:1 0 auto;font-size:11px;letter-spacing:0}
+#refLayerModes .ref-origin{font-size:10.5px;line-height:1.6}
+#desk>.right{min-height:0;overflow:hidden}
+.review{position:static;z-index:auto;background:white;flex:0 0 auto;min-height:54px;height:auto;padding:8px 13px;gap:5px}
+#approve{padding:7px 9px}
+#autosave{font-size:10.5px;white-space:normal;line-height:1.45}
+#layers .layer-title{overflow:hidden;text-overflow:ellipsis}
+#timelineToggle[aria-expanded=true]{background:#e2f1ed;color:var(--blue)}
+.stage.still .viewport-id{font-size:11px}
+.stage.still #paper{width:min(calc(100cqw - 92px),calc((100cqh - 84px)*4/3))}
+.stage.still .stage-head{top:5px}
+.stage.still .zoom,.stage.still .axis-box{bottom:5px}
+.stage.still .fineprint{bottom:13px}
+@media(min-width:961px) and (max-height:780px){
+ :root{--head:50px}
+ .drawbar,.left-nav,.right-nav{height:41px}
+ .drawbar button{padding:5px 8px}
+ .stage.still #paper{width:min(calc(100cqw - 88px),calc((100cqh - 78px)*4/3))}
+ .stage.still .axis-box canvas{width:28px;height:28px}
+ .stage.still .axis-box{bottom:5px}
+ .stage.still .zoom button{height:25px}
+ .playbar{height:40px}
+ #chapters{min-height:38px;padding-block:3px}
+ #prompts button{padding:5px 8px}
+ #composer{padding:9px 10px}
+ #prompt{min-height:43px}
+}
+@media(min-width:961px) and (max-width:1160px){
+ .start-nav{padding-inline:11px}
+ #composer .mode svg{display:none}
+ #composer{margin-inline:9px;padding-inline:8px}
+ #inspector>.block{padding-inline:10px}
+}
+@media(max-width:960px){
+ .stage.still #paper{width:min(calc(100cqw - 22px),calc((100cqh - 140px)*4/3))}
+ .stage.still .axis-box,.stage.still .zoom{bottom:10px}
+ .stage.still .fineprint{bottom:18px}
+ .stage.still .view-tools{bottom:52px}
+ .stage.still .stage-head{top:8px}
+ .review{padding-bottom:max(9px,env(safe-area-inset-bottom))}
+}
+@media(max-width:560px){
+ #launch .launch-mode svg{display:none}
+ #launch .launch-mode select{max-width:123px}
+ #launch .launch-tools{gap:6px}
+ .stage.still .view-tools{gap:2px}
+ .stage.still .fineprint{bottom:18px;font-size:9px}
+}
+@media(max-width:960px) and (max-height:540px){
+ .stage.still #paper{width:min(calc(100cqw - 96px),calc((100cqh - 24px)*4/3))}
+ .stage.still .view-tools{bottom:auto;right:6px;top:50%;transform:translateY(-50%);flex-direction:column;gap:0}
+ .stage.still .view-tools .stage-btn{height:24px}
+ .stage.still .fineprint{display:none}
+}
