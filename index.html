@@ -52,7 +52,8 @@
     <p>选择解剖和器械，拼装一张可编辑的医学插图。</p>
    </div>
    <form id="launch">
-    <textarea id="brief" aria-label="描述想画的介入示意图" rows="2" maxlength="1000" placeholder="试试“打开肝内血管与胆道”，或者输入 @ 查找素材…"></textarea>
+    <textarea id="brief" aria-label="描述想画的介入示意图" rows="2" aria-describedby="briefCount" data-limit="1000" placeholder="试试“打开肝内血管与胆道”，或者输入 @ 查找素材…"></textarea>
+    <span id="briefCount" role="status" aria-live="polite">0 / 1000</span>
     <div class="launch-tools">
      <button id="findAssets" type="button" aria-label="查找素材和专业资源" title="查找资源 · @" data-icon="search"><span>素材与工具</span></button>
      <label class="launch-mode"><i data-i="star"></i><select id="startEngine" aria-label="选择助手" disabled><option value="local">助手加载中</option></select></label>
@@ -64,7 +65,7 @@
    </form>
    <div class="start-note" id="startNote" role="status">正在载入图谱与绘图工具，首次打开请稍候…</div>
    <div class="assembly-entry"><button id="referenceQuick" data-icon="cube">精细解剖</button><button id="asmOpen" data-icon="layers">素材拼装</button><button id="studyHome" data-icon="panels">主图与特写</button><button id="workflowQuick" data-icon="book">工作流</button></div>
-   <div class="case-example"><button type="button" id="betaHome">试用反馈</button><button type="button" id="volumeReview" data-icon="slice">影像对照</button><button id="caseStarter" type="button" data-icon="layers">病例讨论</button><span>公开样本</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
+   <div class="case-example"><button type="button" id="betaHome">试用反馈</button><button type="button" id="volumeReview" data-icon="slice">影像对照</button><button id="caseStarter" type="button" data-icon="layers">病例讨论</button><span>公开样本</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" title="直接打开所选公开样本，不发送需求框内容" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
    <button id="resume" hidden><i data-i="clock"></i><span></span><i data-i="arrow"></i></button>
    <div class="template-head">
     <h2>从模板开始</h2>

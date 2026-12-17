@@ -35,6 +35,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 #launch{position:relative;border:1px solid #c2d9d1;background:white;border-radius:19px;padding:19px 20px 14px;box-shadow:0 10px 32px #14584d0b,0 2px 6px #093e3506;max-width:802px;margin:auto}
 #launch:focus-within{border-color:#6aad9b;box-shadow:0 0 0 3px #08786e0a,0 10px 32px #14584d0c}
 #brief{width:100%;resize:none;outline:0;padding:1px 2px;line-height:1.72;font-size:16px;min-height:64px;max-height:165px}
+#briefCount{display:block;text-align:right;font-size:12px;line-height:16px;color:#5e736e;font-variant-numeric:tabular-nums}
+#briefCount[data-over=true]{color:#aa3b21;font-weight:600}
 #brief::placeholder{color:#82938e}
 .launch-tools,.launch-tools label,.template-head,#categories,.mobile-brand{display:flex;align-items:center}
 .launch-tools{gap:13px;margin-top:7px}
