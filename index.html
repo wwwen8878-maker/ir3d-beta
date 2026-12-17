@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="./studio/reference.css">
   <link rel="stylesheet" href="./studio/illustration.css">
   <link rel="stylesheet" href="./studio/case-panel.css">
-  <title>Intervention3D 0.11 公测 · 介入医学绘图工作台</title>
+  <title>Intervention3D 0.12 公测 · 介入医学绘图工作台</title>
 </head>
 <body class="at-start">
 <section id="start" aria-label="创作首页">
@@ -41,7 +41,7 @@
    <div class="recent-head"><span>最近编辑</span><button id="clearDrafts" hidden title="清除此浏览器中的工程草稿">清除草稿</button></div>
    <div id="recents"></div>
    <div class="spacer"></div>
-   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.11</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
+   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.12</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
  </aside>
  <main class="start-main">
   <div class="mobile-brand"><img width="26" height="26" alt="" src="./studio/mark.svg"><b>Intervention<span>3D</span></b><div class="spacer"></div><button id="mobileShelf">我的素材</button><button id="mobileFile" data-icon="upload">导入</button></div>
@@ -96,7 +96,7 @@
       <button class="icon" id="redo" data-icon="redo" aria-label="重做" title="重做 Ctrl+Shift+Z" disabled></button>
     </div>
     <button id="open" title="载入工程、拼装配方或本地网格" class="link-button" data-icon="file">载入</button>
-    <input type="file" id="file" accept=".json,.ir3d,.stl,.obj" multiple hidden>
+    <input type="file" id="file" accept=".json,.ir3d,.stl,.obj,.nii,.nii.gz" multiple hidden>
     <button id="plate" class="primary" data-icon="panels">排版出图</button>
     <button id="export" class="secondary" data-icon="export" aria-controls="exportMenu" aria-expanded="false">导出<i data-i="down"></i></button>
     <div id="exportMenu" class="popover" hidden>
@@ -144,7 +144,7 @@
     <section id="models" class="left-body" hidden>
       <div class="search"><i data-i="search"></i><input type="search" id="modelSearch" autocomplete="off" placeholder="查找模型、器械或解剖结构" aria-label="搜索模型"></div>
       <div class="filters" id="modelFilters"></div>
-      <div class="model-actions"><button id="assemble" data-icon="layers">组合图谱</button><button id="importMeshes" data-icon="file">导入网格</button></div>
+      <div class="model-actions"><button id="assemble" data-icon="layers">组合图谱</button><button id="importMeshes" data-icon="file">网格与标签</button></div>
       <small class="asset-help">点名称替换主模型，用 ＋ 或拖到画布插入配图。</small>
       <button id="studyEdit" data-icon="panels">主图与独立特写</button>
       <button id="asmEdit" data-icon="layers">拼装或替换当前部件</button>
@@ -290,8 +290,8 @@
 <dialog id="designDialog"><h2>几何建模</h2><p>用球、椭球、曲线管、圆环、圆柱和方体组成原创示意。可从对话生成后继续编辑。仅接受几何数据，不执行脚本。</p><textarea id="designCode" aria-label="几何描述" rows="14" spellcheck="false" maxlength="18000"></textarea><p id="designError" role="alert"></p><div class="row"><button id="designCancel">返回</button><button id="designApply" class="primary">应用到三维画布</button></div></dialog>
 <dialog id="artDialog"><div class="row"><h2>插入配图</h2><button id="closeArt" class="icon" data-icon="x" aria-label="关闭配图库"></button></div><p>配图可以拖动和缩放，独立于三维视角。选择素材即可放入当前画布。</p><input id="artSearch" type="search" placeholder="搜索器械、术式或解剖结构" aria-label="搜索配图"><div id="artTabs"><button data-arts="all">全部</button><button data-arts="medical">医学插画</button><button data-arts="icons">医学图标</button><button data-arts="models">模型配图</button></div><div id="artList"></div></dialog>
 <dialog id="mixDialog"><form method="dialog"><h2>组合标准解剖图谱</h2><p>部件采用同一套空间坐标。勾选后可以在图层里逐个调整颜色和透明度。</p><input id="mixSearch" type="search" placeholder="输入部件名或 FMA 编号" aria-label="查找图谱部件"><div id="mixParts"></div><div class="row"><button value="cancel">取消</button><button class="primary" id="buildMix" value="build">组合</button></div></form></dialog>
-<dialog id="importDialog"><form method="dialog"><h2>导入本地教学网格</h2><p>请选择有使用权、无患者身份信息的 STL 或 OBJ。一次最多 8 个文件、20 MiB、35 万个三角面。普通网格按 Y 轴向上显示。Colab 导出的 STL 请与 scene.packet.json 一起选择，以核对文件并转换方向。</p><p>文件仅在浏览器内解析。刷新后需重新导入，离开前可导出 GLB 或离线交互页。</p><p id="notebookLink" hidden></p><div class="row"><button value="cancel">取消</button><button class="primary" value="choose">选择文件</button></div></form></dialog>
-<input id="meshes" type="file" accept=".stl,.obj,.json" multiple hidden>
+<dialog id="importDialog"><form method="dialog"><h2>导入教学网格或分割标签</h2><p>可选择单份 NIfTI-1 整数标签图（.nii / .nii.gz），再指定标签含义。请勿选择原始灰度影像或真实病例。</p><p>请选择有使用权、无患者身份信息的 STL 或 OBJ。一次最多 8 个文件、20 MiB、35 万个三角面。普通网格按 Y 轴向上显示。Colab 导出的 STL 请与 scene.packet.json 一起选择，以核对文件并转换方向。</p><p>文件仅在浏览器内解析。刷新后需重新导入，离开前可导出 GLB 或离线交互页。</p><p id="notebookLink" hidden></p><div class="row"><button value="cancel">取消</button><button class="primary" value="choose">选择文件</button></div></form></dialog>
+<input id="meshes" type="file" accept=".stl,.obj,.json,.nii,.nii.gz" multiple hidden>
 <dialog id="pinDialog"><form method="dialog"><h2>添加位置标注</h2><p>标注会保存在工程中，并随模型旋转。请勿填写个人信息。</p><input id="noteText" required maxlength="28" autocomplete="off" placeholder="输入简短名称"><div class="row"><button value="cancel" formnovalidate>取消</button><button class="primary" value="save">添加标注</button></div></form></dialog>
 <dialog id="reviewDialog"><form method="dialog"><h2>确认示意版本</h2><p id="reviewInfo"></p><label>审核备注（选填）<textarea id="reviewNote" rows="3" maxlength="250" placeholder="记录需要说明的简化或限制"></textarea></label><div class="row"><button value="cancel">返回</button><button class="primary" value="save">确认本版</button></div></form></dialog>
 <dialog id="renderDialog"><h2>正在录制动画</h2><p>请保持当前页面在前台，完成后将自动下载。</p><progress value="0" max="1" id="renderProgress"></progress><div class="row"><button id="cancelRender">停止录制</button></div></dialog>
