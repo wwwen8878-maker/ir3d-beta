@@ -22,7 +22,8 @@
   <link rel="stylesheet" href="./studio/reference.css">
   <link rel="stylesheet" href="./studio/illustration.css">
   <link rel="stylesheet" href="./studio/case-panel.css">
-  <title>Intervention3D 0.12 公测 · 介入医学绘图工作台</title>
+  <link rel="stylesheet" href="./studio/volume-review.css">
+  <title>Intervention3D 0.13 公测 · 介入医学绘图工作台</title>
 </head>
 <body class="at-start">
 <section id="start" aria-label="创作首页">
@@ -41,7 +42,7 @@
    <div class="recent-head"><span>最近编辑</span><button id="clearDrafts" hidden title="清除此浏览器中的工程草稿">清除草稿</button></div>
    <div id="recents"></div>
    <div class="spacer"></div>
-   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.12</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
+   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.13</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
  </aside>
  <main class="start-main">
   <div class="mobile-brand"><img width="26" height="26" alt="" src="./studio/mark.svg"><b>Intervention<span>3D</span></b><div class="spacer"></div><button id="mobileShelf">我的素材</button><button id="mobileFile" data-icon="upload">导入</button></div>
@@ -63,7 +64,7 @@
    </form>
    <div class="start-note" id="startNote" role="status">正在载入图谱与绘图工具，首次打开请稍候…</div>
    <div class="assembly-entry"><button id="referenceQuick" data-icon="cube">精细解剖</button><button id="asmOpen" data-icon="layers">素材拼装</button><button id="studyHome" data-icon="panels">主图与特写</button><button id="workflowQuick" data-icon="book">工作流</button></div>
-   <div class="case-example"><button type="button" id="betaHome">试用反馈</button><button id="caseStarter" type="button" data-icon="layers">病例讨论</button><span>公开样本</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
+   <div class="case-example"><button type="button" id="betaHome">试用反馈</button><button type="button" id="volumeReview" data-icon="slice">影像对照</button><button id="caseStarter" type="button" data-icon="layers">病例讨论</button><span>公开样本</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
    <button id="resume" hidden><i data-i="clock"></i><span></span><i data-i="arrow"></i></button>
    <div class="template-head">
     <h2>从模板开始</h2>
@@ -244,6 +245,22 @@
   </aside>
   <nav class="mobile" aria-label="工作区切换"><button data-view="left" data-icon="chat">助手与素材</button><button data-view="main" data-icon="cube" aria-pressed="true">三维视图</button><button data-view="right" data-icon="tune">场景设置</button></nav>
 </main>
+<dialog id="scanDialog" aria-labelledby="scanHeading">
+ <header><div><h2 id="scanHeading">影像与三维对照</h2><small id="scanSub">教学预览 · 仅在当前设备处理</small></div><div class="spacer"></div><button id="scanReset" hidden>更换数据</button><button id="scanClose" aria-label="关闭影像对照">×</button></header>
+ <section id="scanSetup">
+  <h3>从一组已分割的教学影像开始</h3>
+  <p>使用同次、同空间的三维 NIfTI-1 文件。灰阶影像可选，标签图必选。不会自动分割或配准，请勿载入可识别身份的资料。</p>
+  <div class="scan-files"><label>分割标签图 · 必选<input id="scanLabels" type="file" accept=".nii,.nii.gz"></label><label>同空间灰阶影像 · 可选<input id="scanImage" type="file" accept=".nii,.nii.gz"></label></div>
+  <div class="scan-actions"><button id="scanExample">试用合成样例</button><button id="scanRead" class="primary">检查文件</button></div>
+  <div id="scanMap"></div>
+ </section>
+ <div id="scanWork" hidden>
+  <aside><h3>结构图层</h3><div id="scanList"></div><p id="scanInfo"></p><p>单击三维表面或任一切片定位。拖动旋转，滚轮缩放或翻层。</p><button id="scanCenter">重置视角</button></aside>
+  <section id="scanScene"><div class="scan-title">三维模型 <span id="scanPosition"></span></div><div id="scanHost"></div></section>
+  <section id="scanSlices"></section>
+ </div>
+ <footer><p role="status" id="scanStatus"></p><button id="scanSave" hidden>保存对照 PNG</button><button id="scanEdit" class="primary" hidden>进入绘图</button></footer>
+</dialog>
 <dialog id="caseDialog" aria-labelledby="caseHeading"><header><h2 id="caseHeading"></h2><button id="caseClose" aria-label="关闭" type="button">×</button></header><div id="caseContent"></div><div id="caseError" role="alert"></div></dialog>
 <dialog id="textDialog"><form method="dialog"><h2>编辑画布文字</h2><p>文字固定在画面上。要随模型旋转，请使用锚点。</p><input id="figureText" maxlength="60" aria-label="画布文字" autocomplete="off" required><div class="row"><button value="cancel" formnovalidate>取消</button><button class="primary" value="save">完成</button></div></form></dialog>
 <dialog id="workflowBrowser" aria-labelledby="workflowTitle">
