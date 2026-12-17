@@ -48,6 +48,11 @@
 #scanProgress::-webkit-progress-value{background:#62e8df}
 #scanList>small{display:block}#scanList>input[type=range]{display:block}
 #scanDialog .scan-phantom{background:linear-gradient(115deg,#12303f,#0d2533);border:1px solid #2c5061;border-radius:12px;padding:16px 18px;margin-bottom:21px}
+#scanDialog .scan-phantom small{display:block;margin-top:9px}
+#scanDialog .scan-phantom a{color:#72e4d7}
+#scanCompare{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;padding:6px 3px;background:#091b27}
+#scanDialog #scanCompare button{min-height:28px;padding:4px 10px;font-size:12px}
+#scanDialog #scanCompare button[aria-pressed=true]{color:#8cf9df;border-color:#408d89;background:#154240}
 #scanForm{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 #scanDialog #scanText{flex:1;min-width:140px;font:inherit;background:#081923;border:1px solid #41636f;color:#e3f4fa;border-radius:7px;padding:8px 12px}
 #scanDialog .scan-window{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}

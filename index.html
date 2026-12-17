@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="./studio/illustration.css">
   <link rel="stylesheet" href="./studio/case-panel.css">
   <link rel="stylesheet" href="./studio/volume-review.css">
-  <title>Intervention3D 0.14 公测 · 介入医学绘图工作台</title>
+  <title>Intervention3D 0.15 公测 · 介入医学绘图工作台</title>
 </head>
 <body class="at-start">
 <section id="start" aria-label="创作首页">
@@ -42,7 +42,7 @@
    <div class="recent-head"><span>最近编辑</span><button id="clearDrafts" hidden title="清除此浏览器中的工程草稿">清除草稿</button></div>
    <div id="recents"></div>
    <div class="spacer"></div>
-   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.14</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
+   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.15</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
  </aside>
  <main class="start-main">
   <div class="mobile-brand"><img width="26" height="26" alt="" src="./studio/mark.svg"><b>Intervention<span>3D</span></b><div class="spacer"></div><button id="mobileShelf">我的素材</button><button id="mobileFile" data-icon="upload">导入</button></div>
@@ -250,9 +250,10 @@
  <header><div><h2 id="scanHeading">影像与三维对照</h2><small id="scanSub">教学预览 · 仅在当前设备处理</small></div><div class="spacer"></div><button id="scanReset" hidden>更换数据</button><button id="scanClose" aria-label="关闭影像对照">×</button></header>
  <section id="scanSetup">
   <div class="scan-phantom">
-   <h3>模拟肺结节扫描</h3>
-   <p>输入一个虚构结节的肺叶和直径，在本机生成双肺教学体模。不会生成患者的真实 CT。</p>
-   <form id="scanForm"><input id="scanText" aria-label="虚构肺结节描述" value="右肺下叶 18 mm 结节" autocomplete="off"><button class="primary" id="scanMake">生成扫描示意</button></form>
+   <h3>肺结节扫描示意</h3>
+   <p>选择底图，输入一个虚构结节的肺叶和直径。公开 CT 模式在原有肺叶内添加模拟结节，位置为教学预设。</p>
+   <form id="scanForm"><select id="scanSource" aria-label="胸部底图"><option value="ct">公开胸部 CT · 1.5 mm</option><option value="synthetic">纯合成体模 · 5 mm</option></select><input id="scanText" aria-label="虚构肺结节描述" value="右肺下叶 18 mm 结节" autocomplete="off"><button class="primary" id="scanMake">生成扫描示意</button></form>
+   <small>公开底图约 9 MB · Jakob Wasserthal / University Hospital Basel · <a href="https://doi.org/10.5281/zenodo.8367088" target="_blank" rel="noopener noreferrer">TotalSegmentator s0871</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · 裁剪与重绘</small>
   </div>
   <h3>导入已有的教学影像</h3>
   <p>使用同次、同空间的三维 NIfTI-1 文件。灰阶影像可选，标签图必选。不会自动分割或配准，请勿载入可识别身份的资料。</p>
@@ -265,6 +266,7 @@
   <section id="scanScene">
    <div class="scan-title"><div id="scanModes"><button id="scanMesh" aria-pressed="true">分割表面</button><button id="scanRay" aria-pressed="false">灰阶体绘制</button></div><span id="scanPosition"></span></div>
    <div id="scanHost"></div>
+   <div id="scanCompare" hidden><button id="scanOriginal">查看原始底图</button><button id="scanVessels" aria-pressed="false">突出肺内分支</button></div>
    <div id="scanTransport">
     <div class="scan-meter"><span id="scanPhase"></span><span id="scanSpacing"></span></div>
     <progress id="scanProgress" max="1" value="0" aria-label="扫层进度"></progress>
