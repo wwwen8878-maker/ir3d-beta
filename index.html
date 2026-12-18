@@ -66,7 +66,8 @@
      <button id="launchBtn" type="submit" class="primary" disabled>开始创作<i data-i="arrow"></i></button>
     </div>
    </form>
-   <div class="start-note" id="startNote" role="status">正在载入图谱与绘图工具，首次打开请稍候…</div>
+   <div class="start-note" id="startNote" role="status">介入超级智能体 · GPT-6.3 Astra · 本机影像计算</div>
+   <div id="superAgentStatus" class="super-agent-status" aria-live="polite"><span class="status-pulse"></span><b>介入超级智能体</b><span>正在连接 Astra 与本机影像工具…</span></div>
    <div class="assembly-entry"><button id="referenceQuick" data-icon="cube">精细解剖</button><button id="asmOpen" data-icon="layers">素材拼装</button><button id="studyHome" data-icon="panels">主图与特写</button><button id="workflowQuick" data-icon="book">工作流</button></div>
    <div class="case-example"><button type="button" id="betaHome">试用反馈</button><button type="button" id="volumeReview" data-icon="slice">影像对照</button><button id="caseStarter" type="button" data-icon="layers">病例讨论</button><span>公开样本</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" title="直接打开所选公开样本，不发送需求框内容" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
    <button id="resume" hidden><i data-i="clock"></i><span></span><i data-i="arrow"></i></button>
@@ -140,7 +141,7 @@
       <button role="tab" data-side="references" aria-selected="false" data-icon="book">资源</button>
     </div>
     <section id="chat" class="left-body">
-      <div class="chat-head"><b>绘图对话</b><button class="icon" id="newChat" title="清空对话" aria-label="清空对话" data-icon="newchat"></button></div>
+      <div class="chat-head"><div class="assistant-heading"><b>介入超级智能体</b><small id="agentContext">当前场景 · 等待指令</small></div><button class="icon" id="newChat" title="清空对话" aria-label="清空对话" data-icon="newchat"></button></div>
       <div id="transcript" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
       <div id="prompts"></div>
       <form id="composer">
@@ -157,6 +158,7 @@
       </form>
       <small class="privacy" id="caseLocal" hidden>病例讨论 · 仅本机处理 · 仅用虚构描述</small>
       <small class="privacy" id="privacy">本地解析 · 请勿输入个人或患者信息</small>
+      <div id="agentRuntime" class="agent-runtime" aria-live="polite"><span>本机影像与三维计算</span><b>准备中</b></div>
     </section>
     <section id="models" class="left-body" hidden>
       <div class="search"><i data-i="search"></i><input type="search" id="modelSearch" autocomplete="off" placeholder="查找模型、器械或解剖结构" aria-label="搜索模型"></div>
