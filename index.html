@@ -55,7 +55,9 @@
    <form id="launch">
     <textarea id="brief" aria-label="描述想画的介入示意图" rows="2" aria-describedby="briefCount" data-limit="1000" placeholder="试试“打开肝内血管与胆道”，或者输入 @ 查找素材…"></textarea>
     <span id="briefCount" role="status" aria-live="polite">0 / 1000</span>
+    <div id="homeImages" hidden aria-live="polite"></div>
     <div class="launch-tools">
+     <button id="homeAttach" type="button" class="icon attach-btn" aria-label="添加本地文件或照片" title="添加本地文件或照片" data-icon="plus"></button>
      <button id="findAssets" type="button" aria-label="查找素材和专业资源" title="查找资源 · @" data-icon="search"><span>素材与工具</span></button>
      <label class="launch-mode"><i data-i="star"></i><select id="startEngine" aria-label="选择助手" disabled><option value="local">助手加载中</option></select></label>
      <span class="tiny-rule"></span>
@@ -138,7 +140,7 @@
         <div id="attachments" class="attachments" aria-live="polite" hidden></div>
         <div class="compose-tools">
           <button id="attach" class="icon attach-btn" type="button" aria-label="添加本地文件或照片" title="添加本地文件或照片">＋</button>
-          <input id="attachFile" type="file" hidden multiple accept="image/*,.dcm,.dicom,.nii,.nii.gz,.stl,.obj,.json,.ir3d">
+          <input id="attachFile" type="file" hidden multiple accept="image/jpeg,image/png,image/webp,.dcm,.dicom,.nii,.nii.gz,.stl,.obj,.json,.ir3d">
           <button id="pickAsset" type="button" title="引用素材与工具" aria-label="引用素材与工具">@</button>
           <span class="mode"><i data-i="bolt"></i><select aria-label="编辑引擎" id="engine"><option value="local" selected>本地指令</option><option value="xmapi">GPT-6.3 Astra</option></select></span>
           <div class="spacer"></div>

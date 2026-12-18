@@ -271,3 +271,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
 .start-nav .wordmark .lab-channel{font-size:10px;letter-spacing:.03em;padding:2px 5px;background:#e3eee9;color:#226657;border-radius:4px;font-weight:600}
 @media(max-width:1210px){.start-nav .wordmark .lab-channel{display:none}}
+#homeImages,#attachments{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-block:6px;max-height:132px;overflow:auto}
+#homeImages small,#attachments small{width:100%;font-size:11px;color:#526764}
+.attachment-chip img{width:48px;height:48px;object-fit:contain}
+.attachment-chip .attachment-remove{height:30px;width:26px}
+#launch .launch-tools{flex-wrap:wrap}
+#composer .compose-tools .mode{min-width:0}
+#composer .mode select{min-width:0;max-width:100%}
