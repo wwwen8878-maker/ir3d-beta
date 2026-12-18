@@ -710,12 +710,13 @@
   {
     "id": "biliary-drainage",
     "title": "经皮胆道引流沟通",
-    "status": "仅分镜",
+    "status": "可播放",
     "terms": [
       "biliary drainage",
       "胆道引流",
       "胆管引流",
       "PTBD",
+      "PTCD",
       "liver",
       "gallbladder",
       "猪尾引流管",
@@ -727,7 +728,7 @@
       "kit:drainage-bag",
       "kit:biliary-stent"
     ],
-    "scope": "仅文字分镜，肝脏和胆囊为背景，现有组件未组成胆管树或个体胆道通路。",
+    "scope": "另有胆道外引流局部动画。拼装配方中的胆道和器械独立展示，未计算入路。",
     "references": [
       "ref-biliary"
     ],
@@ -793,7 +794,7 @@
   {
     "id": "tips-overview",
     "title": "TIPS 空间关系示意",
-    "status": "仅分镜",
+    "status": "可播放",
     "terms": [
       "tips overview",
       "TIPS",
@@ -811,7 +812,7 @@
       "device:dev-microcatheter",
       "kit:access-sheath"
     ],
-    "scope": "仅文字分镜，通用支架不是专用覆膜分流支架；这些图谱部件未构建门肝静脉分流通道。",
+    "scope": "另有局部分流动画。拼装配方里的通用支架不是专用覆膜分流支架；配方内各组件独立展示，未在图谱上建立通道。",
     "references": [
       "ref-tips"
     ],
@@ -903,7 +904,7 @@
   {
     "id": "ivc-filter",
     "title": "下腔静脉滤器示意",
-    "status": "仅分镜",
+    "status": "可播放",
     "terms": [
       "ivc filter",
       "下腔滤器",
@@ -922,7 +923,7 @@
       "kit:retrieval-snare",
       "kit:thrombus"
     ],
-    "scope": "仅文字分镜，滤器、回收圈套和血栓为独立组件，未确定放置位置或模拟过滤效果。",
+    "scope": "另有下腔静脉滤器局部动画。拼装配方中的滤器与血栓独立展示，不模拟过滤效果。",
     "references": [
       "ref-venacavafilter"
     ],

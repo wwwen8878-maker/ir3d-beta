@@ -268,6 +268,34 @@ dialog progress{width:100%}
  .library-item img{width:76px;height:60px}
  #toast{position:fixed;bottom:80px;z-index:20}
 }
+
+/* 0.17 public-beta polish. Keep the canvas dominant, make controls calmer on
+   touch devices, and respect users who prefer reduced motion. */
+:root{color-scheme:light}
+@media (prefers-reduced-motion: reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+button,.library-item,.layer,.starter,.case-example button{touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6f9cff;outline-offset:2px}
+.bar{box-shadow:0 1px 0 #dbe2ec,0 4px 18px #1f37600a}
+.stage{box-shadow:inset 0 1px 0 #ffffff0a}
+.stage-head,.view-tools,.clip-tools,.zoom{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#composer{transition:box-shadow .18s ease,border-color .18s ease}
+#prompt{min-height:44px}
+@media(max-width:960px){
+ body{overflow:auto;min-height:100dvh}
+ .bar{position:sticky;top:0}
+ .viewer{min-height:0}
+ .stage{min-height:58dvh}
+ .mobile{position:sticky;bottom:0;background:#fcfdff;z-index:12}
+}
+@media(max-width:560px){
+ .stage{min-height:54dvh}
+ .stage-head .viewport-id{font-size:11px}
+ .stage-head .viewport-id b{display:none}
+ .fineprint{max-width:72vw;overflow:hidden;text-overflow:ellipsis}
+ #chapters button{min-height:42px}
+}
 @media(max-height:550px){
  .view-tools{top:40px;gap:0}.view-tools button{height:27px}
  #chapters{display:none}

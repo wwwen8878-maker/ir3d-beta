@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://side-the-designer-phrase.trycloudflare.com; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
   <link rel="stylesheet" href="./studio/beta.css">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f8faf9">
@@ -137,7 +137,7 @@
         <textarea id="prompt" maxlength="1000" rows="3" aria-label="描述场景" placeholder="告诉助手要改哪里，或描述一张新图…"></textarea>
         <div class="compose-tools">
           <button id="pickAsset" type="button" title="引用素材与工具" aria-label="引用素材与工具">@</button>
-          <span class="mode"><i data-i="bolt"></i><select aria-label="编辑引擎" id="engine"><option value="local" selected>本地指令</option><option value="xmapi">GPT-6.3 Astra</option></select></span>
+          <span class="mode"><i data-i="bolt"></i><select aria-label="编辑引擎" id="engine"><option value="local" selected>浏览器本地指令</option></select></span>
           <div class="spacer"></div>
           <button class="primary icon" id="send" aria-label="发送" data-icon="up" type="submit" disabled></button>
         </div>

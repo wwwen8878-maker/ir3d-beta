@@ -843,32 +843,32 @@
     "stages": [
       {
         "t": 0,
-        "title": "结构识别",
-        "visual_action": "显示肝脏与胆道区域",
+        "title": "胆管分支",
+        "visual_action": "胆管分支 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 0.35,
-        "title": "路径与器械",
-        "visual_action": "显示穿刺方向",
+        "title": "引流管",
+        "visual_action": "引流管 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 0.7,
-        "title": "目标关系",
-        "visual_action": "导管到达目标",
+        "title": "连接收集袋",
+        "visual_action": "连接收集袋 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 1,
-        "title": "结果对照",
-        "visual_action": "保留导管标签",
+        "title": "外引流示意",
+        "visual_action": "外引流示意 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
@@ -878,8 +878,8 @@
       "ref-biliary"
     ],
     "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
-    "access_status": "仅分镜",
-    "model": null
+    "access_status": "可播放",
+    "model": "kit:ptcd-drain"
   },
   {
     "id": "nephrostomy",
@@ -933,32 +933,32 @@
     "stages": [
       {
         "t": 0,
-        "title": "结构识别",
-        "visual_action": "显示肝静脉和门静脉区",
+        "title": "两条静脉",
+        "visual_action": "两条静脉 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 0.35,
-        "title": "路径与器械",
-        "visual_action": "显示穿刺路径",
+        "title": "分流通道",
+        "visual_action": "分流通道 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 0.7,
-        "title": "目标关系",
-        "visual_action": "显示通道位置",
+        "title": "覆膜支架",
+        "visual_action": "覆膜支架 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 1,
-        "title": "结果对照",
-        "visual_action": "显示支架概念形态",
+        "title": "通道关系",
+        "visual_action": "通道关系 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
@@ -968,8 +968,8 @@
       "ref-tips"
     ],
     "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
-    "access_status": "仅分镜",
-    "model": null
+    "access_status": "可播放",
+    "model": "kit:tips-shunt"
   },
   {
     "id": "portal-intervention",
@@ -1068,32 +1068,32 @@
     "stages": [
       {
         "t": 0,
-        "title": "结构识别",
-        "visual_action": "显示下腔静脉",
+        "title": "下腔静脉",
+        "visual_action": "下腔静脉 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 0.35,
-        "title": "路径与器械",
-        "visual_action": "滤器收拢态",
+        "title": "滤器展开",
+        "visual_action": "滤器展开 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 0.7,
-        "title": "目标关系",
-        "visual_action": "滤器定位",
+        "title": "血栓示意",
+        "visual_action": "血栓示意 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
       },
       {
         "t": 1,
-        "title": "结果对照",
-        "visual_action": "保留滤器结构",
+        "title": "滤器关系",
+        "visual_action": "滤器关系 · 局部教学示意",
         "tool_refs": [
           "lookup_sources"
         ]
@@ -1103,8 +1103,8 @@
       "ref-venacavafilter"
     ],
     "limits": "归一化流程动画只表达空间关系和视觉变化，不提供治疗选择、器械规格、剂量、压力、时间或疗效判断。",
-    "access_status": "仅分镜",
-    "model": null
+    "access_status": "可播放",
+    "model": "kit:ivc-filter-scene"
   },
   {
     "id": "venography",

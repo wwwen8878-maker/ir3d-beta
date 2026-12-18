@@ -1257,5 +1257,208 @@
       "edit-display",
       "export-current-frame"
     ]
+  },
+  {
+    "id": "tips-shunt",
+    "name": "TIPS 分流与覆膜支架",
+    "category": "venous",
+    "aliases": [
+      "TIPS",
+      "covered shunt",
+      "门体分流",
+      "覆膜分流支架"
+    ],
+    "description": "门静脉、肝静脉与覆膜支架的局部关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/tips-shunt",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "两条静脉",
+        "body": "门静脉、肝静脉与覆膜支架的局部关系。"
+      },
+      {
+        "t": 0.45,
+        "title": "分流通道",
+        "body": "门静脉、肝静脉与覆膜支架的局部关系。"
+      },
+      {
+        "t": 0.72,
+        "title": "覆膜支架",
+        "body": "门静脉、肝静脉与覆膜支架的局部关系。"
+      },
+      {
+        "t": 1,
+        "title": "通道关系",
+        "body": "门静脉、肝静脉与覆膜支架的局部关系。"
+      }
+    ]
+  },
+  {
+    "id": "ivc-filter-scene",
+    "name": "下腔静脉滤器与血栓",
+    "category": "venous",
+    "aliases": [
+      "IVC filter",
+      "腔静脉滤器",
+      "下腔静脉滤器"
+    ],
+    "description": "静脉、滤器支脚和血栓关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/ivc-filter-scene",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "下腔静脉",
+        "body": "静脉、滤器支脚和血栓关系。"
+      },
+      {
+        "t": 0.45,
+        "title": "滤器展开",
+        "body": "静脉、滤器支脚和血栓关系。"
+      },
+      {
+        "t": 0.72,
+        "title": "血栓示意",
+        "body": "静脉、滤器支脚和血栓关系。"
+      },
+      {
+        "t": 1,
+        "title": "滤器关系",
+        "body": "静脉、滤器支脚和血栓关系。"
+      }
+    ]
+  },
+  {
+    "id": "ptcd-drain",
+    "name": "PTCD 胆道外引流",
+    "category": "drainage",
+    "aliases": [
+      "PTCD",
+      "PTBD",
+      "external biliary drainage",
+      "胆道外引流管"
+    ],
+    "description": "胆道分支、引流管与收集袋的连接关系。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/ptcd-drain",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "胆管分支",
+        "body": "胆道分支、引流管与收集袋的连接关系。"
+      },
+      {
+        "t": 0.45,
+        "title": "引流管",
+        "body": "胆道分支、引流管与收集袋的连接关系。"
+      },
+      {
+        "t": 0.72,
+        "title": "连接收集袋",
+        "body": "胆道分支、引流管与收集袋的连接关系。"
+      },
+      {
+        "t": 1,
+        "title": "外引流示意",
+        "body": "胆道分支、引流管与收集袋的连接关系。"
+      }
+    ]
+  },
+  {
+    "id": "seed-needle",
+    "name": "I-125 粒子植入针",
+    "category": "access",
+    "aliases": [
+      "I-125",
+      "seed needle",
+      "粒子植入针",
+      "碘125"
+    ],
+    "description": "粒子和针管的独立剖示，不提供粒子布局或剂量。",
+    "limits": "原创归一化教学几何，未经临床验证，不对应真实器械规格或个体影像。",
+    "variant": "0 标准示意，1 结构或外观变体。未实现结构变体的组件保持相同几何。",
+    "animated": true,
+    "source": "original:Intervention3D/kit/seed-needle",
+    "creator": "Intervention3D",
+    "license": "Original project asset; rights reserved",
+    "license_url": "",
+    "rights": "Original project-generated illustration geometry. No distribution license asserted.",
+    "source_class": "original_procedural",
+    "units": "normalized",
+    "review_status": "unreviewed_teaching_schematic",
+    "capabilities": [
+      "render",
+      "edit-display",
+      "export-current-frame",
+      "animate"
+    ],
+    "stages": [
+      {
+        "t": 0,
+        "title": "针管",
+        "body": "粒子和针管的独立剖示，不提供粒子布局或剂量。"
+      },
+      {
+        "t": 0.45,
+        "title": "内芯",
+        "body": "粒子和针管的独立剖示，不提供粒子布局或剂量。"
+      },
+      {
+        "t": 0.72,
+        "title": "粒子",
+        "body": "粒子和针管的独立剖示，不提供粒子布局或剂量。"
+      },
+      {
+        "t": 1,
+        "title": "整体示意",
+        "body": "粒子和针管的独立剖示，不提供粒子布局或剂量。"
+      }
+    ]
   }
 ]

@@ -1,7 +1,7 @@
 [
   {"terms":["TACE","transarterial chemoembolization","经动脉化疗栓塞","肝动脉化疗栓塞"],"models":["proc:hepatic","device:dev-microcatheter","device:dev-microspheres","hepatic-tace"],"note":"相关三维素材为通用肝动脉栓塞示意，没有模拟化疗药物、剂量或疗效。"},
   {"terms":["TAE","transarterial embolization","肝动脉栓塞","动脉栓塞"],"models":["proc:hepatic","device:dev-microcatheter","device:dev-microspheres"],"note":"通用栓塞教学素材，具体场景需核对器官与器械。"},
-  {"terms":["TIPS","transjugular intrahepatic portosystemic shunt","经颈静脉肝内门体分流术","门体分流"],"models":["ref-tips","wf-tips-overview"],"note":"现有内容为参考与文字分镜，尚无可直接播放的完整 TIPS 三维场景。"},
+  {"terms":["TIPS","transjugular intrahepatic portosystemic shunt","经颈静脉肝内门体分流术","门体分流"],"models":["kit:tips-shunt","ref-tips","wf-tips-overview"],"note":"可播放门静脉与肝静脉之间的局部分流示意，无个体配准或血流计算。"},
   {"terms":["RFA","radiofrequency ablation","射频消融"],"models":["proc:lung","device:dev-ablation"],"note":"肺结节与射频电极为通用概念性示意，不推断真实热场。"},
   {"terms":["MWA","microwave ablation","微波消融","微波天线"],"models":["kit:microwave-probe"],"note":"已提供原创微波探针示意组件，没有计算真实电磁场或消融边界。"},
   {"terms":["DSA","digital subtraction angiography","数字减影血管造影"],"models":["ref-angiocath","wf-hepatic-angiography","wf-venography"],"note":"相关内容为造影概念与分镜，未实现真实减影影像重建。"},
