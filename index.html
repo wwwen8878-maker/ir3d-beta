@@ -23,7 +23,8 @@
   <link rel="stylesheet" href="./studio/illustration.css">
   <link rel="stylesheet" href="./studio/case-panel.css">
   <link rel="stylesheet" href="./studio/volume-review.css">
-  <title>Intervention3D 0.16 公测 · 介入医学绘图工作台</title>
+  <link rel="stylesheet" href="./studio/research-plate.css">
+  <title>Intervention3D 0.17 公测 · 介入医学绘图工作台</title>
 </head>
 <body class="at-start">
 <section id="start" aria-label="创作首页">
@@ -42,7 +43,7 @@
    <div class="recent-head"><span>最近编辑</span><button id="clearDrafts" hidden title="清除此浏览器中的工程草稿">清除草稿</button></div>
    <div id="recents"></div>
    <div class="spacer"></div>
-   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.16</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
+   <div class="place"><i data-i="cube"></i><div><b id="placeName">公测版 · 0.17</b><small id="storeInfo">草稿保存在此浏览器</small></div></div>
  </aside>
  <main class="start-main">
   <div class="mobile-brand"><img width="26" height="26" alt="" src="./studio/mark.svg"><b>Intervention<span>3D</span></b><div class="spacer"></div><button id="mobileShelf">我的素材</button><button id="mobileFile" data-icon="upload">导入</button></div>
@@ -104,6 +105,7 @@
     <div id="exportMenu" class="popover" hidden>
       <strong>导出当前场景</strong>
       <button id="saveShelf" data-icon="layers">存入我的素材</button>
+      <button id="researchExport" data-icon="panels">科研图版与影像对照 <small>TIFF / PNG</small></button>
       <button id="exportPlate" data-icon="panels">插图排版 <small>PNG / SVG</small></button>
       <button data-action="project" data-icon="file">可编辑工程 <small>JSON</small></button>
       <button data-action="recipe" data-icon="layers" hidden>拼装配方 <small>JSON</small></button>
@@ -255,7 +257,10 @@
    <form id="scanForm"><select id="scanSource" aria-label="胸部底图"><option value="ct">公开胸部 CT · 1.5 mm</option><option value="synthetic">纯合成体模 · 5 mm</option></select><input id="scanText" aria-label="虚构肺结节描述" value="右肺下叶 18 mm 结节" autocomplete="off"><button class="primary" id="scanMake">生成扫描示意</button></form>
    <small>公开底图约 9 MB · Jakob Wasserthal / University Hospital Basel · <a href="https://doi.org/10.5281/zenodo.8367088" target="_blank" rel="noopener noreferrer">TotalSegmentator s0871</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · 裁剪与重绘</small>
   </div>
-  <h3>导入已有的教学影像</h3>
+  <h3>CT / CTA 序列 · 本机预览</h3>
+  <p>选择同一序列全部已脱敏的普通 CT 切片，需未压缩、等间距、正交。最多 3200 万体素。请先核对烧录信息和完整性。仅生成体绘制与三平面，不做自动分割。</p>
+  <div class="scan-actions scan-files"><input id="scanDicom" type="file" accept=".dcm,.dicom,application/dicom" multiple aria-label="选择同一 CT 序列"><button id="scanDicomRead">读取 DICOM 序列</button></div>
+  <h3>导入已分割的 NIfTI 教学影像</h3>
   <p>使用同次、同空间的三维 NIfTI-1 文件。灰阶影像可选，标签图必选。不会自动分割或配准，请勿载入可识别身份的资料。</p>
   <div class="scan-files"><label>分割标签图 · 必选<input id="scanLabels" type="file" accept=".nii,.nii.gz"></label><label>同空间灰阶影像 · 可选<input id="scanImage" type="file" accept=".nii,.nii.gz"></label></div>
   <div class="scan-actions"><button id="scanExample">试用合成样例</button><button id="scanRead" class="primary">检查文件</button></div>
