@@ -68,6 +68,14 @@ summary{font-size:12px;cursor:pointer;color:var(--muted);padding-block:5px}
 #prompts button:hover{background:var(--select);color:var(--blue)}
 #prompts svg{width:14px;color:#617793}
 #composer{margin:0 14px;border:1px solid #cdd6e2;border-radius:13px;box-shadow:0 2px 5px #19396708;background:#fefeff;padding:12px 11px 9px}
+#attachments{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 3px}
+.attachment-chip{display:inline-flex;align-items:center;gap:6px;max-width:220px;padding:4px 6px 4px 4px;border:1px solid #d8e1ee;border-radius:8px;background:#f4f7fb;color:#51627a;font-size:11px}
+.attachment-chip img{width:28px;height:28px;object-fit:cover;border-radius:5px;background:#e7edf5}
+.attachment-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.attachment-remove{width:20px;height:20px;padding:0;border-radius:50%;color:#6d7b8e;font-size:15px}
+.attachment-remove:hover{background:#e4ebf5;color:#1d4fbd}
+.attach-btn{font-size:24px;line-height:1;font-weight:350;width:34px;height:34px;padding:0;color:#52627a}
+.attach-btn:hover{color:var(--blue);background:var(--select)}
 #composer:focus-within{border-color:#7199f4;box-shadow:0 0 0 3px #275efa12}
 #prompt{outline:none;width:100%;resize:none;font-size:14px;line-height:1.55;padding:0 1px}
 ::placeholder{color:#7d8998}
