@@ -278,3 +278,25 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 #launch .launch-tools{flex-wrap:wrap}
 #composer .compose-tools .mode{min-width:0}
 #composer .mode select{min-width:0;max-width:100%}
+.start-main .start-inner{padding-top:clamp(24px,4vh,58px)}
+.start-inner .intro{margin-bottom:18px}
+.case-gallery{margin:24px auto 0}
+.case-gallery h2{font-size:18px;margin-bottom:12px}
+.case-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.case-tiles button{display:block;text-align:left;padding:0;border:1px solid #dce6e3;border-radius:13px;overflow:hidden;background:white;white-space:normal}
+.case-tiles button:hover{border-color:#62a99b;box-shadow:0 4px 14px #163e350f}
+.case-tiles img{width:100%;aspect-ratio:2.12;object-fit:cover;background:#f1f5f6}
+.case-tiles span{display:grid;padding:11px 14px 14px;gap:4px;position:relative}
+.case-tiles small{color:#12685e;font-size:12px}
+.case-tiles strong{font-size:16px;font-weight:620}
+.case-tiles em{color:#566964;font-style:normal;font-size:13px}
+.case-tiles span:after{content:'↗';position:absolute;top:10px;right:14px;color:#347669;font-size:16px}
+@media(max-width:760px){
+ .case-tiles{grid-template-columns:1fr;gap:10px}
+ .case-tiles button{display:grid;grid-template-columns:32% 1fr;align-items:center}
+ .case-tiles img{height:100%;aspect-ratio:auto}
+ .case-tiles span{padding:10px;gap:3px}
+ .case-tiles strong{font-size:15px}
+ .case-tiles span:after{display:none}
+ .case-tiles em{font-size:12px}
+}

@@ -802,24 +802,24 @@
       "liver",
       "右颈内静脉",
       "inferior vena cava",
-      "编织网状支架",
+      "TIPS 分流与覆膜支架",
       "弯头微导管剖示",
       "血管鞘与扩张芯",
       "atlas:FMA7197",
       "atlas:FMA4754",
       "atlas:FMA10951",
-      "device:dev-stent",
+      "kit:tips-shunt",
       "device:dev-microcatheter",
       "kit:access-sheath"
     ],
-    "scope": "另有局部分流动画。拼装配方里的通用支架不是专用覆膜分流支架；配方内各组件独立展示，未在图谱上建立通道。",
+    "scope": "另有局部分流动画。覆膜分流支架为教学示意。配方内各组件独立展示，未在图谱上建立通道。",
     "references": [
       "ref-tips"
     ],
     "recipe": {
       "kind": "study",
       "models": [
-        "device:dev-stent",
+        "kit:tips-shunt",
         "device:dev-microcatheter",
         "kit:access-sheath"
       ],
