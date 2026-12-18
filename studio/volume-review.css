@@ -61,6 +61,8 @@
 #scanDialog input{accent-color:#58d1bb}
 #scanDialog input[type=range]{appearance:auto;border:0;padding:0;height:17px;width:100%;margin:3px 0;background:transparent;min-width:50px}
 #scanWork #scanCenter{width:100%}
+#scanQualityLabel{display:block;font-size:12px;color:#abc5ce}
+#scanDialog #scanQuality{width:100%;margin:5px 0;max-width:200px}
 #scanScene,.scan-plane{display:flex;flex-direction:column}
 .scan-title{justify-content:space-between;color:#d2e8ed;font-size:13px;padding:9px 13px;gap:3px}
 .scan-title span{color:var(--mint);font-variant-numeric:tabular-nums;font-size:12px}
