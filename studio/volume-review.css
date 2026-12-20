@@ -24,6 +24,15 @@
 #scanMap h3{margin-top:20px;font-size:15px;color:var(--mint)}
 #scanStatus{flex:1;min-width:160px;overflow-wrap:anywhere}
 #scanStatus[data-error=true]{color:#ffbc8e}
+.scan-pipeline{flex:none;border-bottom:1px solid #273e4d;background:#102532;color:#bad3dc;padding:6px 21px;font-size:12px;max-height:210px;overflow:auto}
+#scanDialog .scan-pipeline summary{font-size:12px;color:#8ee3d2;padding:2px 0;cursor:pointer}
+.scan-pipeline ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 15px;padding:7px 0 4px;margin:0}
+.scan-pipeline li{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;min-width:0;font-size:11px}
+.scan-pipeline li b{margin-left:auto;color:#80d7bf;font-weight:500}
+.scan-pipeline li small{flex-basis:100%;font-size:10px;color:#7b9aa7}
+.scan-pipeline li[data-status=pending]{opacity:.55}.scan-pipeline li[data-status=running] b{color:#f7dc97}
+.scan-pipeline[data-status=failed] summary,.scan-pipeline li[data-status=failed] b{color:#ffbc8e}
+@media(max-width:640px){.scan-pipeline{padding-inline:14px;max-height:170px}.scan-pipeline ol{grid-template-columns:1fr 1fr}}
 #scanWork{display:grid;grid-template-columns:190px minmax(0,1.3fr) minmax(0,1fr);min-height:0;flex:1;background:#07131c;gap:10px;padding:12px}
 #scanWork>*{min-width:0;min-height:0}
 #scanWork aside,#scanScene,.scan-plane{background:#101f2a;border:1px solid var(--line);border-radius:11px;overflow:hidden}
@@ -88,3 +97,8 @@
 #scanList .scan-measure strong{color:#8feee3;font-size:13px}
 #scanList .scan-measure p{color:#d7eef0;font-size:12px;margin:0;overflow-wrap:anywhere}
 #scanList .scan-measure button{grid-column:auto;grid-row:auto;min-height:28px;padding:4px 7px;font-size:12px}
+#scanList .scan-vessel-path{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-top:10px}
+.scan-vessel-path strong,.scan-vessel-path small,.scan-vessel-path select,.scan-vessel-path p{grid-column:1/-1;min-width:0}
+#scanList .scan-vessel-path strong{font-size:13px;color:#ffc5ed}
+#scanList .scan-vessel-path p{font-size:12px;margin:0}
+#scanList .scan-vessel-path button{grid-column:auto;grid-row:auto;font-size:11px;white-space:normal;padding:5px}

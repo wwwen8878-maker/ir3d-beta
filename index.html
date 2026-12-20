@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="./studio/case-panel.css">
   <link rel="stylesheet" href="./studio/volume-review.css">
   <link rel="stylesheet" href="./studio/research-plate.css">
+  <link rel="stylesheet" href="./studio/scene-review.css">
   <title>Intervention3D 0.17 公测 · 介入医学绘图工作台</title>
 </head>
 <body class="at-start">
@@ -49,8 +50,8 @@
   <div class="mobile-brand"><img width="26" height="26" alt="" src="./studio/mark.svg"><b>Intervention<span>3D</span></b><div class="spacer"></div><button id="mobileShelf">我的素材</button><button id="mobileFile" data-icon="upload">导入</button></div>
   <div class="start-inner">
    <div class="intro">
-    <h1>今天想画<span>什么？</span></h1>
-    <p>选择解剖和器械，拼装一张可编辑的医学插图。</p>
+    <h1>今天要讨论<span>什么？</span></h1>
+    <p>描述一个教学病例，或打开影像，逐步核对病灶、器械和方案。</p>
    </div>
    <form id="launch">
     <textarea id="brief" aria-label="描述想画的介入示意图" rows="2" aria-describedby="briefCount" data-limit="1000" placeholder="试试“打开肝内血管与胆道”，或者输入 @ 查找素材…"></textarea>
@@ -67,7 +68,7 @@
     </div>
    </form>
    <div class="start-note" id="startNote" role="status">介入超级智能体 · GPT-6.3 Astra · 本机影像计算</div>
-   <div id="superAgentStatus" class="super-agent-status" aria-live="polite"><span class="status-pulse"></span><b>介入超级智能体</b><span>正在连接 Astra 与本机影像工具…</span></div>
+   <div id="superAgentStatus" class="super-agent-status" aria-live="polite"><span class="status-pulse"></span><span id="runtimeNote">正在准备工作台…</span><button id="checkWorkflow" type="button" hidden>检查工作流</button></div>
    <div class="assembly-entry"><button id="referenceQuick" data-icon="cube">精细解剖</button><button id="asmOpen" data-icon="layers">素材拼装</button><button id="studyHome" data-icon="panels">主图与特写</button><button id="workflowQuick" data-icon="book">工作流</button></div>
    <div class="case-example"><button type="button" id="betaHome">试用反馈</button><button type="button" id="volumeReview" data-icon="slice">影像对照</button><button id="caseStarter" type="button" data-icon="layers">病例讨论</button><span>公开样本</span><select id="caseSample" aria-label="选择公开样本"><option value="369">样本 369</option><option value="445">样本 445</option></select><button id="caseExample" title="直接打开所选公开样本，不发送需求框内容" type="button" data-icon="layers">肝脏、双静脉与肿瘤</button></div>
    <button id="resume" hidden><i data-i="clock"></i><span></span><i data-i="arrow"></i></button>
@@ -103,7 +104,7 @@
     <button id="browse" class="link-button" data-icon="library">素材库</button>
     <span class="divider"></span>
     <button id="scenePicker" class="plain"><span id="sceneName">介入三维工作台</span><i data-i="down"></i></button>
-    <button type="button" id="betaCanvas">反馈</button><span id="reviewState" class="review-state">草稿</span>
+    <button type="button" id="betaCanvas">反馈</button><button id="reviewState" type="button" class="review-state" title="核对当前版本、方案差异和来源">草稿</button>
     <div class="spacer"></div>
     <div class="undo-group">
       <button class="icon" id="undo" data-icon="undo" aria-label="撤销" title="撤销 Ctrl+Z" disabled></button>
@@ -116,7 +117,7 @@
     <div id="exportMenu" class="popover" hidden>
       <strong>导出当前场景</strong>
       <button id="saveShelf" data-icon="layers">存入我的素材</button>
-      <button id="researchExport" data-icon="panels">科研图版与影像对照 <small>TIFF / PNG</small></button>
+      <button id="researchExport" data-icon="panels">科研图版与影像对照 <small>SVG / TIFF / PNG</small></button>
       <button id="exportPlate" data-icon="panels">插图排版 <small>PNG / SVG</small></button>
       <button data-action="project" data-icon="file">可编辑工程 <small>JSON</small></button>
       <button data-action="recipe" data-icon="layers" hidden>拼装配方 <small>JSON</small></button>
@@ -142,7 +143,7 @@
       <button role="tab" data-side="references" aria-selected="false" data-icon="book">资源</button>
     </div>
     <section id="chat" class="left-body">
-      <div class="chat-head"><div class="assistant-heading"><b>介入超级智能体</b><small id="agentContext">当前场景 · 等待指令</small></div><button class="icon" id="newChat" title="清空对话" aria-label="清空对话" data-icon="newchat"></button></div>
+      <div class="chat-head"><div class="assistant-heading"><b>介入超级智能体</b><small id="agentContext">当前场景 · 等待指令</small></div><button id="reviewScene" type="button" aria-haspopup="dialog">场景复核</button><button class="icon" id="newChat" title="清空对话" aria-label="清空对话" data-icon="newchat"></button></div>
       <div id="transcript" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
       <div id="prompts"></div>
       <form id="composer">
@@ -273,6 +274,12 @@
    <form id="scanForm"><select id="scanSource" aria-label="胸部底图"><option value="ct">公开胸部 CT · 1.5 mm</option><option value="synthetic">纯合成体模 · 5 mm</option></select><input id="scanText" aria-label="虚构肺结节描述" value="右肺下叶 18 mm 结节" autocomplete="off"><button class="primary" id="scanMake">生成扫描示意</button></form>
    <small>公开底图约 9 MB · Jakob Wasserthal / University Hospital Basel · <a href="https://doi.org/10.5281/zenodo.8367088" target="_blank" rel="noopener noreferrer">TotalSegmentator s0871</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · 裁剪与重绘</small>
   </div>
+  <details class="model-demo">
+   <summary>分割验证 · 低对比合成体模</summary>
+   <p>用同一个 64³ 测试体模比较模型掩膜与已知标签。回放会载入已计算的结果，随后由浏览器提取三维表面。无需上传影像。</p>
+   <div class="scan-actions"><button id="modelReplay">查看已计算结果</button><button id="modelRun" hidden>在本机重新推理</button></div>
+   <output id="modelDemoResult" aria-live="polite"></output>
+  </details>
   <h3>CT / CTA 序列 · 本机预览</h3>
   <p>选择同一序列全部已脱敏的普通 CT 切片，需未压缩、等间距、正交。最多 3200 万体素。请先核对烧录信息和完整性。仅生成体绘制与三平面，不做自动分割。</p>
   <div class="scan-actions scan-files"><input id="scanDicom" type="file" accept=".dcm,.dicom,application/dicom" multiple aria-label="选择同一 CT 序列"><button id="scanDicomRead">读取 DICOM 序列</button></div>
@@ -347,7 +354,12 @@
 <dialog id="importDialog"><form method="dialog"><h2>导入教学网格或分割标签</h2><p>可选择单份 NIfTI-1 整数标签图（.nii / .nii.gz），再指定标签含义。请勿选择原始灰度影像或真实病例。</p><p>请选择有使用权、无患者身份信息的 STL 或 OBJ。一次最多 8 个文件、20 MiB、35 万个三角面。普通网格按 Y 轴向上显示。配套的 STL 请与 scene.packet.json 一起选择，以核对文件并转换方向。</p><p>文件仅在浏览器内解析。刷新后需重新导入，离开前可导出 GLB 或离线交互页。</p><div class="row"><button value="cancel">取消</button><button class="primary" value="choose">选择文件</button></div></form></dialog>
 <input id="meshes" type="file" accept=".stl,.obj,.json,.nii,.nii.gz" multiple hidden>
 <dialog id="pinDialog"><form method="dialog"><h2>添加位置标注</h2><p>标注会保存在工程中，并随模型旋转。请勿填写个人信息。</p><input id="noteText" required maxlength="28" autocomplete="off" placeholder="输入简短名称"><div class="row"><button value="cancel" formnovalidate>取消</button><button class="primary" value="save">添加标注</button></div></form></dialog>
-<dialog id="reviewDialog"><form method="dialog"><h2>确认示意版本</h2><p id="reviewInfo"></p><label>审核备注（选填）<textarea id="reviewNote" rows="3" maxlength="250" placeholder="记录需要说明的简化或限制"></textarea></label><div class="row"><button value="cancel">返回</button><button class="primary" value="save">确认本版</button></div></form></dialog>
+<dialog id="sceneReview" aria-labelledby="sceneReviewTitle">
+ <header><div><small id="sceneReviewVersion"></small><h2 id="sceneReviewTitle">场景复核</h2></div><button id="sceneReviewClose" aria-label="关闭场景复核">×</button></header>
+ <div id="sceneReviewBody"></div>
+ <footer><button id="sceneReviewExport">导出证据图谱</button><button id="sceneCompare" hidden>并排查看</button><button id="sceneOtherPlan" hidden></button><button class="primary" id="sceneReviewApprove">确认本版示意</button></footer>
+</dialog>
+<dialog id="reviewDialog"><form method="dialog"><h2>确认示意版本</h2><p id="reviewInfo"></p><div id="reviewPoints" class="review-points"></div><label>审核备注（选填）<textarea id="reviewNote" rows="3" maxlength="250" placeholder="记录需要说明的简化或限制"></textarea></label><div class="row"><button value="cancel">返回</button><button class="primary" value="save">确认本版</button></div></form></dialog>
 <dialog id="renderDialog"><h2>正在录制动画</h2><p>请保持当前页面在前台，完成后将自动下载。</p><progress value="0" max="1" id="renderProgress"></progress><div class="row"><button id="cancelRender">停止录制</button></div></dialog>
 <script type="module" src="./studio/studio.js"></script>
 </body></html>

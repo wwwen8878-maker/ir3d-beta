@@ -13,4 +13,4 @@ Use synthetic teaching material only. Keep the original attributions when sharin
 
 No additional license is granted for original code or illustrations.
 
-Local editing is the default. Invited users may select GPT-6.3 Astra. The invitation gateway receives the prompt and allowlisted display parameters. Do not enter any patient information.
+The open preview defaults to Astra. The URL is public. The gateway receives prompts, selected scene parameters and explicitly confirmed reference images. Do not enter patient information.

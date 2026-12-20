@@ -1,0 +1,69 @@
+/* Keep the canvas free of diagnostic text. Full provenance is one action away. */
+#reviewScene{font-size:12px;font-weight:600;color:var(--blue);background:#e9f5f1;padding:6px 8px}
+#reviewScene:hover,#reviewState:hover{background:#dcefe9;color:#115848}
+.assistant-heading{min-width:0;flex:1}
+.assistant-heading small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#536c68}
+#chat .chat-head{gap:5px;padding:10px 11px 7px 15px}
+#chat .chat-head b{font-size:13px;color:var(--ink)}
+#agentRuntime{font-size:11px;justify-content:center;gap:6px;padding:5px 10px 9px;color:#58706b}
+#agentRuntime b{color:#125f55}
+#agentRuntime:has(b:empty){display:none}
+#chat .privacy{padding-bottom:5px;color:#60746f}
+#superAgentStatus{font-size:12px;line-height:1.5;color:#46625d;margin-top:3px;flex-wrap:wrap}
+#superAgentStatus .status-pulse{box-shadow:none}
+#superAgentStatus.ready .status-pulse{background:#298c73}
+#superAgentStatus button{color:#126c60;padding:3px 5px;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+#sceneReview{width:min(650px,96vw);max-width:calc(100vw - 22px);max-height:90dvh;padding:0;border-radius:16px;overflow:hidden}
+#sceneReview[open]{display:flex;flex-direction:column}
+#sceneReview>header,#sceneReview>footer{display:flex;align-items:center;gap:8px;padding:15px 22px;flex:none}
+#sceneReview>header{border-bottom:1px solid var(--line);justify-content:space-between}
+#sceneReview header small{font-variant-numeric:tabular-nums;color:#16695c}
+#sceneReview h2{font-size:20px;margin-top:3px;line-height:1.4;text-wrap:balance}
+#sceneReview h3{font-size:14px;margin-bottom:8px}
+#sceneReviewClose{align-self:flex-start;font-size:22px;width:36px;height:36px;padding:0}
+#sceneReviewBody{overflow:auto;overscroll-behavior:contain;padding:19px 22px 16px;scrollbar-width:thin}
+#sceneReviewBody p,.review-points p{font-size:13px;line-height:1.65;margin:3px 0;color:#445d58}
+#sceneReviewBody small{color:#5c716e;font-size:12px}
+.review-comparison{margin-bottom:20px}
+.review-comparison table{width:100%;font-size:13px;border-spacing:0;table-layout:fixed;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:7px}
+.review-comparison thead{background:#eff6f3}
+.review-comparison th,.review-comparison td{text-align:left;padding:8px 12px;overflow-wrap:anywhere}
+.review-comparison th{font-weight:600}
+.review-comparison th:first-child{width:24%}
+.review-comparison tbody th,.review-comparison tbody td{border-top:1px solid var(--line)}
+.review-checks article{display:grid;grid-template-columns:54px minmax(0,1fr);align-items:start;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+.review-checks article>span{font-size:11px;line-height:22px;text-align:center;border-radius:5px;background:#e9f5ef;color:#216451}
+.review-checks article[data-status=review]>span{background:#fbf0db;color:#805213}
+.review-checks article[data-status=blocked]>span{background:#fce5df;color:#923a2e}
+.review-checks article b{font-size:13px;font-weight:650}
+#sceneReview .trace-steps{border-top:1px solid var(--line);padding:4px 0}
+#sceneReview .trace-steps summary{font-size:13px;font-weight:570;color:#355e55}
+.trace-steps ol{margin:4px 0 8px;padding:0;list-style:none}
+.trace-steps li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;font-size:12px}
+.trace-steps small{font-variant-numeric:tabular-nums}
+.review-caveats,.review-demo-note{padding:9px 12px;background:#f6f8f8;border-radius:7px;margin-bottom:8px}
+#sceneReview>footer{flex-wrap:wrap;justify-content:flex-end;border-top:1px solid var(--line);background:white}
+#sceneReview>footer button{font-size:13px}
+#sceneReviewExport{margin-right:auto;color:var(--blue)}
+#sceneReviewApprove{min-height:36px}
+#reviewDialog .review-points{border-left:3px solid #c28b33;padding:1px 10px;margin:0 0 12px}
+#reviewDialog .review-points:empty{display:none}
+#reviewDialog .review-points p{font-size:12px;color:#76501f}
+#scanSetup .model-demo{border:1px solid #365664;border-radius:10px;margin:16px 0;padding:10px 15px;background:#0c2331}
+#scanSetup .model-demo summary{font-size:14px;font-weight:600;color:#a6e8df}
+#scanSetup .model-demo p{margin:7px 0 10px}
+#scanSetup .model-demo button{white-space:normal}
+#modelDemoResult{display:block;line-height:1.6;color:#a6cbd6;font-size:12px}
+@media(max-width:560px){
+ #sceneReview>header,#sceneReview>footer{padding:11px 13px}
+ #sceneReviewBody{padding:14px}
+ #sceneReview h2{font-size:17px}
+ #sceneReview>footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ #sceneReview>footer button{white-space:normal;margin:0;padding:7px;min-height:40px}
+ .review-comparison th,.review-comparison td{font-size:12px;padding:8px}
+ #superAgentStatus{justify-content:flex-start;margin-inline:5px;font-size:11px}
+}
+@media(max-height:640px){
+ #agentRuntime{display:none}
+ #sceneReview>footer{padding-block:8px}
+}
