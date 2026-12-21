@@ -214,6 +214,19 @@ input[type=range]::-moz-range-progress{background:var(--blue);height:4px}
 .popover small{margin-left:auto;font-size:11px}
 .popover p{border-top:1px solid var(--line);padding:9px 8px 3px;font-size:12px;color:var(--muted)}
 dialog{padding:22px;max-width:calc(100% - 30px);width:408px}
+ #imagingLabDialog{width:min(760px,96vw);max-width:none;padding:0;overflow:hidden}
+ #imagingLabDialog::backdrop{background:#071b2399;backdrop-filter:blur(6px)}
+ #imagingLabDialog header,#imagingLabDialog footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 21px;border-bottom:1px solid var(--line)}
+ #imagingLabDialog header small{color:#1a7568;font-size:11px}#imagingLabDialog header h2{font-size:21px;margin:3px 0 0}
+ #imagingLabDialog header button{font-size:22px;width:34px;height:34px;padding:0}
+ .imaging-lab-intro{padding:17px 21px 5px;color:#50666a;font-size:13px;line-height:1.7}
+ .imaging-lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 21px 19px}
+ .imaging-lab-grid button{display:grid;gap:5px;text-align:left;white-space:normal;border:1px solid #d9e5e1;background:#f8fbfa;border-radius:10px;padding:13px 14px;min-height:111px}
+ .imaging-lab-grid button:hover{border-color:#5ca997;background:#edf8f4;box-shadow:0 3px 12px #1e695811}
+ .imaging-lab-grid b{font-size:14px;color:#1d4a45}.imaging-lab-grid span{font-size:12px;color:#5a6d72;line-height:1.55}.imaging-lab-grid small{color:#217a6c;font-size:11px}
+ #imagingLabDialog footer{border-top:1px solid var(--line);border-bottom:0;background:#fbfdfc;font-size:11px;color:#657a78}
+ #imagingLabDocs{color:#176e62;font-size:12px;padding:5px 7px}
+ @media(max-width:560px){#imagingLabDialog{width:96vw} .imaging-lab-grid{grid-template-columns:1fr;padding-inline:14px}.imaging-lab-intro{padding-inline:14px}}
 dialog::backdrop{background:#101d3266}
 dialog h2{font-size:17px}
 dialog p{margin:10px 0 18px;font-size:13px;color:var(--muted)}

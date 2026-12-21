@@ -305,6 +305,18 @@
  </div>
  <footer><p role="status" id="scanStatus"></p><button id="scanMovie" hidden>导出扫描 MP4</button><button id="scanSave" hidden>保存对照 PNG</button><button id="scanEdit" class="primary" title="仅带入分割网格，请先保存对照图或视频" hidden>仅网格进入绘图</button></footer>
 </dialog>
+<dialog id="imagingLabDialog" aria-labelledby="imagingLabHeading">
+ <header><div><small>Intervention3D · Imaging Biomni Lab</small><h2 id="imagingLabHeading">影像科任务空间</h2></div><button id="imagingLabClose" aria-label="关闭影像科任务空间">×</button></header>
+ <p class="imaging-lab-intro">选择一个影像任务。影像、网格和中间结果默认只在当前设备处理，所有输出都带有来源和审核边界。</p>
+ <div class="imaging-lab-grid">
+  <button data-imaging-task="mpr"><b>CT / CTA 三平面</b><span>普通 CT 序列、窗宽窗位、体绘制和扫层动画</span><small>本机计算 · 不自动分割</small></button>
+  <button data-imaging-task="seg"><b>分割与灰阶对照</b><span>NIfTI 标签、灰阶影像、空间矩阵与表面检查</span><small>本机计算 · 需同网格核对</small></button>
+  <button data-imaging-task="vessel"><b>分割内血管路径</b><span>在同一血管标签内选择端点，生成不跨标签的路径示意</span><small>示意路径 · 未验证为中心线</small></button>
+  <button data-imaging-task="lesion"><b>病灶模型质量检查</b><span>回放低对比教学模型，查看掩膜、漏标和多标统计</span><small>合成 QA · 不代表临床性能</small></button>
+  <button data-imaging-task="handoff"><b>影像科 → 介入交接</b><span>将已审核的结构、病灶和证据图谱带入介入场景</span><small>需要医生审核 · 不自动规划</small></button>
+ </div>
+ <footer><span>当前设备处理 · 不上传患者影像</span><button id="imagingLabDocs">查看任务边界</button></footer>
+</dialog>
 <dialog id="caseDialog" aria-labelledby="caseHeading"><header><h2 id="caseHeading"></h2><button id="caseClose" aria-label="关闭" type="button">×</button></header><div id="caseContent"></div><div id="caseError" role="alert"></div></dialog>
 <dialog id="textDialog"><form method="dialog"><h2>编辑画布文字</h2><p>文字固定在画面上。要随模型旋转，请使用锚点。</p><input id="figureText" maxlength="60" aria-label="画布文字" autocomplete="off" required><div class="row"><button value="cancel" formnovalidate>取消</button><button class="primary" value="save">完成</button></div></form></dialog>
 <dialog id="workflowBrowser" aria-labelledby="workflowTitle">
